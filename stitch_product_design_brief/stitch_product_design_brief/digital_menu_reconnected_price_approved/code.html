@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "tertiary-fixed-dim": "#95d5a9", "primary-dark": "#23150A", "on-secondary": "#ffffff", "surface-tint": "#745946", "tertiary-container": "#002f18", "error-container": "#ffdad6", "inverse-surface": "#392e28", "surface-container-low": "#fff1ea", "on-tertiary-container": "#5e9c74", "on-primary-fixed": "#2a1709", "status-closed-text": "#A63228", "secondary": "#9d431b", "tertiary-fixed": "#b0f1c4", "secondary-fixed": "#ffdbce", "status-special-border": "#FBE1A8", "secondary-container": "#fe8c5e", "on-surface": "#231a14", "status-closed-bg": "#FBEAE8", "inverse-primary": "#e3bfa9", "surface-card": "#FFFFFF", "surface-subtle": "#F0EAE1", "primary-light": "#543821", "surface-dim": "#e8d7cc", "on-error-container": "#93000a", "background": "#fff8f5", "badge-highlight-bg": "#FDF1EB", "status-pending-text": "#8F6306", "secondary-fixed-dim": "#ffb599", "surface-variant": "#f1dfd5", "status-open-text": "#2E6B47", "primary": "#200f03", "on-secondary-fixed": "#370e00", "on-error": "#ffffff", "status-pending-accent": "#B88214", "outline-variant": "#d3c4bb", "on-primary-fixed-variant": "#5a4130", "surface-container-highest": "#f1dfd5", "surface-container": "#fdeae0", "surface-container-lowest": "#ffffff", "status-closed-border": "#F3C2BE", "status-pending-bg": "#FFF3D6", "on-secondary-container": "#732600", "on-surface-variant": "#4f453e", "text-muted": "#6E6259", "on-background": "#231a14", "tertiary": "#001809", "primary-fixed": "#ffdcc6", "on-primary-container": "#a88874", "on-primary": "#ffffff", "outline": "#81756d", "surface": "#fff8f5", "on-tertiary": "#ffffff", "error": "#ba1a1a", "status-open-border": "#C4E3CE", "status-open-bg": "#E8F4EC", "on-tertiary-fixed-variant": "#0f5130", "inverse-on-surface": "#ffede4", "accent-terracotta-hover": "#A54B24", "primary-fixed-dim": "#e3bfa9", "surface-canvas": "#F9F6F0", "primary-container": "#382314", "status-special-bg": "#FEF6E7", "surface-bright": "#fff8f5", "on-secondary-fixed-variant": "#7e2c04", "surface-container-high": "#f7e5da", "on-tertiary-fixed": "#00210f" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-sm": "0.5rem", "space-2xl": "3rem", "space-3xl": "4rem", "margin-desktop": "2.5rem", "space-lg": "1.5rem", "gutter-desktop": "1.5rem", "space-xl": "2rem", "margin": "1rem", "space-xs": "0.25rem", "margin-tablet": "1.5rem", "space-md": "1rem", "gutter": "1rem" }, "fontFamily": { "body-md": ["Plus Jakarta Sans"], "body-sm-semibold": ["Plus Jakarta Sans"], "headline-2xl-mobile": ["Plus Jakarta Sans"], "price-md": ["JetBrains Mono"], "caption": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "body-md-medium": ["Plus Jakarta Sans"], "headline-2xl": ["Plus Jakarta Sans"], "price-sm": ["JetBrains Mono"], "headline-xl": ["Plus Jakarta Sans"] }, "fontSize": { "body-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.0em", "fontWeight": "400" }], "body-sm-semibold": ["14px", { "lineHeight": "20px", "letterSpacing": "0.005em", "fontWeight": "600" }], "headline-2xl-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "price-md": ["16px", { "lineHeight": "20px", "letterSpacing": "0.0em", "fontWeight": "700" }], "caption": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }], "headline-lg": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "body-sm": ["14px", { "lineHeight": "20px", "letterSpacing": "0.005em", "fontWeight": "400" }], "body-md-medium": ["16px", { "lineHeight": "24px", "letterSpacing": "0.0em", "fontWeight": "500" }], "headline-2xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "price-sm": ["13px", { "lineHeight": "18px", "letterSpacing": "0.0em", "fontWeight": "600" }], "headline-xl": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700" }] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head><body class="bg-surface-canvas font-body-md text-body-md text-on-surface flex flex-col min-h-screen selection:bg-secondary-fixed selection:text-on-secondary-fixed"><header class="fixed top-0 w-full z-50 bg-surface-canvas/90 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(56,35,20,0.04)]"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="kama.yk Brand Logo" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNpKMDZohtb_SwJuexdz5WxjjM53bjdZtNircCsS1GImmBoPW4N6bHZFzj8o6eETbNB_xseRcrgkOCkIGmSMo05lvd-IOAejX7tjrjsF7Ta0Pjgyk-XMS0ZbivXZlD7T95dxOfvWqWdbrSdEFPLaaDXWiSSp0ikrP66EDbcpoe3cu-vcyUtMxhYVuFMGiIhqyYZv1lFPAAxwbWA0sD8ZOBCXjM1G6oOgRwZzp9vNc"/><div class="flex flex-col min-w-0"><div class="flex items-center gap-space-xs"><span class="font-headline-lg text-headline-lg tracking-tight text-primary leading-none truncate">kama.yk</span><span class="relative flex h-2 w-2 ml-1"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-status-open-text opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-status-open-text"></span></span></div><span class="font-caption text-caption text-text-muted leading-tight truncate">Tegalpanggung • Public Hub</span></div></div><div class="flex items-center gap-space-xs flex-shrink-0"><a aria-label="Instagram @KedaiKopiKama.yk" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-secondary hover:bg-surface-subtle transition-colors" href="https://instagram.com/KedaiKopiKama.yk" rel="noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px]">photo_camera</span></a><a class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-primary-container text-on-primary font-body-sm-semibold text-body-sm-semibold shadow-[0_2px_8px_rgba(56,35,20,0.08)] hover:bg-primary-dark transition-all" data-path="kama-ai-assistant" href="#"><span class="material-symbols-outlined text-secondary-container text-[18px]">smart_toy</span><span class="hidden xs:inline">AI Helper</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-0.5"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface-canvas min-h-screen"><div class="flex flex-col w-full pb-32">
+<!-- RECONNECTION & RECONCILIATION BANNER (EC-06 Reconnected) -->
+<div class="px-margin pt-space-md">
+<div class="bg-status-open-bg rounded-xl p-space-md shadow-sm transition-all duration-300">
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-status-open-text/15 flex items-center justify-center flex-shrink-0 text-status-open-text mt-0.5">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">cloud_done</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-2 mb-1">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-surface-card text-status-open-text font-caption text-caption shadow-xs">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-status-open-text opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-status-open-text"></span>
+</span>
+              Terhubung Kembali • 15:42 WIB
+            </span>
+<span class="font-caption text-caption text-status-open-text font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px]">verified</span> EC-06 Synced
+            </span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-status-open-text leading-tight mb-1">
+            Katalog Menu &amp; Live Stock Tersinkronisasi
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-snug">
+            Perubahan harga dan status ketersediaan bahan resmi disinkronkan dengan persetujuan Owner Mas Hendra.
+          </p>
+<div class="mt-2.5 pt-2 border-t border-status-open-border/40 flex items-center justify-between flex-wrap gap-2">
+<div class="flex items-center gap-1.5 text-status-open-text font-caption text-caption font-semibold">
+<span class="material-symbols-outlined text-[16px]">sync_saved_locally</span>
+<span>Delta Sync 100% Selesai • 1 Menu Baru Disetujui</span>
+</div>
+<span class="font-caption text-caption text-text-muted">Database Meja Bar #01</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- CONTEXT & STATUS HEADER SUMMARY -->
+<div class="px-margin pt-space-lg pb-space-sm flex flex-col gap-1">
+<div class="flex items-center justify-between gap-2">
+<div class="flex items-center gap-2">
+<span class="font-headline-2xl-mobile text-headline-2xl-mobile text-primary">Katalog Meja Bar</span>
+<span class="px-2 py-0.5 rounded-full bg-badge-highlight-bg text-secondary font-caption text-caption">Kedai Kama</span>
+</div>
+<div class="flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container font-caption text-caption text-on-surface-variant">
+<span class="material-symbols-outlined text-status-open-text text-[15px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Live Stock Aktif</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-text-muted">
+      Pilihan seduhan lambat dan kudapan ramah serambi Tegalpanggung. Harga akurat terhubung langsung ke mesin kasir.
+    </p>
+</div>
+<!-- CATEGORY FILTER CHIPS -->
+<div class="px-margin py-space-sm overflow-x-auto flex items-center gap-2 -mx-margin px-margin no-scrollbar">
+<button class="px-3.5 py-2 rounded-full bg-primary-container text-on-primary font-body-sm-semibold text-body-sm-semibold flex items-center gap-1.5 shadow-sm whitespace-nowrap">
+<span class="material-symbols-outlined text-[18px]">done_all</span>
+<span>Semua Menu (Aktif)</span>
+</button>
+<button class="px-3.5 py-2 rounded-full bg-surface-card text-on-surface-variant font-body-sm text-body-sm hover:bg-surface-subtle transition-colors shadow-sm whitespace-nowrap flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary">local_cafe</span>
+<span>Kopi-Susu (Tersedia)</span>
+</button>
+<button class="px-3.5 py-2 rounded-full bg-surface-card text-on-surface-variant font-body-sm text-body-sm hover:bg-surface-subtle transition-colors shadow-sm whitespace-nowrap flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary-light">coffee_maker</span>
+<span>Classic &amp; Filter</span>
+</button>
+<button class="px-3.5 py-2 rounded-full bg-surface-card text-secondary font-body-sm-semibold text-body-sm-semibold hover:bg-surface-subtle transition-colors shadow-sm whitespace-nowrap flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary-container animate-pulse"></span>
+<span>Non-Coffee (Update Baru)</span>
+</button>
+</div>
+<!-- HIGHLIGHT RECONCILED NOTIFICATION / PRD EC-01 RESOLUTION -->
+<div class="px-margin pt-space-sm">
+<div class="bg-surface-card rounded-2xl p-space-md shadow-sm bg-gradient-to-r from-surface-card via-badge-highlight-bg/30 to-surface-card">
+<div class="flex items-center gap-2 mb-1 text-secondary font-caption text-caption font-bold tracking-wide uppercase">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span>Resolusi Harga EC-01 Selesai</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Item <strong class="text-primary font-semibold">"Soklat Danurejan"</strong> sebelumnya berstatus <span class="line-through text-text-muted">Tanya ke Barista</span> kini resmi ditetapkan <strong class="text-secondary font-price-sm">Rp 20.000</strong> atas validasi Mas Hendra pada 15:40 WIB.
+      </p>
+</div>
+</div>
+<!-- SECTION 1: NON-COFFEE & NEWLY APPROVED MENU (SPOTLIGHT) -->
+<div class="px-margin pt-space-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-4 rounded-full bg-secondary"></span>
+<h3 class="font-headline-lg text-headline-lg text-primary">Non-Coffee &amp; Racikan Khusus</h3>
+</div>
+<span class="font-caption text-caption text-status-open-text font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">bolt</span> Live Reconciled
+      </span>
+</div>
+<!-- HERO PRODUCT CARD: SOKLAT DANUREJAN (JUST APPROVED) -->
+<div class="bg-surface-card rounded-2xl p-space-md shadow-md relative overflow-hidden transition-transform active:scale-[0.99]">
+<div class="absolute top-0 right-0 bg-status-open-bg px-3 py-1 rounded-bl-xl text-status-open-text font-caption text-caption font-bold flex items-center gap-1 shadow-xs">
+<span class="material-symbols-outlined text-[14px]">done_all</span>
+<span>Owner Approved 15:40 WIB</span>
+</div>
+<div class="flex gap-space-md items-start">
+<div class="relative w-24 h-24 rounded-xl overflow-hidden flex-shrink-0 shadow-sm bg-surface-subtle">
+<img class="w-full h-full object-cover" data-alt="Close up photograph of artisan dark iced chocolate drink in a minimalist glass sitting on warm teakwood table with warm afternoon sunlight and cozy Yogyakarta cafe background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQiX71lWYiMar_j0KlNLLyOdeXegYKghTN7rGdWWFTZPvpmNnZUge5inVAZIwbKENbDVX8HEoVaDRsQ7w4PlfRSsbLnKEXMMFJAS532QuAAQPvZe5ZL1mi1yR0-xBAn_GHDle3I3IQA0xtU31S-os0fVwTftsdE3W7Ght75EpvzRB0HF1cwa2xVZyKcxspm2EhBwOcRU1TpiPQDcmk9RdLTmchfqkP7lpzp1GgTAM"/>
+<span class="absolute bottom-1 left-1 px-1.5 py-0.5 rounded-md bg-primary-container/85 text-on-primary font-caption text-[10px] uppercase font-bold tracking-wider">Baru Disetujui</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1.5 mb-1 flex-wrap">
+<span class="px-2 py-0.5 rounded-full bg-status-open-bg text-status-open-text font-caption text-caption font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">check_circle</span>
+              Harga Resmi Aktif
+            </span>
+</div>
+<h4 class="font-headline-lg text-headline-lg text-primary truncate">Soklat Danurejan</h4>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2 mt-0.5">
+            Cokelat artisan lokal Danurejan, susu kukus legit, aroma rempah tipis. Harga resmi telah divalidasi dan siap dipesan di kasir.
+          </p>
+<div class="mt-2.5 flex items-center justify-between gap-2">
+<div class="flex flex-col">
+<span class="font-price-md text-price-md text-secondary font-bold">Rp 20.000</span>
+<span class="font-caption text-[11px] text-status-open-text leading-none flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[12px]">sync</span> Terhubung Kasir
+              </span>
+</div>
+<button class="px-3 py-2 rounded-xl bg-secondary hover:bg-accent-terracotta-hover text-on-secondary font-body-sm-semibold text-body-sm-semibold flex items-center gap-1 shadow-sm transition-all" onclick="addToOrder('Soklat Danurejan', 20000)">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Catat</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- PRODUCT CARD: MATCHA LATTE SERAMBI (LIVE STOCK UPDATED) -->
+<div class="bg-surface-card rounded-2xl p-space-md shadow-sm">
+<div class="flex gap-space-md items-start">
+<div class="relative w-24 h-24 rounded-xl overflow-hidden flex-shrink-0 shadow-sm bg-surface-subtle">
+<img class="w-full h-full object-cover" data-alt="Aesthetic iced Japanese matcha latte layered with fresh cold whole milk in artisanal glass ceramic mug on warm terracotta background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsmtpcj95RaVBXwx6LSMtbbzSGjznrfk-MMWo3esQhY0aVDHH9sURsWYkglQhPgR8RB3XXoUIXmNWRbQDZGqsRiHL6YaV1mHWjThJwuK05jfUPh-Prcx9Pzszy6Ng0XhaPVP_cpnMNBM_4SZmD9o_2b1U0dQne2rGCLq9FzMUyVyE2u23T_tNF3i1mGRYEekrFy0eEstO4XdKmNPzFDwendDeZ_ZU3fD4kHd9zuqM"/>
+<span class="absolute top-1 right-1 px-1.5 py-0.5 rounded-md bg-status-open-bg text-status-open-text font-caption text-[10px] font-bold">8 Porsi</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1.5 mb-1">
+<span class="px-2 py-0.5 rounded-full bg-status-open-bg text-status-open-text font-caption text-caption font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">inventory_2</span>
+              Live Stock Tersedia
+            </span>
+</div>
+<h4 class="font-headline-lg text-headline-lg text-primary truncate">Matcha Latte Serambi</h4>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2 mt-0.5">
+            Pure Uji matcha grade ceremonial dipadukan susu murni dingin dan sirup tebu alami.
+          </p>
+<div class="mt-2.5 flex items-center justify-between gap-2">
+<div class="flex flex-col">
+<span class="font-price-md text-price-md text-primary font-bold">Rp 23.000</span>
+<span class="font-caption text-[11px] text-text-muted leading-none">✓ Terverifikasi Kasir</span>
+</div>
+<button class="px-3 py-2 rounded-xl bg-surface-subtle hover:bg-secondary hover:text-on-secondary text-primary font-body-sm-semibold text-body-sm-semibold flex items-center gap-1 transition-all" onclick="addToOrder('Matcha Latte Serambi', 23000)">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Catat</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- SECTION 2: KOPI SUSU SERAMBI -->
+<div class="px-margin pt-space-xl flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-4 rounded-full bg-primary-container"></span>
+<h3 class="font-headline-lg text-headline-lg text-primary">Kopi Susu Serambi</h3>
+</div>
+<span class="font-caption text-caption text-text-muted">House Blend Danurejan</span>
+</div>
+<!-- PRODUCT CARD: KOPI SUSU KAMA (PRESERVED BEST SELLER) -->
+<div class="bg-surface-card rounded-2xl p-space-md shadow-sm relative">
+<div class="flex gap-space-md items-start">
+<div class="relative w-24 h-24 rounded-xl overflow-hidden flex-shrink-0 shadow-sm bg-surface-subtle">
+<img class="w-full h-full object-cover" data-alt="Creamy Indonesian iced palm sugar coffee milk in sleek ribbed glass tumbler with condensation drops on rustic wooden board" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-vRIvJxzt4bQT9KzqoisC656boWtzNNfgcoJYIEQSSUvqXRKWUEYebtKWVCODo0Ferwp_IKM1yYRoEKoMMqSs5sppKvlICmszyIFHORpPwMoaeh0RKkQr1wbwzSm5b7rhpOUg4DBQEtCDgKz3-RI9OSCUsF2yELot8Z5iISTdD6L8KhRQX-5yra-p_prF161sY6Q4oLy0aBvj8Bq9Dn4e0rH0oMnb2_i8BN6IV6c"/>
+<span class="absolute top-1 left-1 px-1.5 py-0.5 rounded-md bg-secondary text-on-secondary font-caption text-[10px] font-bold">Favorit</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1.5 mb-1 flex-wrap">
+<span class="px-2 py-0.5 rounded-full bg-badge-highlight-bg text-secondary font-caption text-caption font-semibold">
+              Best Seller Tegalpanggung
+            </span>
+<span class="px-2 py-0.5 rounded-full bg-status-open-bg text-status-open-text font-caption text-caption font-semibold">
+              Stok Aman
+            </span>
+</div>
+<h4 class="font-headline-lg text-headline-lg text-primary truncate">Kopi Susu Kama</h4>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2 mt-0.5">
+            Espresso house blend Danurejan, gula aren murni Kulonprogo, susu segar lembut bertekstur legit.
+          </p>
+<div class="mt-2.5 flex items-center justify-between gap-2">
+<div class="flex flex-col">
+<span class="font-price-md text-price-md text-primary font-bold">Rp 18.000</span>
+<span class="font-caption text-[11px] text-status-open-text leading-none flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[12px]">check</span> Siap Seduh
+              </span>
+</div>
+<button class="px-3 py-2 rounded-xl bg-primary-container text-on-primary font-body-sm-semibold text-body-sm-semibold flex items-center gap-1 shadow-sm transition-all" onclick="addToOrder('Kopi Susu Kama', 18000)">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Catat</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- PRODUCT CARD: KOPI SUSU PANDAN WANGI -->
+<div class="bg-surface-card rounded-2xl p-space-md shadow-sm">
+<div class="flex gap-space-md items-start">
+<div class="relative w-24 h-24 rounded-xl overflow-hidden flex-shrink-0 shadow-sm bg-surface-subtle">
+<img class="w-full h-full object-cover" data-alt="Iced coffee latte infused with natural aromatic pandan leaves showing faint green base gradient in a cozy ambient coffee shop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyNyteiJhXt1M7Amm4G0nAplOp0Nr1Jjq-xlkG73AWqdKf_GThU2El_SGG8eCcAo-RJAyk3jK_9n2uMI7T0-UD9lHq7uvfu-2hAVWBWKlQbSQMisgmGeMVL_gUGxTQPHeiJiFPXiKGzkJw0ZWUTFWAWN9zUsfwN6JeXfchZOuHGvwyNu6gv2l10uhJkmkZrlEkNQrN0bc_-1T2RfeECkqZogmlYoR2Sk2VwymVuC0"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1.5 mb-1">
+<span class="px-2 py-0.5 rounded-full bg-status-open-bg text-status-open-text font-caption text-caption font-semibold">
+              Tersedia
+            </span>
+</div>
+<h4 class="font-headline-lg text-headline-lg text-primary truncate">Kopi Susu Pandan Wangi</h4>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2 mt-0.5">
+            Infusi sari daun pandan suji pekarangan, espresso ganda, gula tebu organik.
+          </p>
+<div class="mt-2.5 flex items-center justify-between gap-2">
+<div class="flex flex-col">
+<span class="font-price-md text-price-md text-primary font-bold">Rp 20.000</span>
+<span class="font-caption text-[11px] text-text-muted leading-none">Sinkron Kasir</span>
+</div>
+<button class="px-3 py-2 rounded-xl bg-surface-subtle hover:bg-secondary hover:text-on-secondary text-primary font-body-sm-semibold text-body-sm-semibold flex items-center gap-1 transition-all" onclick="addToOrder('Kopi Susu Pandan Wangi', 20000)">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Catat</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- SECTION 3: CLASSIC & SEDUH MANUAL -->
+<div class="px-margin pt-space-xl flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-4 rounded-full bg-primary-light"></span>
+<h3 class="font-headline-lg text-headline-lg text-primary">Classic &amp; Seduh Manual</h3>
+</div>
+<span class="font-caption text-caption text-text-muted">Single Origin Indonesia</span>
+</div>
+<!-- MANUAL BREW V60 -->
+<div class="bg-surface-card rounded-2xl p-space-md shadow-sm">
+<div class="flex gap-space-md items-start">
+<div class="relative w-24 h-24 rounded-xl overflow-hidden flex-shrink-0 shadow-sm bg-surface-subtle">
+<img class="w-full h-full object-cover" data-alt="Pour over coffee dripper V60 brewing clear amber filter coffee into a delicate glass server in warm natural morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmmwK_cYAh4pv2IELwcgrBQKlHXHdBqAd6yWjNKBdF-CxlusYaQQO6y5XRPVeRVI4zuOXLvzcK4X143RPMZdv30RsFE27E6XUMgG63TwBVP2FdH8sLw02Son8oxj3x6dmKL_JuC0frgfPglTEIWMHNsZawJB9ppihz8yxWPjpohrr7YtuNVtA3SAlNoLfSzTSmsmglvl41w7c_w2w0GCpiDCmLBWNmPDl-cevg_Io"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1.5 mb-1 flex-wrap">
+<span class="px-2 py-0.5 rounded-full bg-status-open-bg text-status-open-text font-caption text-caption font-semibold">
+              Tersedia • Beans Gayo / Ijen
+            </span>
+</div>
+<h4 class="font-headline-lg text-headline-lg text-primary truncate">Manual Brew V60 Filter</h4>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2 mt-0.5">
+            Pilihan seduhan lambat dengan profil rasa buah persik, melati, dan akhir bersih menyegarkan.
+          </p>
+<div class="mt-2.5 flex items-center justify-between gap-2">
+<div class="flex flex-col">
+<span class="font-price-md text-price-md text-primary font-bold">Rp 22.000</span>
+<span class="font-caption text-[11px] text-text-muted leading-none">Fresh Roasting</span>
+</div>
+<button class="px-3 py-2 rounded-xl bg-surface-subtle hover:bg-secondary hover:text-on-secondary text-primary font-body-sm-semibold text-body-sm-semibold flex items-center gap-1 transition-all" onclick="addToOrder('Manual Brew V60 Filter', 22000)">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Catat</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- ESPRESSO DOUBLE SHOT -->
+<div class="bg-surface-card rounded-2xl p-space-md shadow-sm">
+<div class="flex gap-space-md items-start">
+<div class="relative w-24 h-24 rounded-xl overflow-hidden flex-shrink-0 shadow-sm bg-surface-subtle">
+<img class="w-full h-full object-cover" data-alt="Rich double espresso in small artisanal ceramic cup with thick golden brown crema sitting on wooden counter" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWqYd4tPV40H8V_2iQ76VXXqpgECjLIdRKXo0Tv_gr8OopCMFflw4sAaRhafVh8zvS_QUveWNJCKaRaHAYyl8xwAiWVv46nDAikopugBvs9OuKanqcLKWaDOJwtPE3W19wkCTNRo848tEBQUDarEgubIN0Id2uVSWuNt2vbMxV4obTI6Ftv8nMORZlu2D70Mb6n67hVJZ0hr4Z-ZnQiXWTDfxxfFoDlTcrT0bATV0"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1.5 mb-1">
+<span class="px-2 py-0.5 rounded-full bg-status-open-bg text-status-open-text font-caption text-caption font-semibold">
+              Tersedia
+            </span>
+</div>
+<h4 class="font-headline-lg text-headline-lg text-primary truncate">Espresso Double Shot</h4>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2 mt-0.5">
+            Ekstraksi pekat biji kopi pilihan dengan body tebal, dark chocolate notes, dan aftertaste manis.
+          </p>
+<div class="mt-2.5 flex items-center justify-between gap-2">
+<div class="flex flex-col">
+<span class="font-price-md text-price-md text-primary font-bold">Rp 15.000</span>
+<span class="font-caption text-[11px] text-text-muted leading-none">House Recipe</span>
+</div>
+<button class="px-3 py-2 rounded-xl bg-surface-subtle hover:bg-secondary hover:text-on-secondary text-primary font-body-sm-semibold text-body-sm-semibold flex items-center gap-1 transition-all" onclick="addToOrder('Espresso Double Shot', 15000)">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Catat</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- OFFLINE-TO-ONLINE DRAFT PRESERVATION DRAWER / BAR (PRD Requirement 5) -->
+<div class="fixed bottom-20 left-0 right-0 z-40 px-margin pointer-events-none">
+<div class="max-w-md mx-auto pointer-events-auto bg-primary-container text-on-primary rounded-2xl p-3.5 shadow-2xl flex items-center justify-between gap-3 border-none">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-xl bg-secondary flex items-center justify-center flex-shrink-0 relative">
+<span class="material-symbols-outlined text-[20px] text-on-secondary">receipt_long</span>
+<span class="absolute -top-1 -right-1 w-4 h-4 bg-status-open-bg text-status-open-text font-caption text-[10px] font-bold rounded-full flex items-center justify-center border-none">2</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-body-sm-semibold text-body-sm-semibold text-on-primary truncate">Daftar Pilihan Tersimpan</span>
+<span class="px-1.5 py-0.2 rounded bg-status-open-bg text-status-open-text font-caption text-[10px] font-bold">Preserved</span>
+</div>
+<div class="flex items-center gap-1 text-on-primary-container font-caption text-caption truncate">
+<span>1x Susu Kama, 1x Soklat Danurejan</span>
+<span>•</span>
+<span class="font-price-sm text-secondary-fixed font-bold">Rp 38.000</span>
+</div>
+</div>
+</div>
+<button class="px-3.5 py-2.5 rounded-xl bg-secondary hover:bg-accent-terracotta-hover text-on-secondary font-body-sm-semibold text-body-sm-semibold flex-shrink-0 flex items-center gap-1.5 shadow-sm active:scale-95 transition-transform" id="show-cashier-modal" onclick="toggleOrderModal()">
+<span>Kasir</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- MODAL: DRAFT READY FOR CASHIER (INTERACTION & VERIFICATION) -->
+<div class="hidden fixed inset-0 z-50 bg-primary-dark/60 backdrop-blur-xs flex items-end justify-center" id="order-modal">
+<div class="bg-surface-card w-full max-w-md rounded-t-3xl p-space-lg flex flex-col gap-space-md shadow-2xl animate-in slide-in-from-bottom duration-300">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-status-open-bg text-status-open-text flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</div>
+<div>
+<h3 class="font-headline-lg text-headline-lg text-primary">Pesanan Siap di Kasir</h3>
+<p class="font-caption text-caption text-text-muted">Data sinkron otomatis dengan meja bar kama.yk</p>
+</div>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-subtle text-on-surface-variant flex items-center justify-center" onclick="toggleOrderModal()">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<!-- Item Checklist preserved from offline state -->
+<div class="bg-surface-canvas rounded-xl p-space-md flex flex-col gap-2">
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<div class="flex items-center gap-2">
+<span class="font-semibold text-primary">1x</span>
+<span class="text-on-surface">Kopi Susu Kama</span>
+</div>
+<span class="font-price-sm text-primary">Rp 18.000</span>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<div class="flex items-center gap-2">
+<span class="font-semibold text-secondary">1x</span>
+<span class="text-on-surface">Soklat Danurejan</span>
+<span class="px-1.5 py-0.2 rounded bg-status-open-bg text-status-open-text font-caption text-[10px]">Harga Baru</span>
+</div>
+<span class="font-price-sm text-secondary font-semibold">Rp 20.000</span>
+</div>
+<div class="pt-2 border-t border-surface-subtle flex items-center justify-between font-body-sm-semibold">
+<span class="text-primary">Estimasi Total Resmi</span>
+<span class="font-price-md text-price-md text-primary font-bold">Rp 38.000</span>
+</div>
+</div>
+<div class="bg-badge-highlight-bg rounded-xl p-space-sm flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-[20px]">storefront</span>
+<span class="font-caption text-caption leading-tight">Sebutkan nama meja atau tunjukkan layar ini kepada Barista Raka atau Bayu di kasir.</span>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 py-3 rounded-xl bg-surface-subtle text-primary font-body-sm-semibold text-body-sm-semibold text-center" onclick="toggleOrderModal()">
+          Tutup
+        </button>
+<button class="flex-2 py-3 rounded-xl bg-secondary text-on-secondary font-body-sm-semibold text-body-sm-semibold flex items-center justify-center gap-1.5 shadow-sm" onclick="alert('Pesanan diteruskan ke tablet kasir Barista Kama!')">
+<span class="material-symbols-outlined text-[18px]">send_to_mobile</span>
+<span>Tunjukkan ke Barista</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  function toggleOrderModal() {
+    const modal = document.getElementById('order-modal');
+    if (modal.classList.contains('hidden')) {
+      modal.classList.remove('hidden');
+    } else {
+      modal.classList.add('hidden');
+    }
+  }
+
+  function addToOrder(name, price) {
+    const notification = document.createElement('div');
+    notification.className = "fixed top-20 left-4 right-4 z-50 bg-primary-container text-on-primary px-4 py-3 rounded-xl shadow-xl flex items-center gap-2 transition-all duration-300 transform -translate-y-2 opacity-0";
+    notification.innerHTML = `
+      <span class="material-symbols-outlined text-secondary-container text-[20px]">check_circle</span>
+      <span class="font-body-sm text-body-sm flex-1 truncate">Ditambahkan: <strong>\${name}</strong></span>
+      <span class="font-price-sm text-secondary-fixed">Rp \${price.toLocaleString('id-ID')}</span>
+    `;
+    document.body.appendChild(notification);
+    
+    setTimeout(() => {
+      notification.classList.remove('-translate-y-2', 'opacity-0');
+    }, 10);
+
+    setTimeout(() => {
+      notification.classList.add('-translate-y-2', 'opacity-0');
+      setTimeout(() => notification.remove(), 300);
+    }, 2200);
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-canvas/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(56,35,20,0.05)]" data-active-classes="text-secondary font-body-sm-semibold"><div class="flex items-center justify-around h-16 px-space-sm max-w-md mx-auto"><a class="flex flex-col items-center justify-center flex-1 h-full gap-0.5 text-on-surface-variant font-body-sm text-body-sm transition-colors" data-path="public-hub" href="#"><span class="material-symbols-outlined text-[22px]">coffee</span><span class="font-caption text-caption">Kedai</span></a><a class="flex flex-col items-center justify-center flex-1 h-full gap-0.5 text-on-surface-variant font-body-sm text-body-sm transition-colors" data-path="digital-menu" href="#"><span class="material-symbols-outlined text-[22px]">menu_book</span><span class="font-caption text-caption">Menu</span></a><a class="flex flex-col items-center justify-center flex-1 h-full gap-0.5 text-on-surface-variant font-body-sm text-body-sm transition-colors" data-path="kama-ai-assistant" href="#"><span class="material-symbols-outlined text-[22px]">auto_awesome</span><span class="font-caption text-caption">KAMA AI</span></a></div></nav></body></html>

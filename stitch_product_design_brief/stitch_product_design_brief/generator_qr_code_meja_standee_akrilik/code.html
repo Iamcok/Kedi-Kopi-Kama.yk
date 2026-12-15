@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"outline":"#81756d","primary-container":"#382314","on-surface-variant":"#4f453e","inverse-on-surface":"#ffede4","on-background":"#231a14","inverse-surface":"#392e28","status-closed-bg":"#FBEAE8","outline-variant":"#d3c4bb","error-container":"#ffdad6","secondary":"#9d431b","secondary-fixed-dim":"#ffb599","secondary-container":"#fe8c5e","on-tertiary-container":"#5e9c74","tertiary-fixed-dim":"#95d5a9","surface-bright":"#fff8f5","badge-highlight-bg":"#FDF1EB","surface-container":"#fdeae0","secondary-fixed":"#ffdbce","on-tertiary":"#ffffff","inverse-primary":"#e3bfa9","surface-variant":"#f1dfd5","on-secondary-fixed-variant":"#7e2c04","on-primary-fixed-variant":"#5a4130","on-primary":"#ffffff","surface-card":"#FFFFFF","status-special-bg":"#FEF6E7","primary-fixed":"#ffdcc6","on-secondary-container":"#732600","status-special-border":"#FBE1A8","tertiary-container":"#002f18","surface-container-highest":"#f1dfd5","on-secondary":"#ffffff","on-surface":"#231a14","surface-subtle":"#F0EAE1","surface-container-low":"#fff1ea","tertiary":"#001809","accent-terracotta-hover":"#A54B24","status-closed-border":"#F3C2BE","surface-container-lowest":"#ffffff","status-closed-text":"#A63228","on-primary-fixed":"#2a1709","on-tertiary-fixed-variant":"#0f5130","status-pending-accent":"#B88214","status-open-bg":"#E8F4EC","tertiary-fixed":"#b0f1c4","status-pending-text":"#8F6306","surface-dim":"#e8d7cc","status-open-text":"#2E6B47","status-pending-bg":"#FFF3D6","surface":"#fff8f5","on-primary-container":"#a88874","on-secondary-fixed":"#370e00","error":"#ba1a1a","surface-container-high":"#f7e5da","on-error-container":"#93000a","background":"#fff8f5","on-error":"#ffffff","surface-canvas":"#F9F6F0","primary-fixed-dim":"#e3bfa9","on-tertiary-fixed":"#00210f","text-muted":"#6E6259","primary-dark":"#23150A","primary-light":"#543821","status-open-border":"#C4E3CE","primary":"#200f03","surface-tint":"#745946"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter-desktop":"1.5rem","gutter":"1rem","margin-tablet":"1.5rem","space-xs":"0.25rem","space-lg":"1.5rem","space-xl":"2rem","space-md":"1rem","margin-desktop":"2.5rem","space-sm":"0.5rem","space-2xl":"3rem","space-3xl":"4rem","margin":"1rem"},"fontFamily":{"price-sm":["JetBrains Mono"],"headline-lg":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"headline-2xl":["Plus Jakarta Sans"],"headline-xl":["Plus Jakarta Sans"],"caption":["Plus Jakarta Sans"],"price-md":["JetBrains Mono"],"body-md":["Plus Jakarta Sans"],"body-sm-semibold":["Plus Jakarta Sans"],"body-md-medium":["Plus Jakarta Sans"],"headline-2xl-mobile":["Plus Jakarta Sans"]},"fontSize":{"price-sm":["13px",{"lineHeight":"18px","letterSpacing":"0.0em","fontWeight":"600"}],"headline-lg":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-sm":["14px",{"lineHeight":"20px","letterSpacing":"0.005em","fontWeight":"400"}],"headline-2xl":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"800"}],"headline-xl":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"700"}],"caption":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"500"}],"price-md":["16px",{"lineHeight":"20px","letterSpacing":"0.0em","fontWeight":"700"}],"body-md":["16px",{"lineHeight":"24px","letterSpacing":"0.0em","fontWeight":"400"}],"body-sm-semibold":["14px",{"lineHeight":"20px","letterSpacing":"0.005em","fontWeight":"600"}],"body-md-medium":["16px",{"lineHeight":"24px","letterSpacing":"0.0em","fontWeight":"500"}],"headline-2xl-mobile":["26px",{"lineHeight":"34px","letterSpacing":"-0.02em","fontWeight":"800"}]}}}};</script></head><body class="bg-surface-canvas font-body-md text-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-64 bg-primary-container text-on-primary z-50 flex flex-col justify-between shadow-[0_12px_24px_-4px_rgba(56,35,20,0.12)]"><div class="flex flex-col"><div class="h-16 px-space-lg flex items-center gap-space-sm bg-primary-dark"><div class="w-9 h-9 rounded-xl bg-secondary-container flex items-center justify-center text-on-secondary-container"><span class="material-symbols-outlined text-lg">local_cafe</span></div><div class="flex flex-col"><span class="font-headline-lg text-headline-lg tracking-tight text-surface-bright leading-none">kama.yk</span><span class="font-caption text-caption text-on-primary-container tracking-wider uppercase mt-space-xs">Tegalpanggung • Admin</span></div></div><div class="px-space-md py-space-sm"><div class="px-space-sm py-space-xs mb-space-sm flex items-center justify-between bg-primary-light/40 rounded-lg"><span class="font-caption text-caption text-on-primary-container uppercase tracking-wider">Node Operasional</span><span class="inline-flex items-center gap-1 font-caption text-caption text-tertiary-fixed font-semibold"><span class="w-1.5 h-1.5 rounded-full bg-status-open-text animate-pulse"></span>Online</span></div><nav class="space-y-1" data-active-classes="bg-secondary text-on-secondary font-body-sm-semibold"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl font-body-sm text-body-sm text-surface-variant hover:bg-primary-light hover:text-surface-bright transition-colors" data-path="dashboard-utama" href="#"><span class="material-symbols-outlined text-xl">space_dashboard</span><span>Dashboard Utama</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl font-body-sm text-body-sm text-surface-variant hover:bg-primary-light hover:text-surface-bright transition-colors" data-path="menu-pricing" href="#"><span class="material-symbols-outlined text-xl">menu_book</span><span>Menu &amp; Pricing</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl font-body-sm text-body-sm text-surface-variant hover:bg-primary-light hover:text-surface-bright transition-colors" data-path="jam-operasional" href="#"><span class="material-symbols-outlined text-xl">schedule</span><span>Jam Operasional</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl font-body-sm text-body-sm text-surface-variant hover:bg-primary-light hover:text-surface-bright transition-colors" data-path="ai-content-studio" href="#"><span class="material-symbols-outlined text-xl">auto_awesome</span><span>AI Content Studio</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl font-body-sm text-body-sm text-surface-variant hover:bg-primary-light hover:text-surface-bright transition-colors" data-path="content-planner" href="#"><span class="material-symbols-outlined text-xl">calendar_month</span><span>Content Planner</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-xl font-body-sm text-body-sm text-surface-variant hover:bg-primary-light hover:text-surface-bright transition-colors" data-path="persetujuan-owner" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-xl">verified_user</span><span>Persetujuan Owner</span></div><span class="font-caption text-caption bg-secondary-container text-on-secondary-container px-space-xs rounded-full font-bold">3</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl font-body-sm text-body-sm text-surface-variant hover:bg-primary-light hover:text-surface-bright transition-colors" data-path="knowledge-base" href="#"><span class="material-symbols-outlined text-xl">menu_book</span><span>Knowledge Base</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl font-body-sm text-body-sm text-surface-variant hover:bg-primary-light hover:text-surface-bright transition-colors" data-path="profil-kedai" href="#"><span class="material-symbols-outlined text-xl">storefront</span><span>Profil Kedai</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl transition-colors bg-secondary text-on-secondary font-body-sm-semibold" data-path="generator-qr-code-meja" href="#"><span class="material-symbols-outlined text-xl">qr_code_2</span><span>QR Code Meja</span></a></nav></div></div><div class="p-space-md bg-primary-dark/80 m-space-sm rounded-xl"><div class="flex items-center justify-between mb-space-xs"><span class="font-caption text-caption text-on-primary-container">Danurejan Mesh Hub</span><span class="material-symbols-outlined text-status-open-text text-sm">sensors</span></div><p class="font-caption text-caption text-surface-variant">Siklus seduh terhubung • 24ms latency</p></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/90 backdrop-blur-xl z-40 shadow-[0_1px_8px_rgba(56,35,20,0.06)] flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md"><div class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-status-open-bg text-status-open-text"><span class="w-2 h-2 rounded-full bg-status-open-text animate-pulse"></span><span class="font-caption text-caption font-semibold">Kedai Buka • Live Sync Danurejan</span></div><div class="hidden lg:flex items-center gap-space-xs text-text-muted font-caption text-caption"><span class="material-symbols-outlined text-base">cloud_done</span><span>Server Pos Terhubung</span></div></div><div class="flex items-center gap-space-md"><a class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-xl bg-secondary hover:bg-accent-terracotta-hover text-on-secondary font-body-sm-semibold text-body-sm transition-colors shadow-[0_2px_8px_rgba(56,35,20,0.06)]" href="#"><span class="material-symbols-outlined text-base">bolt</span><span>Aksi Cepat</span></a><div class="flex items-center gap-space-sm pl-space-sm"><div class="text-right hidden sm:block"><div class="font-body-sm-semibold text-body-sm text-on-surface leading-tight">Raka / Mas Hendra</div><div class="font-caption text-caption text-text-muted">Head Barista &amp; Pengelola</div></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="relative pt-16 bg-surface-canvas min-h-screen"><div class="flex flex-col w-full">
+<!-- Content Body Container -->
+<div class="p-space-lg lg:p-margin-desktop space-y-space-xl max-w-7xl mx-auto w-full">
+<!-- Screen Header Section -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div>
+<div class="flex items-center gap-space-xs text-text-muted font-caption text-caption uppercase tracking-wider mb-space-xs">
+<span>Modul F-08</span>
+<span>•</span>
+<span>Akses Digital Kedai</span>
+<span>•</span>
+<span class="text-secondary font-semibold">Tegalpanggung Danurejan</span>
+</div>
+<h1 class="font-headline-2xl text-headline-2xl text-on-surface tracking-tight leading-tight">
+          Generator &amp; Manajemen QR Code Meja
+        </h1>
+<p class="font-body-md text-body-md text-text-muted max-w-3xl mt-space-xs">
+          Kelola gerbang akses digital pelanggan menuju Public Hub, Digital Menu, dan KAMA AI tanpa perlu cetak ulang saat menu atau harga diperbarui (FR-08.4).
+        </p>
+</div>
+<!-- Domain Indicator Badge -->
+<div class="flex items-center gap-space-sm bg-surface-card px-space-md py-space-sm rounded-xl shadow-sm border border-surface-subtle self-start md:self-auto">
+<div class="w-2.5 h-2.5 rounded-full bg-status-open-text animate-pulse"></div>
+<div class="flex flex-col">
+<span class="font-caption text-caption text-text-muted">Target Domain Utama</span>
+<span class="font-price-sm text-price-sm text-primary tracking-tight">kama.yk/hub (Tervalidasi)</span>
+</div>
+<span class="material-symbols-outlined text-status-open-text ml-space-xs text-xl">verified</span>
+</div>
+</div>
+<!-- Permanent Dynamic Link Guarantee Banner (EC-10 & FR-08.4) -->
+<div class="bg-surface-card rounded-xl p-space-md shadow-sm border-l-4 border-l-secondary flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-xl bg-badge-highlight-bg flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-2xl">sync_saved_locally</span>
+</div>
+<div>
+<h4 class="font-body-sm-semibold text-body-sm-semibold text-on-surface">Jaminan Tautan Permanen &amp; Dinamis (FR-08.4 / EC-10)</h4>
+<p class="font-body-sm text-body-sm text-text-muted">
+            Semua QR Code menggunakan reverse-proxy dinamis terenkripsi. Perubahan harga, nama menu, maupun event mingguan tidak memerlukan biaya dan proses cetak ulang akrilik meja.
+          </p>
+</div>
+</div>
+<div class="flex items-center gap-space-xs text-status-open-text bg-status-open-bg px-space-md py-space-xs rounded-full font-caption text-caption shrink-0">
+<span class="material-symbols-outlined text-base">task_alt</span>
+<span class="font-semibold">Uji Keterbacaan Lensa 100% (ECC Level H 30%)</span>
+</div>
+</div>
+<!-- 4 KPI Summary Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- KPI 1 -->
+<div class="bg-surface-card rounded-2xl p-space-md shadow-sm flex flex-col justify-between space-y-space-sm border border-surface-subtle">
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption text-text-muted uppercase tracking-wider">Total QR Meja Aktif</span>
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary-light">
+<span class="material-symbols-outlined text-lg">qr_code_2</span>
+</div>
+</div>
+<div>
+<div class="font-headline-xl text-headline-xl text-on-surface font-extrabold">14 Meja &amp; Bar</div>
+<div class="flex items-center gap-space-xs mt-1">
+<span class="inline-flex items-center px-1.5 py-0.5 rounded-full text-[11px] font-semibold bg-status-open-bg text-status-open-text">
+              100% Aktif
+            </span>
+<span class="font-caption text-caption text-text-muted">Semua node terpasang</span>
+</div>
+</div>
+</div>
+<!-- KPI 2 -->
+<div class="bg-surface-card rounded-2xl p-space-md shadow-sm flex flex-col justify-between space-y-space-sm border border-surface-subtle">
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption text-text-muted uppercase tracking-wider">Pemindaian Hari Ini</span>
+<div class="w-8 h-8 rounded-lg bg-badge-highlight-bg flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-lg">touch_app</span>
+</div>
+</div>
+<div>
+<div class="font-headline-xl text-headline-xl text-on-surface font-extrabold">186 Scan</div>
+<div class="flex items-center gap-space-xs mt-1">
+<span class="inline-flex items-center gap-0.5 font-caption text-caption text-status-open-text font-bold">
+<span class="material-symbols-outlined text-sm">trending_up</span>+18%
+            </span>
+<span class="font-caption text-caption text-text-muted">vs kemarin sore</span>
+</div>
+</div>
+</div>
+<!-- KPI 3 -->
+<div class="bg-surface-card rounded-2xl p-space-md shadow-sm flex flex-col justify-between space-y-space-sm border border-surface-subtle">
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption text-text-muted uppercase tracking-wider">Waktu Muat Rata-rata</span>
+<div class="w-8 h-8 rounded-lg bg-status-open-bg flex items-center justify-center text-status-open-text">
+<span class="material-symbols-outlined text-lg">speed</span>
+</div>
+</div>
+<div>
+<div class="font-price-md text-headline-xl text-on-surface font-bold">1.2 Detik</div>
+<div class="flex items-center gap-space-xs mt-1">
+<span class="inline-flex items-center px-1.5 py-0.5 rounded-full text-[11px] font-semibold bg-status-open-bg text-status-open-text">
+              Sesuai SM-05
+            </span>
+<span class="font-caption text-caption text-text-muted">&lt; 3s via 4G Danurejan</span>
+</div>
+</div>
+</div>
+<!-- KPI 4 -->
+<div class="bg-surface-card rounded-2xl p-space-md shadow-sm flex flex-col justify-between space-y-space-sm border border-surface-subtle">
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption text-text-muted uppercase tracking-wider">Kepatuhan Resolusi</span>
+<div class="w-8 h-8 rounded-lg bg-status-special-bg flex items-center justify-center text-status-pending-text">
+<span class="material-symbols-outlined text-lg">cached</span>
+</div>
+</div>
+<div>
+<div class="font-headline-xl text-headline-xl text-on-surface font-extrabold">100% Dinamis</div>
+<div class="flex items-center gap-space-xs mt-1">
+<span class="font-caption text-caption text-text-muted">Zero Reprints Needed</span>
+</div>
+</div>
+</div>
+</div>
+<!-- MAIN TWO-COLUMN SPLIT VIEW -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<!-- LEFT COLUMN: Generator & Link Routing (~60% => 7 cols) -->
+<div class="lg:col-span-7 space-y-space-lg">
+<!-- Interactive Generator Configuration Panel -->
+<div class="bg-surface-card rounded-2xl p-space-lg shadow-sm border border-surface-subtle space-y-space-md">
+<div class="flex items-center justify-between pb-space-sm border-b border-surface-subtle">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-2xl">settings_input_component</span>
+<div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface font-bold">Konfigurasi Tautan Meja Dinamis</h3>
+<p class="font-caption text-caption text-text-muted">Tentukan nomor meja, area fisik, dan rute landing page secara real-time</p>
+</div>
+</div>
+<span class="px-space-sm py-space-xs rounded-full bg-surface-container font-caption text-caption text-primary-light font-semibold">
+              Live Mockup Sync
+            </span>
+</div>
+<form class="space-y-space-md" id="qr-config-form" onsubmit="event.preventDefault();">
+<!-- Row: Area Penempatan & Nomor Meja -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="space-y-space-xs">
+<label class="block font-body-sm-semibold text-body-sm-semibold text-on-surface" for="table-area">Tipe Penempatan / Zona</label>
+<div class="relative">
+<select class="w-full bg-surface-canvas rounded-xl px-space-md py-3 text-body-sm text-on-surface appearance-none focus:outline-none focus:ring-2 focus:ring-secondary/40 pr-10 border border-surface-subtle font-medium" id="table-area">
+<option selected="" value="Meja Serambi (Outdoor)">Meja Serambi (Outdoor)</option>
+<option value="Meja Bar Indoor (AC)">Meja Bar Indoor (AC)</option>
+<option value="Area Komunal / Tengah">Area Komunal / Tengah</option>
+<option value="Standee Kasir &amp; Takeaway">Standee Kasir &amp; Takeaway</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-3.5 text-text-muted pointer-events-none text-xl">expand_more</span>
+</div>
+</div>
+<div class="space-y-space-xs">
+<label class="block font-body-sm-semibold text-body-sm-semibold text-on-surface" for="table-number">Pilih Nomor Meja</label>
+<div class="relative">
+<select class="w-full bg-surface-canvas rounded-xl px-space-md py-3 text-body-sm text-on-surface appearance-none focus:outline-none focus:ring-2 focus:ring-secondary/40 pr-10 border border-surface-subtle font-medium" id="table-number">
+<option value="01">Meja 01 (Serambi Luar)</option>
+<option value="02">Meja 02 (Serambi Luar)</option>
+<option value="03">Meja 03 (Indoor AC)</option>
+<option value="04">Meja 04 (Indoor AC)</option>
+<option value="05">Meja 05 (Taman Belakang)</option>
+<option value="06">Meja 06 (Serambi Luar)</option>
+<option selected="" value="07">Meja 07 (Serambi Teduh)</option>
+<option value="08">Meja 08 (Indoor AC)</option>
+<option value="09">Meja 09 (Komunal Luar)</option>
+<option value="10">Meja 10 (Komunal Luar)</option>
+<option value="11">Meja 11 (Teras Samping)</option>
+<option value="12">Meja 12 (Teras Samping)</option>
+<option value="bar01">Meja Bar #01 (Slow Bar)</option>
+<option value="bar02">Meja Bar #02 (Espresso Bar)</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-3.5 text-text-muted pointer-events-none text-xl">table_restaurant</span>
+</div>
+</div>
+</div>
+<!-- Dynamic Route Destination Radio Pill Group -->
+<div class="space-y-space-xs">
+<label class="block font-body-sm-semibold text-body-sm-semibold text-on-surface">
+                Opsi Destinasi Landing Page (Dynamic Route)
+              </label>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm" id="route-selector">
+<label class="relative flex flex-col p-space-sm rounded-xl border-2 border-secondary bg-badge-highlight-bg cursor-pointer transition-all">
+<input checked="" class="sr-only" name="route-option" type="radio" value="hub"/>
+<div class="flex items-center justify-between mb-1">
+<span class="font-body-sm-semibold text-body-sm-semibold text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-base">dashboard_customize</span> Public Hub
+                    </span>
+<span class="w-3.5 h-3.5 rounded-full bg-secondary flex items-center justify-center text-on-secondary text-[9px]">✓</span>
+</div>
+<span class="font-caption text-caption text-text-muted leading-relaxed">Default kedai: Live status, rekomendasi &amp; menu.</span>
+</label>
+<label class="relative flex flex-col p-space-sm rounded-xl border border-surface-subtle bg-surface-canvas cursor-pointer hover:border-secondary/50 transition-all">
+<input class="sr-only" name="route-option" type="radio" value="menu"/>
+<div class="flex items-center justify-between mb-1">
+<span class="font-body-sm-semibold text-body-sm-semibold text-on-surface flex items-center gap-1">
+<span class="material-symbols-outlined text-base">restaurant_menu</span> Digital Menu
+                    </span>
+<span class="w-3.5 h-3.5 rounded-full border border-outline hidden"></span>
+</div>
+<span class="font-caption text-caption text-text-muted leading-relaxed">Langsung buka katalog seduh &amp; beans siap santap.</span>
+</label>
+<label class="relative flex flex-col p-space-sm rounded-xl border border-surface-subtle bg-surface-canvas cursor-pointer hover:border-secondary/50 transition-all">
+<input class="sr-only" name="route-option" type="radio" value="chat"/>
+<div class="flex items-center justify-between mb-1">
+<span class="font-body-sm-semibold text-body-sm-semibold text-on-surface flex items-center gap-1">
+<span class="material-symbols-outlined text-base">smart_toy</span> KAMA AI Bot
+                    </span>
+<span class="w-3.5 h-3.5 rounded-full border border-outline hidden"></span>
+</div>
+<span class="font-caption text-caption text-text-muted leading-relaxed">Tanya barista virtual perihal mood seduhan kopi.</span>
+</label>
+</div>
+</div>
+<!-- Auto-generated UTM / Target Dynamic String Preview -->
+<div class="space-y-space-xs">
+<label class="block font-body-sm-semibold text-body-sm-semibold text-on-surface">Generated Dynamic Link &amp; Tracking UTM</label>
+<div class="flex items-center bg-surface-canvas rounded-xl px-space-md py-space-sm border border-surface-subtle font-price-sm text-price-sm text-on-surface-variant overflow-x-auto">
+<span class="material-symbols-outlined text-secondary mr-2 text-base shrink-0">link</span>
+<span class="truncate" id="target-url-preview">https://kama.yk/hub?table=07&amp;utm_source=qr_table_07&amp;utm_medium=standee_acrylic</span>
+<button class="ml-auto text-secondary hover:text-accent-terracotta-hover shrink-0 p-1 rounded-md" onclick="navigator.clipboard.writeText(document.getElementById('target-url-preview').innerText); alert('Tautan disalin ke clipboard!');" title="Salin Tautan" type="button">
+<span class="material-symbols-outlined text-base">content_copy</span>
+</button>
+</div>
+</div>
+<!-- Welcome Message Customization -->
+<div class="space-y-space-xs">
+<div class="flex items-center justify-between">
+<label class="font-body-sm-semibold text-body-sm-semibold text-on-surface" for="welcome-msg">Personalisasi Sapaan KAMA AI Meja Ini</label>
+<span class="font-caption text-caption text-text-muted">Ditampilkan saat scan awal</span>
+</div>
+<textarea class="w-full bg-surface-canvas rounded-xl p-space-md text-body-sm text-on-surface border border-surface-subtle focus:outline-none focus:ring-2 focus:ring-secondary/40 font-normal" id="welcome-msg" rows="2">Sugeng rawuh di Meja 07 Serambi Teduh! Barista siap menyeduh pesananmu dengan santai.</textarea>
+</div>
+<!-- Action Buttons Strip -->
+<div class="flex flex-wrap items-center gap-space-sm pt-space-xs">
+<button class="px-space-md py-space-sm rounded-xl bg-secondary hover:bg-accent-terracotta-hover text-on-secondary font-body-sm-semibold text-body-sm transition-all flex items-center gap-2 shadow-sm" id="btn-save-config" type="button">
+<span class="material-symbols-outlined text-base">save</span>
+<span>Simpan Konfigurasi Dinamis</span>
+</button>
+<button class="px-space-md py-space-sm rounded-xl bg-primary-container text-surface-bright hover:bg-primary-dark font-body-sm-semibold text-body-sm transition-all flex items-center gap-2" id="btn-ping-test" type="button">
+<span class="material-symbols-outlined text-base">network_check</span>
+<span>Uji Coba Tautan (Live Ping)</span>
+</button>
+<button class="px-space-md py-space-sm rounded-xl bg-surface-container text-primary font-body-sm-semibold text-body-sm hover:bg-surface-subtle transition-all flex items-center gap-2" onclick="updateMockup();" type="button">
+<span class="material-symbols-outlined text-base">autorenew</span>
+<span>Refresh Mockup</span>
+</button>
+</div>
+</form>
+</div>
+<!-- Registered QR Code List & Real-time Scan Audit Table -->
+<div class="bg-surface-card rounded-2xl p-space-lg shadow-sm border border-surface-subtle space-y-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm pb-space-sm border-b border-surface-subtle">
+<div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface font-bold">Daftar QR Meja &amp; Metrik Pemindaian</h3>
+<p class="font-caption text-caption text-text-muted">Data agregat routing dinamis dan keaktifan titik duduk pelanggan</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-caption text-caption text-text-muted">Diperbarui: 2 mnt lalu</span>
+<button class="p-1 rounded-lg bg-surface-canvas hover:bg-surface-subtle text-primary" type="button">
+<span class="material-symbols-outlined text-lg">refresh</span>
+</button>
+</div>
+</div>
+<!-- Table Wrapper -->
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="text-caption font-caption text-text-muted uppercase border-b border-surface-subtle">
+<th class="pb-3 font-semibold">Titik Meja &amp; Lokasi</th>
+<th class="pb-3 font-semibold">Target Route Dinamis</th>
+<th class="pb-3 font-semibold text-right">Scan Hari Ini</th>
+<th class="pb-3 font-semibold text-center">Status</th>
+<th class="pb-3 font-semibold text-right">Aksi Cepat</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-subtle text-body-sm">
+<!-- Row 1: Meja 01 -->
+<tr class="hover:bg-surface-canvas/50 transition-colors">
+<td class="py-3.5">
+<div class="font-body-sm-semibold text-on-surface">Meja 01</div>
+<div class="font-caption text-caption text-text-muted">Serambi Depan</div>
+</td>
+<td class="py-3.5 font-price-sm text-price-sm text-on-surface-variant">
+                    kama.yk/hub?table=01
+                  </td>
+<td class="py-3.5 text-right font-price-sm text-price-sm font-bold text-on-surface">
+                    24
+                  </td>
+<td class="py-3.5 text-center">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-caption font-caption font-semibold bg-status-open-bg text-status-open-text">
+<span class="w-1.5 h-1.5 rounded-full bg-status-open-text"></span> Aktif
+                    </span>
+</td>
+<td class="py-3.5 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 rounded-lg hover:bg-surface-subtle text-text-muted hover:text-primary" title="Unduh SVG Vector" type="button">
+<span class="material-symbols-outlined text-lg">download</span>
+</button>
+<button class="p-1.5 rounded-lg hover:bg-surface-subtle text-text-muted hover:text-primary" title="Salin Tautan" type="button">
+<span class="material-symbols-outlined text-lg">link</span>
+</button>
+<button class="p-1.5 rounded-lg hover:bg-surface-subtle text-text-muted hover:text-secondary" onclick="editTableQuick('01', 'Meja Serambi (Outdoor)', 'hub')" title="Edit Routing" type="button">
+<span class="material-symbols-outlined text-lg">edit</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2: Meja 07 -->
+<tr class="hover:bg-surface-canvas/50 transition-colors bg-badge-highlight-bg/30">
+<td class="py-3.5">
+<div class="font-body-sm-semibold text-secondary flex items-center gap-1">
+<span>Meja 07</span>
+<span class="text-[10px] bg-secondary-fixed text-on-secondary-fixed px-1.5 rounded-full font-bold">Preview</span>
+</div>
+<div class="font-caption text-caption text-text-muted">Serambi Teduh / Stopkontak</div>
+</td>
+<td class="py-3.5 font-price-sm text-price-sm text-secondary font-semibold">
+                    kama.yk/hub?table=07
+                  </td>
+<td class="py-3.5 text-right font-price-sm text-price-sm font-bold text-secondary">
+                    42
+                  </td>
+<td class="py-3.5 text-center">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-caption font-caption font-semibold bg-status-open-bg text-status-open-text">
+<span class="w-1.5 h-1.5 rounded-full bg-status-open-text animate-pulse"></span> Aktif
+                    </span>
+</td>
+<td class="py-3.5 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 rounded-lg hover:bg-surface-subtle text-text-muted hover:text-primary" title="Unduh SVG Vector" type="button">
+<span class="material-symbols-outlined text-lg">download</span>
+</button>
+<button class="p-1.5 rounded-lg hover:bg-surface-subtle text-text-muted hover:text-primary" title="Salin Tautan" type="button">
+<span class="material-symbols-outlined text-lg">link</span>
+</button>
+<button class="p-1.5 rounded-lg hover:bg-surface-subtle text-text-muted hover:text-secondary" onclick="editTableQuick('07', 'Meja Serambi (Outdoor)', 'hub')" title="Edit Routing" type="button">
+<span class="material-symbols-outlined text-lg">edit</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3: Slow Bar #01 -->
+<tr class="hover:bg-surface-canvas/50 transition-colors">
+<td class="py-3.5">
+<div class="font-body-sm-semibold text-on-surface">Meja Bar #01</div>
+<div class="font-caption text-caption text-text-muted">Slow Bar Seduh Manual</div>
+</td>
+<td class="py-3.5 font-price-sm text-price-sm text-on-surface-variant">
+                    kama.yk/menu?table=bar01
+                  </td>
+<td class="py-3.5 text-right font-price-sm text-price-sm font-bold text-on-surface">
+                    31
+                  </td>
+<td class="py-3.5 text-center">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-caption font-caption font-semibold bg-status-open-bg text-status-open-text">
+<span class="w-1.5 h-1.5 rounded-full bg-status-open-text"></span> Aktif
+                    </span>
+</td>
+<td class="py-3.5 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 rounded-lg hover:bg-surface-subtle text-text-muted hover:text-primary" title="Unduh SVG Vector" type="button">
+<span class="material-symbols-outlined text-lg">download</span>
+</button>
+<button class="p-1.5 rounded-lg hover:bg-surface-subtle text-text-muted hover:text-primary" title="Salin Tautan" type="button">
+<span class="material-symbols-outlined text-lg">link</span>
+</button>
+<button class="p-1.5 rounded-lg hover:bg-surface-subtle text-text-muted hover:text-secondary" onclick="editTableQuick('bar01', 'Meja Bar Indoor (AC)', 'menu')" title="Edit Routing" type="button">
+<span class="material-symbols-outlined text-lg">edit</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4: Meja 04 -->
+<tr class="hover:bg-surface-canvas/50 transition-colors">
+<td class="py-3.5">
+<div class="font-body-sm-semibold text-on-surface">Meja 04</div>
+<div class="font-caption text-caption text-text-muted">Indoor AC Sejuk</div>
+</td>
+<td class="py-3.5 font-price-sm text-price-sm text-on-surface-variant">
+                    kama.yk/hub?table=04
+                  </td>
+<td class="py-3.5 text-right font-price-sm text-price-sm font-bold text-on-surface">
+                    19
+                  </td>
+<td class="py-3.5 text-center">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-caption font-caption font-semibold bg-status-open-bg text-status-open-text">
+<span class="w-1.5 h-1.5 rounded-full bg-status-open-text"></span> Aktif
+                    </span>
+</td>
+<td class="py-3.5 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 rounded-lg hover:bg-surface-subtle text-text-muted hover:text-primary" title="Unduh SVG Vector" type="button">
+<span class="material-symbols-outlined text-lg">download</span>
+</button>
+<button class="p-1.5 rounded-lg hover:bg-surface-subtle text-text-muted hover:text-primary" title="Salin Tautan" type="button">
+<span class="material-symbols-outlined text-lg">link</span>
+</button>
+<button class="p-1.5 rounded-lg hover:bg-surface-subtle text-text-muted hover:text-secondary" onclick="editTableQuick('04', 'Meja Bar Indoor (AC)', 'hub')" title="Edit Routing" type="button">
+<span class="material-symbols-outlined text-lg">edit</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 5: Standee Kasir -->
+<tr class="hover:bg-surface-canvas/50 transition-colors">
+<td class="py-3.5">
+<div class="font-body-sm-semibold text-on-surface">Standee Kasir</div>
+<div class="font-caption text-caption text-text-muted">Meja Kasir &amp; Takeaway</div>
+</td>
+<td class="py-3.5 font-price-sm text-price-sm text-on-surface-variant">
+                    kama.yk/hub?src=cashier
+                  </td>
+<td class="py-3.5 text-right font-price-sm text-price-sm font-bold text-on-surface">
+                    55
+                  </td>
+<td class="py-3.5 text-center">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-caption font-caption font-semibold bg-status-open-bg text-status-open-text">
+<span class="w-1.5 h-1.5 rounded-full bg-status-open-text"></span> Aktif
+                    </span>
+</td>
+<td class="py-3.5 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 rounded-lg hover:bg-surface-subtle text-text-muted hover:text-primary" title="Unduh SVG Vector" type="button">
+<span class="material-symbols-outlined text-lg">download</span>
+</button>
+<button class="p-1.5 rounded-lg hover:bg-surface-subtle text-text-muted hover:text-primary" title="Salin Tautan" type="button">
+<span class="material-symbols-outlined text-lg">link</span>
+</button>
+<button class="p-1.5 rounded-lg hover:bg-surface-subtle text-text-muted hover:text-secondary" onclick="editTableQuick('cashier', 'Standee Kasir &amp; Takeaway', 'hub')" title="Edit Routing" type="button">
+<span class="material-symbols-outlined text-lg">edit</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN: Standee Acrylic Physical Mockup (~40% => 5 cols) -->
+<div class="lg:col-span-5 space-y-space-md lg:sticky lg:top-20">
+<!-- Live Physical Mockup Card -->
+<div class="bg-surface-card rounded-2xl p-space-lg shadow-md border border-surface-subtle space-y-space-md">
+<div class="flex items-center justify-between pb-space-xs border-b border-surface-subtle">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary">visibility</span>
+<span class="font-body-sm-semibold text-body-sm-semibold text-on-surface">Pratinjau Fisik Standee Akrilik</span>
+</div>
+<span class="font-caption text-caption text-text-muted">Format A6 Tegak (105 × 148 mm)</span>
+</div>
+<!-- Physical Standee Visual Rendering -->
+<div class="relative flex flex-col items-center justify-center p-space-md bg-gradient-to-b from-surface-canvas via-surface-container/30 to-surface-canvas rounded-2xl">
+<!-- Acrylic Sheet Shell (A6 Proportion) -->
+<div class="relative w-full max-w-[290px] bg-surface rounded-2xl p-5 shadow-[0_16px_32px_-6px_rgba(56,35,20,0.18)] border border-surface-subtle text-center flex flex-col items-center transition-all duration-300" id="standee-acrylic-card">
+<!-- Subtle Acrylic Top Highlight Line -->
+<div class="absolute top-1 left-6 right-6 h-[2px] bg-gradient-to-r from-transparent via-white/80 to-transparent rounded-full"></div>
+<!-- Header Standee Brand -->
+<div class="w-8 h-8 rounded-xl bg-primary-container text-surface-bright flex items-center justify-center mb-1.5 shadow-sm">
+<span class="material-symbols-outlined text-base">local_cafe</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight font-extrabold leading-none">kama.yk</h2>
+<p class="font-caption text-[11px] text-text-muted mt-0.5 tracking-wider uppercase font-semibold">Tegalpanggung • Danurejan</p>
+<!-- Friendly Callout Banner -->
+<div class="mt-3 px-3 py-1 bg-badge-highlight-bg rounded-full border border-secondary/20">
+<p class="font-caption text-[11px] font-semibold text-secondary">Menu Segar • Live Status • KAMA AI</p>
+</div>
+<!-- HIGH-FIDELITY QR CODE GRAPHIC (Crisp Contrast Ratio 14:1) -->
+<div class="mt-4 p-3 bg-white rounded-2xl shadow-sm border border-surface-subtle flex flex-col items-center relative group">
+<!-- SVG QR Code Representation with high contrast and Kama.yk centered stamp -->
+<svg class="w-40 h-40" fill="none" viewbox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+<!-- Background -->
+<rect fill="white" height="160" rx="8" width="160"></rect>
+<!-- Finder Patterns Top-Left -->
+<rect fill="#200f03" height="36" rx="4" width="36" x="12" y="12"></rect>
+<rect fill="white" height="24" rx="2" width="24" x="18" y="18"></rect>
+<rect fill="#200f03" height="14" rx="2" width="14" x="23" y="23"></rect>
+<!-- Finder Patterns Top-Right -->
+<rect fill="#200f03" height="36" rx="4" width="36" x="112" y="12"></rect>
+<rect fill="white" height="24" rx="2" width="24" x="118" y="18"></rect>
+<rect fill="#200f03" height="14" rx="2" width="14" x="123" y="23"></rect>
+<!-- Finder Patterns Bottom-Left -->
+<rect fill="#200f03" height="36" rx="4" width="36" x="12" y="112"></rect>
+<rect fill="white" height="24" rx="2" width="24" x="18" y="118"></rect>
+<rect fill="#200f03" height="14" rx="2" width="14" x="23" y="123"></rect>
+<!-- Stylized Data Modules Grid -->
+<g fill="#200f03">
+<!-- Timing Strips -->
+<rect height="5" rx="1" width="5" x="54" y="22"></rect>
+<rect height="5" rx="1" width="5" x="64" y="22"></rect>
+<rect height="5" rx="1" width="5" x="74" y="22"></rect>
+<rect height="5" rx="1" width="5" x="84" y="22"></rect>
+<rect height="5" rx="1" width="5" x="94" y="22"></rect>
+<rect height="5" rx="1" width="5" x="22" y="54"></rect>
+<rect height="5" rx="1" width="5" x="22" y="64"></rect>
+<rect height="5" rx="1" width="5" x="22" y="74"></rect>
+<rect height="5" rx="1" width="5" x="22" y="84"></rect>
+<rect height="5" rx="1" width="5" x="22" y="94"></rect>
+<!-- Data Blocks -->
+<rect height="5" rx="1" width="5" x="54" y="32"></rect>
+<rect height="5" rx="1" width="10" x="64" y="32"></rect>
+<rect height="5" rx="1" width="5" x="84" y="32"></rect>
+<rect height="5" rx="1" width="5" x="94" y="32"></rect>
+<rect height="5" rx="1" width="10" x="54" y="42"></rect>
+<rect height="5" rx="1" width="5" x="74" y="42"></rect>
+<rect height="5" rx="1" width="10" x="89" y="42"></rect>
+<rect height="5" rx="1" width="5" x="12" y="54"></rect>
+<rect height="5" rx="1" width="5" x="32" y="54"></rect>
+<rect height="5" rx="1" width="5" x="42" y="54"></rect>
+<rect height="5" rx="1" width="10" x="112" y="54"></rect>
+<rect height="5" rx="1" width="15" x="127" y="54"></rect>
+<rect height="5" rx="1" width="10" x="12" y="64"></rect>
+<rect height="5" rx="1" width="5" x="32" y="64"></rect>
+<rect height="5" rx="1" width="10" x="47" y="64"></rect>
+<rect height="5" rx="1" width="5" x="107" y="64"></rect>
+<rect height="5" rx="1" width="10" x="122" y="64"></rect>
+<rect height="5" rx="1" width="5" x="137" y="64"></rect>
+<rect height="5" rx="1" width="5" x="12" y="74"></rect>
+<rect height="5" rx="1" width="10" x="27" y="74"></rect>
+<rect height="5" rx="1" width="5" x="42" y="74"></rect>
+<rect height="5" rx="1" width="5" x="112" y="74"></rect>
+<rect height="5" rx="1" width="10" x="132" y="74"></rect>
+<rect height="5" rx="1" width="10" x="12" y="84"></rect>
+<rect height="5" rx="1" width="5" x="37" y="84"></rect>
+<rect height="5" rx="1" width="10" x="107" y="84"></rect>
+<rect height="5" rx="1" width="5" x="127" y="84"></rect>
+<rect height="5" rx="1" width="10" x="54" y="104"></rect>
+<rect height="5" rx="1" width="5" x="74" y="104"></rect>
+<rect height="5" rx="1" width="5" x="89" y="104"></rect>
+<rect height="5" rx="1" width="10" x="104" y="104"></rect>
+<rect height="5" rx="1" width="15" x="124" y="104"></rect>
+<rect height="5" rx="1" width="5" x="54" y="114"></rect>
+<rect height="5" rx="1" width="15" x="69" y="114"></rect>
+<rect height="5" rx="1" width="5" x="94" y="114"></rect>
+<rect height="5" rx="1" width="10" x="109" y="114"></rect>
+<rect height="5" rx="1" width="5" x="129" y="114"></rect>
+<rect height="5" rx="1" width="10" x="54" y="124"></rect>
+<rect height="5" rx="1" width="10" x="74" y="124"></rect>
+<rect height="5" rx="1" width="10" x="94" y="124"></rect>
+<rect height="5" rx="1" width="5" x="114" y="124"></rect>
+<rect height="5" rx="1" width="10" x="129" y="124"></rect>
+<rect height="5" rx="1" width="15" x="54" y="134"></rect>
+<rect height="5" rx="1" width="5" x="79" y="134"></rect>
+<rect height="5" rx="1" width="15" x="89" y="134"></rect>
+<rect height="5" rx="1" width="15" x="114" y="134"></rect>
+</g>
+<!-- Kama Center Logo Badge (ECC High Tolerant) -->
+<circle cx="80" cy="80" fill="white" r="16" stroke="#382314" stroke-width="2"></circle>
+<circle cx="80" cy="80" fill="#9d431b" r="13"></circle>
+<text fill="white" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="800" text-anchor="middle" x="80" y="84">kama</text>
+</svg>
+<div class="mt-1 text-[10px] font-price-sm text-text-muted">ECC Level H • High 30%</div>
+</div>
+<!-- Table Tag on Standee -->
+<div class="mt-3">
+<span class="font-headline-lg text-headline-lg text-primary font-extrabold tracking-tight block" id="standee-table-tag">
+                  MEJA 07
+                </span>
+<span class="font-caption text-caption text-text-muted font-medium" id="standee-zone-tag">
+                  SERAMBI TEDUH
+                </span>
+</div>
+<!-- 3-Step Simple Instructions -->
+<div class="mt-3 pt-3 border-t border-surface-subtle w-full text-left space-y-1.5">
+<div class="flex items-start gap-2">
+<span class="w-4 h-4 rounded-full bg-surface-container text-primary font-caption text-[10px] font-bold flex items-center justify-center shrink-0 mt-0.5">1</span>
+<p class="font-caption text-[11px] text-on-surface leading-tight">Buka kamera ponsel Anda (tanpa perlu aplikasi khusus).</p>
+</div>
+<div class="flex items-start gap-2">
+<span class="w-4 h-4 rounded-full bg-surface-container text-primary font-caption text-[10px] font-bold flex items-center justify-center shrink-0 mt-0.5">2</span>
+<p class="font-caption text-[11px] text-on-surface leading-tight">Arahkan lensa ke QR Code di atas.</p>
+</div>
+<div class="flex items-start gap-2">
+<span class="w-4 h-4 rounded-full bg-surface-container text-primary font-caption text-[10px] font-bold flex items-center justify-center shrink-0 mt-0.5">3</span>
+<p class="font-caption text-[11px] text-on-surface leading-tight">Lihat ketersediaan menu terkini atau tanya ke KAMA AI.</p>
+</div>
+</div>
+<!-- WiFi Badge on Standee Bottom -->
+<div class="mt-3.5 w-full bg-surface-container-low px-2.5 py-1.5 rounded-xl border border-surface-subtle flex items-center justify-between">
+<div class="flex items-center gap-1.5 text-text-muted">
+<span class="material-symbols-outlined text-sm">wifi</span>
+<span class="font-caption text-[10px] font-semibold text-on-surface">kama_yk_guest</span>
+</div>
+<div class="font-caption text-[10px] font-price-sm text-secondary font-bold">
+                  serambidanurejan
+                </div>
+</div>
+</div>
+<!-- Standee Solid Teak Wood Base (Base Kayu Jati Danurejan) -->
+<div class="w-64 h-5 bg-gradient-to-r from-[#3a2012] via-[#543821] to-[#2e180b] rounded-md shadow-lg -mt-1 flex items-center justify-center z-10">
+<div class="w-56 h-[1.5px] bg-[#6d492c]/50"></div>
+</div>
+<!-- Shadow of wooden base on table -->
+<div class="w-60 h-2 bg-primary/20 blur-sm rounded-full -mt-0.5"></div>
+</div>
+<!-- Standee Print Export Actions -->
+<div class="space-y-space-xs pt-space-xs">
+<button class="w-full px-space-md py-3 rounded-xl bg-secondary hover:bg-accent-terracotta-hover text-on-secondary font-body-sm-semibold text-body-sm transition-all flex items-center justify-center gap-2 shadow-sm" type="button">
+<span class="material-symbols-outlined text-base">picture_as_pdf</span>
+<span>Unduh Standee Meja (PDF 300 DPI)</span>
+</button>
+<div class="grid grid-cols-2 gap-space-xs">
+<button class="w-full px-space-sm py-2.5 rounded-xl bg-surface-canvas hover:bg-surface-subtle text-primary border border-surface-subtle font-body-sm-semibold text-body-sm transition-all flex items-center justify-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-base">file_download</span>
+<span>Unduh Vector SVG</span>
+</button>
+<button class="w-full px-space-sm py-2.5 rounded-xl bg-primary-container hover:bg-primary-dark text-on-primary font-body-sm-semibold text-body-sm transition-all flex items-center justify-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-base">print</span>
+<span>Batch PDF (Meja 01-12)</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Additional Operational Verification Note Card -->
+<div class="bg-surface-container-low rounded-2xl p-space-md border border-surface-subtle flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-secondary shrink-0 mt-0.5">lightbulb</span>
+<div class="space-y-1">
+<h5 class="font-body-sm-semibold text-body-sm-semibold text-on-surface">SOP Pemasangan Akrilik Tegalpanggung</h5>
+<p class="font-caption text-caption text-text-muted leading-relaxed">
+              Pasang dudukan kayu jati tegak lurus searah pandang tamu yang duduk. Posisi sudut kemiringan akrilik 75° terbukti optimal menangkal pantulan sinar matahari sore serambi.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Client-side Interactive Synchronization Logic -->
+<script>
+    function updateMockup() {
+      const tableSelect = document.getElementById('table-number');
+      const tableArea = document.getElementById('table-area');
+      const selectedTable = tableSelect.value;
+      const selectedAreaText = tableArea.options[tableArea.selectedIndex].text;
+      
+      const routeRadio = document.querySelector('input[name="route-option"]:checked');
+      const routeVal = routeRadio ? routeRadio.value : 'hub';
+
+      // Update URL Preview
+      const urlPreview = document.getElementById('target-url-preview');
+      const generatedUrl = `https://kama.yk/${routeVal}?table=${selectedTable}&utm_source=qr_table_${selectedTable}&utm_medium=standee_acrylic`;
+      urlPreview.innerText = generatedUrl;
+
+      // Update Standee Preview Text
+      const standeeTag = document.getElementById('standee-table-tag');
+      const standeeZone = document.getElementById('standee-zone-tag');
+
+      if (selectedTable.startsWith('bar')) {
+        standeeTag.innerText = `SLOW BAR #${selectedTable.replace('bar', '')}`;
+      } else if (selectedTable === 'cashier') {
+        standeeTag.innerText = 'STANDEE KASIR';
+      } else {
+        standeeTag.innerText = `MEJA ${selectedTable.toUpperCase()}`;
+      }
+
+      standeeZone.innerText = selectedAreaText.toUpperCase();
+    }
+
+    // Quick edit from data table
+    function editTableQuick(tableId, areaName, route) {
+      const tableSelect = document.getElementById('table-number');
+      const tableArea = document.getElementById('table-area');
+      
+      tableSelect.value = tableId;
+      for (let i = 0; i < tableArea.options.length; i++) {
+        if (tableArea.options[i].text.includes(areaName.split(' ')[0])) {
+          tableArea.selectedIndex = i;
+          break;
+        }
+      }
+
+      // Check route radio
+      const targetRadio = document.querySelector(`input[name="route-option"][value="${route}"]`);
+      if (targetRadio) {
+        targetRadio.checked = true;
+        // Trigger visual style update on radio cards
+        document.querySelectorAll('#route-selector label').forEach(lbl => {
+          lbl.classList.remove('border-secondary', 'bg-badge-highlight-bg');
+          lbl.classList.add('border-surface-subtle', 'bg-surface-canvas');
+          const chk = lbl.querySelector('span.rounded-full');
+          if (chk) chk.classList.add('hidden');
+        });
+        const parentLbl = targetRadio.closest('label');
+        if (parentLbl) {
+          parentLbl.classList.remove('border-surface-subtle', 'bg-surface-canvas');
+          parentLbl.classList.add('border-secondary', 'bg-badge-highlight-bg');
+          const chk = parentLbl.querySelector('span.rounded-full');
+          if (chk) chk.classList.remove('hidden');
+        }
+      }
+
+      updateMockup();
+      window.scrollTo({ top: 120, behavior: 'smooth' });
+    }
+
+    // Attach listeners once DOM is ready
+    document.addEventListener('DOMContentLoaded', () => {
+      const tableSelect = document.getElementById('table-number');
+      const tableArea = document.getElementById('table-area');
+      
+      if (tableSelect) tableSelect.addEventListener('change', updateMockup);
+      if (tableArea) tableArea.addEventListener('change', updateMockup);
+
+      document.querySelectorAll('input[name="route-option"]').forEach(radio => {
+        radio.addEventListener('change', (e) => {
+          document.querySelectorAll('#route-selector label').forEach(lbl => {
+            lbl.classList.remove('border-secondary', 'bg-badge-highlight-bg');
+            lbl.classList.add('border-surface-subtle', 'bg-surface-canvas');
+            const chk = lbl.querySelector('span.rounded-full');
+            if (chk) chk.classList.add('hidden');
+          });
+          const parentLbl = e.target.closest('label');
+          if (parentLbl) {
+            parentLbl.classList.remove('border-surface-subtle', 'bg-surface-canvas');
+            parentLbl.classList.add('border-secondary', 'bg-badge-highlight-bg');
+            const chk = parentLbl.querySelector('span.rounded-full');
+            if (chk) chk.classList.remove('hidden');
+          }
+          updateMockup();
+        });
+      });
+
+      const btnPing = document.getElementById('btn-ping-test');
+      if (btnPing) {
+        btnPing.addEventListener('click', () => {
+          btnPing.innerHTML = '<span class="material-symbols-outlined text-base animate-spin">refresh</span><span>Memeriksa Respons...</span>';
+          setTimeout(() => {
+            btnPing.innerHTML = '<span class="material-symbols-outlined text-base text-status-open-text">check_circle</span><span>200 OK (22ms via Danurejan)</span>';
+            setTimeout(() => {
+              btnPing.innerHTML = '<span class="material-symbols-outlined text-base">network_check</span><span>Uji Coba Tautan (Live Ping)</span>';
+            }, 3000);
+          }, 600);
+        });
+      }
+
+      const btnSave = document.getElementById('btn-save-config');
+      if (btnSave) {
+        btnSave.addEventListener('click', () => {
+          btnSave.innerHTML = '<span class="material-symbols-outlined text-base">done_all</span><span>Tersimpan di Cloud</span>';
+          setTimeout(() => {
+            btnSave.innerHTML = '<span class="material-symbols-outlined text-base">save</span><span>Simpan Konfigurasi Dinamis</span>';
+          }, 2000);
+        });
+      }
+    });
+  </script>
+</div></main></div></body></html>

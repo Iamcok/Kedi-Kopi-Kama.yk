@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_blank" name="shell-type"/><title>kama.yk | Portal Keamanan &amp; Autentikasi</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-bright":"#fff8f5","surface-card":"#FFFFFF","text-muted":"#6E6259","outline":"#81756d","on-primary-container":"#a88874","secondary":"#9d431b","on-secondary-container":"#732600","on-secondary":"#ffffff","status-pending-bg":"#FFF3D6","surface-container-lowest":"#ffffff","accent-terracotta-hover":"#A54B24","surface-variant":"#f1dfd5","inverse-primary":"#e3bfa9","status-closed-text":"#A63228","primary-fixed":"#ffdcc6","background":"#fff8f5","on-tertiary":"#ffffff","status-open-border":"#C4E3CE","secondary-fixed-dim":"#ffb599","error":"#ba1a1a","secondary-fixed":"#ffdbce","secondary-container":"#fe8c5e","primary-fixed-dim":"#e3bfa9","surface-container-highest":"#f1dfd5","on-primary-fixed":"#2a1709","on-background":"#231a14","surface-subtle":"#F0EAE1","error-container":"#ffdad6","outline-variant":"#d3c4bb","status-open-text":"#2E6B47","on-error-container":"#93000a","inverse-surface":"#392e28","tertiary":"#001809","status-pending-accent":"#B88214","on-tertiary-fixed":"#00210f","on-secondary-fixed":"#370e00","on-surface":"#231a14","surface-container-low":"#fff1ea","badge-highlight-bg":"#FDF1EB","tertiary-fixed":"#b0f1c4","primary-container":"#382314","status-special-border":"#FBE1A8","tertiary-fixed-dim":"#95d5a9","on-secondary-fixed-variant":"#7e2c04","status-closed-border":"#F3C2BE","status-open-bg":"#E8F4EC","on-primary":"#ffffff","surface-container":"#fdeae0","primary-light":"#543821","surface-tint":"#745946","on-surface-variant":"#4f453e","on-tertiary-fixed-variant":"#0f5130","surface-container-high":"#f7e5da","inverse-on-surface":"#ffede4","primary-dark":"#23150A","surface-dim":"#e8d7cc","on-tertiary-container":"#5e9c74","tertiary-container":"#002f18","status-closed-bg":"#FBEAE8","surface":"#fff8f5","on-error":"#ffffff","primary":"#200f03","status-pending-text":"#8F6306","surface-canvas":"#F9F6F0","status-special-bg":"#FEF6E7","on-primary-fixed-variant":"#5a4130"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{gutter:"1rem","space-xs":"0.25rem","space-lg":"1.5rem","gutter-desktop":"1.5rem","space-md":"1rem","space-xl":"2rem","space-sm":"0.5rem","space-2xl":"3rem","space-3xl":"4rem","margin-desktop":"2.5rem",margin:"1rem","margin-tablet":"1.5rem"},fontFamily:{"body-sm-semibold":["Plus Jakarta Sans"],"headline-2xl-mobile":["Plus Jakarta Sans"],"price-sm":["JetBrains Mono"],"headline-lg":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],caption:["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"body-md-medium":["Plus Jakarta Sans"],"headline-xl":["Plus Jakarta Sans"],"price-md":["JetBrains Mono"],"headline-2xl":["Plus Jakarta Sans"]},fontSize:{"body-sm-semibold":["14px",{lineHeight:"20px",letterSpacing:"0.005em",fontWeight:"600"}],"headline-2xl-mobile":["26px",{lineHeight:"34px",letterSpacing:"-0.02em",fontWeight:"800"}],"price-sm":["13px",{lineHeight:"18px",letterSpacing:"0.0em",fontWeight:"600"}],"headline-lg":["20px",{lineHeight:"28px",letterSpacing:"-0.01em",fontWeight:"700"}],"body-sm":["14px",{lineHeight:"20px",letterSpacing:"0.005em",fontWeight:"400"}],caption:["12px",{lineHeight:"16px",letterSpacing:"0.02em",fontWeight:"500"}],"body-md":["16px",{lineHeight:"24px",letterSpacing:"0.0em",fontWeight:"400"}],"body-md-medium":["16px",{lineHeight:"24px",letterSpacing:"0.0em",fontWeight:"500"}],"headline-xl":["24px",{lineHeight:"32px",letterSpacing:"-0.015em",fontWeight:"700"}],"price-md":["16px",{lineHeight:"20px",letterSpacing:"0.0em",fontWeight:"700"}],"headline-2xl":["32px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"800"}]}}}};</script></head><body class="min-h-full bg-surface-canvas font-body-md text-on-surface antialiased flex flex-col justify-between selection:bg-secondary-fixed selection:text-on-secondary-fixed"><header class="w-full bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(56,35,20,0.04)] py-space-md px-margin md:px-margin-desktop"><div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm"><div class="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-surface shadow-[0_2px_8px_rgba(56,35,20,0.12)]"><span class="material-symbols-outlined text-[20px]">local_cafe</span></div><div><span class="font-headline-lg text-headline-lg tracking-tight text-primary">kama<span class="text-secondary">.yk</span></span><span class="hidden sm:inline-block ml-space-sm font-caption text-caption text-text-muted">Tegalpanggung • Danurejan</span></div></div><div class="flex flex-wrap items-center justify-center gap-space-xs sm:gap-space-sm"><div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-status-open-bg text-status-open-text font-caption text-caption"><span class="w-1.5 h-1.5 rounded-full bg-status-open-text animate-pulse"></span><span>Encrypted Session</span></div><div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-caption text-caption"><span class="material-symbols-outlined text-[14px]">hub</span><span>Node Tegalpanggung</span></div><div class="hidden lg:inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-low text-text-muted font-caption text-caption"><span class="material-symbols-outlined text-[14px]">verified_user</span><span>Danurejan Mesh Hub</span></div></div></div></header><main class="flex-1 w-full max-w-7xl mx-auto px-margin md:px-margin-desktop py-space-xl flex items-center justify-center"><div class="flex flex-col w-full">
+<div class="w-full max-w-6xl mx-auto flex flex-col gap-space-lg">
+<!-- Top Minimal Status Bar -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm pb-space-sm px-space-xs">
+<div class="flex items-center gap-space-sm">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-primary-container text-surface-bright shadow-sm">
+<span class="material-symbols-outlined text-[17px]">security</span>
+</span>
+<div>
+<span class="font-headline-lg text-headline-lg tracking-tight text-primary">Portal Operasional kama<span class="text-secondary">.yk</span></span>
+<span class="font-caption text-caption text-text-muted ml-2">Node Tegalpanggung • TLS 1.3 Active</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md font-caption text-caption text-text-muted">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-status-open-bg text-status-open-text font-body-sm-semibold text-caption">
+<span class="w-1.5 h-1.5 rounded-full bg-status-open-text animate-ping"></span>
+          Jaringan Kasir Internal Valid
+        </span>
+<span class="font-price-sm text-price-sm text-text-muted" id="realtime-clock">WIB --:--:--</span>
+</div>
+</div>
+<!-- Main Authentication Split Architecture -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-stretch">
+<!-- Sisi Kiri: Editorial Identity & Separation of Duties (PRD FR-10.1-6) -->
+<div class="lg:col-span-6 flex flex-col justify-between p-space-xl sm:p-space-2xl rounded-2xl bg-surface-container-low shadow-sm relative overflow-hidden">
+<!-- Visual Backdrop Ambience -->
+<div class="absolute -right-16 -bottom-16 w-80 h-80 rounded-full bg-surface-container opacity-60 blur-3xl pointer-events-none"></div>
+<div class="absolute top-0 right-0 p-space-md opacity-20 pointer-events-none">
+<span class="material-symbols-outlined text-[120px] text-primary">local_cafe</span>
+</div>
+<div class="flex flex-col gap-space-lg relative z-10">
+<!-- Kedai Identity Capsule -->
+<div>
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-badge-highlight-bg text-secondary font-caption text-caption mb-space-sm">
+<span class="material-symbols-outlined text-[14px]">nest_eco_leaf</span>
+<span>Merajut Asa di Danurejan • Est. 2024</span>
+</div>
+<h1 class="font-headline-2xl text-headline-2xl text-primary tracking-tight">
+              Akses Kendali Kedai, <br/>
+<span class="text-secondary">Kenyamanan &amp; Ketepatan Rasa.</span>
+</h1>
+<p class="font-body-md text-body-md text-text-muted mt-space-sm">
+              Sistem manajemen internal terenkripsi untuk kesinambungan operasional bar, sinkronisasi stok biji kopi, dan tata kelola transparansi bisnis.
+            </p>
+</div>
+<!-- Role Separation Cards (PRD FR-10.1 - FR-10.6) -->
+<div class="flex flex-col gap-space-sm">
+<!-- Owner Privilege Card -->
+<div class="p-space-md rounded-xl bg-surface-card shadow-sm flex flex-col gap-space-xs transition-all hover:shadow-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-8 h-8 rounded-lg bg-primary-container text-surface-bright flex items-center justify-center font-caption">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</span>
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary text-sm sm:text-base">Owner (Mas Hendra)</h2>
+<span class="font-caption text-caption text-text-muted">Hak Akses Utama &amp; Penentu Kebijakan</span>
+</div>
+</div>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-badge-highlight-bg text-secondary font-caption text-caption">
+                  Full Authority
+                </span>
+</div>
+<ul class="font-body-sm text-body-sm text-on-surface-variant flex flex-col gap-1 pl-10 mt-1">
+<li class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[15px] text-secondary">check_circle</span>
+<span>Otoritas Final Penetapan Harga Menu (PRD F-02)</span>
+</li>
+<li class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[15px] text-secondary">check_circle</span>
+<span>Persetujuan Audit Operasional &amp; Kebijakan (PRD F-10)</span>
+</li>
+<li class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[15px] text-secondary">check_circle</span>
+<span>Konfigurasi Jam Buka-Tutup &amp; Pengetahuan AI (PRD F-03, F-07)</span>
+</li>
+</ul>
+</div>
+<!-- Barista / Admin Privilege Card -->
+<div class="p-space-md rounded-xl bg-surface-card shadow-sm flex flex-col gap-space-xs transition-all hover:shadow-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-8 h-8 rounded-lg bg-surface-container text-primary flex items-center justify-center font-caption">
+<span class="material-symbols-outlined text-[18px]">badge</span>
+</span>
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary text-sm sm:text-base">Admin / Barista (Raka &amp; Bayu)</h2>
+<span class="font-caption text-caption text-text-muted">Aktivitas Meja Bar &amp; Kasir Harian</span>
+</div>
+</div>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-caption text-caption">
+                  Shift Operator
+                </span>
+</div>
+<ul class="font-body-sm text-body-sm text-on-surface-variant flex flex-col gap-1 pl-10 mt-1">
+<li class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[15px] text-text-muted">sync</span>
+<span>Status Stok Habis &amp; Kasir Barista (PRD FR-02.5)</span>
+</li>
+<li class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[15px] text-text-muted">edit_note</span>
+<span>Draf Usulan Harga &amp; Draf Konten Sosmed (PRD F-05, F-06)</span>
+</li>
+<li class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[15px] text-text-muted">schedule</span>
+<span>Absensi Shift &amp; Log Perputaran Meja Seduh</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Security Guardrail Banner -->
+<div class="mt-space-lg pt-space-md flex items-start gap-3 text-text-muted relative z-10">
+<span class="material-symbols-outlined text-[20px] text-secondary shrink-0 mt-0.5">shield_lock</span>
+<p class="font-caption text-caption">
+<strong class="text-primary font-body-sm-semibold">Protokol Keamanan Kedai:</strong> Kunci API KAMA AI dan basis data transaksi diamankan melalui KMS Server-side. Hindari penggunaan perangkat pribadi tanpa izin shift.
+          </p>
+</div>
+</div>
+<!-- Sisi Kanan: Form Autentikasi Interaktif (PRD FR-04.1, FR-04.2, EC-11) -->
+<div class="lg:col-span-6 flex flex-col justify-center">
+<div class="p-space-xl sm:p-space-2xl rounded-2xl bg-surface-card shadow-md flex flex-col gap-space-lg">
+<!-- Form Header -->
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-body-sm-semibold text-secondary tracking-wider uppercase">Gerbang Masuk</span>
+<span class="inline-flex items-center gap-1 font-caption text-caption text-status-open-text px-2 py-0.5 rounded-full bg-status-open-bg">
+<span class="w-1.5 h-1.5 rounded-full bg-status-open-text"></span>
+                Zero-Trust Ready
+              </span>
+</div>
+<h2 class="font-headline-xl text-headline-xl text-primary">Verifikasi Identitas Pengelola</h2>
+<p class="font-body-sm text-body-sm text-text-muted">Pilih profil shift Anda untuk memuat wewenang yang sesuai.</p>
+</div>
+<!-- Quick Preset Switcher Tabs (PRD FR-10.1) -->
+<div class="p-1 rounded-xl bg-surface-container flex gap-1">
+<button class="flex-1 py-2 px-3 rounded-lg font-body-sm-semibold text-body-sm-semibold text-center transition-all bg-surface-card text-primary shadow-sm flex flex-col sm:flex-row items-center justify-center gap-1.5" id="tab-owner" onclick="switchRole('owner')" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">workspace_premium</span>
+<span>Mas Hendra</span>
+<span class="hidden sm:inline font-caption text-caption text-secondary font-normal">(Owner)</span>
+</button>
+<button class="flex-1 py-2 px-3 rounded-lg font-body-sm-semibold text-body-sm-semibold text-center transition-all text-text-muted hover:text-primary flex flex-col sm:flex-row items-center justify-center gap-1.5" id="tab-barista" onclick="switchRole('barista')" type="button">
+<span class="material-symbols-outlined text-[18px]">coffee_maker</span>
+<span>Barista Shift</span>
+<span class="hidden sm:inline font-caption text-caption text-text-muted font-normal">(Raka / Bayu)</span>
+</button>
+</div>
+<!-- Interactive Error Alert for EC-11 (Simulated Toggle) -->
+<div class="hidden p-space-md rounded-xl bg-status-closed-bg text-status-closed-text flex flex-col gap-1 animate-fadeIn" id="error-alert">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">error</span>
+<span class="font-body-sm-semibold text-body-sm-semibold">EC-11: Kredensial Shift Tidak Sesuai</span>
+</div>
+<p class="font-caption text-caption ml-7 text-on-surface">
+              Akses ditolak atau giliran shift meja bar Anda belum diaktifkan dalam jadwal hari ini. Harap konfirmasi ke Mas Hendra untuk otorisasi ulang token kasir.
+            </p>
+</div>
+<!-- Verification Information Note -->
+<div class="p-space-sm px-space-md rounded-xl bg-surface-container-low text-primary flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">lock_clock</span>
+<span class="font-caption text-caption text-text-muted">Audit trail otomatis tercatat (PRD FR-10.4)</span>
+</div>
+<span class="font-price-sm text-price-sm text-secondary">Sesi Kasir #YK42</span>
+</div>
+<!-- Login Form Content -->
+<form class="flex flex-col gap-space-md" id="login-form" onsubmit="handleLoginSubmit(event)">
+<!-- Email / ID Input -->
+<div class="flex flex-col gap-1.5">
+<label class="font-body-sm-semibold text-body-sm-semibold text-primary flex justify-between items-center" for="user-id">
+<span>ID Pengguna Kedai</span>
+<span class="font-caption text-caption text-text-muted" id="role-hint">Domain resmi: @kama.yk</span>
+</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined text-[20px] text-text-muted absolute left-3.5 pointer-events-none">alternate_email</span>
+<input class="w-full h-12 pl-11 pr-4 rounded-xl bg-surface-card text-on-surface font-body-md text-body-md shadow-sm outline-none transition-all placeholder:text-text-muted/60 focus:bg-surface-bright" id="user-id" name="user-id" placeholder="nama@kama.yk" required="" type="email" value="hendra@kama.yk"/>
+</div>
+</div>
+<!-- Password / PIN Input -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center">
+<label class="font-body-sm-semibold text-body-sm-semibold text-primary" for="password">PIN Keamanan / Sandi</label>
+<button class="font-caption text-caption text-secondary hover:underline" onclick="showHelpModal()" type="button">Lupa Kunci Sandi?</button>
+</div>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined text-[20px] text-text-muted absolute left-3.5 pointer-events-none">key</span>
+<input class="w-full h-12 pl-11 pr-12 rounded-xl bg-surface-card text-on-surface font-body-md text-body-md shadow-sm outline-none transition-all placeholder:text-text-muted/60 focus:bg-surface-bright" id="password" name="password" placeholder="Masukkan sandi otentikasi" required="" type="password" value="kamaDanurejan2025!"/>
+<button aria-label="Toggle visibility" class="absolute right-3.5 text-text-muted hover:text-primary transition-colors flex items-center justify-center p-1" onclick="togglePasswordVisibility()" type="button">
+<span class="material-symbols-outlined text-[20px]" id="eye-icon">visibility</span>
+</button>
+</div>
+</div>
+<!-- Remember Me / Shift Preservation Toggle -->
+<div class="flex items-center justify-between pt-1">
+<label class="flex items-center gap-2.5 cursor-pointer">
+<input checked="" class="w-4 h-4 rounded text-secondary bg-surface-card accent-secondary focus:ring-0 cursor-pointer" id="shift-persist" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Ingat shift kasir meja bar (12 Jam)</span>
+</label>
+<span class="font-caption text-caption text-text-muted hidden sm:inline">Auto-Logout Aktif</span>
+</div>
+<!-- Action Button Submit -->
+<button class="w-full h-12 mt-space-sm rounded-xl bg-primary text-surface-bright font-body-sm-semibold text-body-sm-semibold flex items-center justify-center gap-2 shadow-md hover:bg-primary-light active:scale-[0.99] transition-all" id="submit-btn" type="submit">
+<span id="btn-text">Masuk ke Dashboard Operasional</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+<!-- Test Trigger for EC-11 Simulation -->
+<div class="flex items-center justify-between pt-2">
+<button class="font-caption text-caption text-text-muted hover:text-secondary flex items-center gap-1 transition-colors" onclick="triggerEC11Simulation()" type="button">
+<span class="material-symbols-outlined text-[14px]">bug_report</span>
+<span>Simulasi Kegagalan EC-11</span>
+</button>
+<button class="font-caption text-caption text-secondary hover:underline flex items-center gap-1" onclick="openGuideModal()" type="button">
+<span class="material-symbols-outlined text-[14px]">menu_book</span>
+<span>Panduan Akses Meja Bar</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+<!-- Security & Terminal Information Bar -->
+<div class="p-space-md rounded-xl bg-surface-container flex flex-col md:flex-row items-center justify-between gap-space-sm text-center md:text-left">
+<div class="flex items-center gap-space-sm">
+<span class="w-2.5 h-2.5 rounded-full bg-status-open-text shrink-0"></span>
+<span class="font-caption text-caption text-primary">
+<strong class="font-body-sm-semibold">Jaringan Kedai Tervalidasi:</strong> IP 192.168.1.42 (Subnet Kasir Barista Tegalpanggung, Danurejan)
+        </span>
+</div>
+<div class="flex items-center gap-space-md font-caption text-caption text-text-muted">
+<span>KAMA KMS v2.4</span>
+<span>•</span>
+<span>Zero-Downtime Replication</span>
+<span>•</span>
+<a class="text-secondary hover:underline" href="javascript:void(0)" onclick="openSafetyModal()">Laporan Kendala Akses</a>
+</div>
+</div>
+</div>
+<!-- Micro Modal: SOP Meja Bar -->
+<div class="hidden fixed inset-0 z-50 bg-primary/40 backdrop-blur-sm flex items-center justify-center p-space-md" id="guide-modal">
+<div class="w-full max-w-md bg-surface-card rounded-2xl p-space-lg shadow-xl flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-8 h-8 rounded-lg bg-surface-container text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">info</span>
+</span>
+<h3 class="font-headline-lg text-headline-lg text-primary">Panduan Shift Meja Bar</h3>
+</div>
+<button class="text-text-muted hover:text-primary" onclick="closeGuideModal()" type="button">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="font-body-sm text-body-sm text-text-muted flex flex-col gap-2">
+<p>1. Barista pagi (Raka) wajib memasukkan status ketersediaan biji kopi lokal sebelum pukul 08:30 WIB.</p>
+<p>2. Perubahan harga menu tidak dapat dilakukan langsung oleh barista; sistem otomatis mengarahkan ke draf pengajuan untuk disetujui Mas Hendra (FR-02).</p>
+<p>3. Jika terjadi eror EC-11, pastikan router Wi-Fi kedai terhubung ke SSID internal <code class="bg-surface-container px-1 py-0.5 rounded text-primary">kama_internal_bar</code>.</p>
+</div>
+<button class="w-full py-2.5 rounded-xl bg-primary text-surface-bright font-body-sm-semibold text-body-sm-semibold hover:bg-primary-light" onclick="closeGuideModal()" type="button">
+        Saya Mengerti SOP Kedai
+      </button>
+</div>
+</div>
+</div>
+<script>
+  // Realtime WIB Clock for Barista & Manager precision
+  function updateLiveClock() {
+    const clockEl = document.getElementById('realtime-clock');
+    if (!clockEl) return;
+    const now = new Date();
+    const hours = String(now.getHours()).padStart(2, '0');
+    const minutes = String(now.getMinutes()).padStart(2, '0');
+    const seconds = String(now.getSeconds()).padStart(2, '0');
+    clockEl.innerText = `WIB ${hours}:${minutes}:${seconds}`;
+  }
+  setInterval(updateLiveClock, 1000);
+  updateLiveClock();
+
+  // Role preset switcher logic
+  let currentRole = 'owner';
+
+  function switchRole(role) {
+    currentRole = role;
+    const tabOwner = document.getElementById('tab-owner');
+    const tabBarista = document.getElementById('tab-barista');
+    const userInput = document.getElementById('user-id');
+    const errorAlert = document.getElementById('error-alert');
+
+    // Reset error banner upon switching
+    if (errorAlert) {
+      errorAlert.classList.add('hidden');
+    }
+
+    if (role === 'owner') {
+      tabOwner.className = 'flex-1 py-2 px-3 rounded-lg font-body-sm-semibold text-body-sm-semibold text-center transition-all bg-surface-card text-primary shadow-sm flex flex-col sm:flex-row items-center justify-center gap-1.5';
+      tabBarista.className = 'flex-1 py-2 px-3 rounded-lg font-body-sm-semibold text-body-sm-semibold text-center transition-all text-text-muted hover:text-primary flex flex-col sm:flex-row items-center justify-center gap-1.5';
+      userInput.value = 'hendra@kama.yk';
+      document.getElementById('btn-text').innerText = 'Masuk sebagai Owner Kedai';
+    } else {
+      tabBarista.className = 'flex-1 py-2 px-3 rounded-lg font-body-sm-semibold text-body-sm-semibold text-center transition-all bg-surface-card text-primary shadow-sm flex flex-col sm:flex-row items-center justify-center gap-1.5';
+      tabOwner.className = 'flex-1 py-2 px-3 rounded-lg font-body-sm-semibold text-body-sm-semibold text-center transition-all text-text-muted hover:text-primary flex flex-col sm:flex-row items-center justify-center gap-1.5';
+      userInput.value = 'barista.danurejan@kama.yk';
+      document.getElementById('btn-text').innerText = 'Masuk Shift Barista (Kasir)';
+    }
+  }
+
+  // Password visibility toggler
+  function togglePasswordVisibility() {
+    const passwordField = document.getElementById('password');
+    const eyeIcon = document.getElementById('eye-icon');
+    if (passwordField.type === 'password') {
+      passwordField.type = 'text';
+      eyeIcon.innerText = 'visibility_off';
+    } else {
+      passwordField.type = 'password';
+      eyeIcon.innerText = 'visibility';
+    }
+  }
+
+  // EC-11 Failure simulation toggle
+  function triggerEC11Simulation() {
+    const errorAlert = document.getElementById('error-alert');
+    if (errorAlert) {
+      errorAlert.classList.toggle('hidden');
+    }
+  }
+
+  // Submit Handler with Micro Feedback
+  function handleLoginSubmit(e) {
+    e.preventDefault();
+    const btn = document.getElementById('submit-btn');
+    const originalText = document.getElementById('btn-text').innerText;
+    
+    btn.disabled = true;
+    document.getElementById('btn-text').innerText = 'Memvalidasi Node Tegalpanggung...';
+
+    setTimeout(() => {
+      btn.disabled = false;
+      document.getElementById('btn-text').innerText = 'Akses Diberikan &bull; Membuka Portal...';
+      setTimeout(() => {
+        alert(`Otorisasi Berhasil: Selamat bertugas di kama.yk (${currentRole.toUpperCase()}). Mengarahkan ke Modul Operasional.`);
+        document.getElementById('btn-text').innerText = originalText;
+      }, 500);
+    }, 900);
+  }
+
+  // Modal Handlers
+  function openGuideModal() {
+    const modal = document.getElementById('guide-modal');
+    if (modal) modal.classList.remove('hidden');
+  }
+
+  function closeGuideModal() {
+    const modal = document.getElementById('guide-modal');
+    if (modal) modal.classList.add('hidden');
+  }
+
+  function showHelpModal() {
+    alert('Bantuan Pemulihan Sandi: Silakan minta pengaturan ulang PIN shift melalui kontak personal Mas Hendra atau Administrator Jaringan Danurejan.');
+  }
+
+  function openSafetyModal() {
+    alert('Laporan Kendala: Silakan hubungi meja dukungan internal kama.yk di nomor ekstensi internal #42 atau laporkan ke log shift kasir.');
+  }
+</script></main><footer class="w-full bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(56,35,20,0.04)] py-space-md px-margin md:px-margin-desktop"><div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-space-sm font-caption text-caption text-text-muted"><div class="flex items-center gap-space-sm"><span>© 2025 Kedai Kopi kama.yk</span><span>•</span><span>Sistem Autentikasi Internal v2.4</span></div><div class="flex items-center gap-space-md"><span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-status-open-text"></span><span>Mesh Operasional Normal</span></span><span class="font-price-sm text-price-sm text-text-muted">TPS-YK-02</span></div></div></footer></body></html>

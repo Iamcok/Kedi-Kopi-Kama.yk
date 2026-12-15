@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "status-open-bg": "#E8F4EC", "status-special-border": "#FBE1A8", "inverse-surface": "#392e28", "primary": "#200f03", "on-surface-variant": "#4f453e", "tertiary-fixed": "#b0f1c4", "on-primary-fixed": "#2a1709", "surface-bright": "#fff8f5", "on-secondary": "#ffffff", "outline-variant": "#d3c4bb", "inverse-primary": "#e3bfa9", "on-secondary-container": "#732600", "surface-container-highest": "#f1dfd5", "status-closed-text": "#A63228", "primary-fixed": "#ffdcc6", "accent-terracotta-hover": "#A54B24", "tertiary": "#001809", "status-pending-text": "#8F6306", "error-container": "#ffdad6", "outline": "#81756d", "on-secondary-fixed": "#370e00", "on-error": "#ffffff", "primary-fixed-dim": "#e3bfa9", "surface-tint": "#745946", "secondary-fixed": "#ffdbce", "on-primary": "#ffffff", "surface-container-low": "#fff1ea", "on-secondary-fixed-variant": "#7e2c04", "surface-dim": "#e8d7cc", "inverse-on-surface": "#ffede4", "badge-highlight-bg": "#FDF1EB", "primary-light": "#543821", "tertiary-container": "#002f18", "surface-canvas": "#F9F6F0", "surface-card": "#FFFFFF", "on-surface": "#231a14", "on-primary-fixed-variant": "#5a4130", "status-open-text": "#2E6B47", "status-pending-accent": "#B88214", "on-tertiary-fixed": "#00210f", "status-pending-bg": "#FFF3D6", "on-background": "#231a14", "surface-variant": "#f1dfd5", "on-tertiary": "#ffffff", "status-open-border": "#C4E3CE", "primary-container": "#382314", "on-error-container": "#93000a", "surface": "#fff8f5", "surface-container-lowest": "#ffffff", "secondary-fixed-dim": "#ffb599", "surface-container-high": "#f7e5da", "surface-container": "#fdeae0", "on-tertiary-container": "#5e9c74", "secondary": "#9d431b", "background": "#fff8f5", "on-tertiary-fixed-variant": "#0f5130", "status-closed-border": "#F3C2BE", "primary-dark": "#23150A", "status-special-bg": "#FEF6E7", "text-muted": "#6E6259", "surface-subtle": "F0EAE1", "tertiary-fixed-dim": "#95d5a9", "status-closed-bg": "#FBEAE8", "on-primary-container": "#a88874", "secondary-container": "#fe8c5e", "error": "#ba1a1a" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-lg": "1.5rem", "space-2xl": "3rem", "margin-desktop": "2.5rem", "space-xl": "2rem", "space-md": "1rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "margin": "1rem", "space-3xl": "4rem", "gutter": "1rem", "margin-tablet": "1.5rem", "gutter-desktop": "1.5rem" }, "fontFamily": { "headline-lg": [ "Plus Jakarta Sans" ], "price-md": [ "JetBrains Mono" ], "body-sm-semibold": [ "Plus Jakarta Sans" ], "headline-2xl": [ "Plus Jakarta Sans" ], "body-sm": [ "Plus Jakarta Sans" ], "body-md-medium": [ "Plus Jakarta Sans" ], "headline-2xl-mobile": [ "Plus Jakarta Sans" ], "body-md": [ "Plus Jakarta Sans" ], "headline-xl": [ "Plus Jakarta Sans" ], "price-sm": [ "JetBrains Mono" ], "caption": [ "Plus Jakarta Sans" ] }, "fontSize": { "headline-lg": [ "20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" } ], "price-md": [ "16px", { "lineHeight": "20px", "letterSpacing": "0.0em", "fontWeight": "700" } ], "body-sm-semibold": [ "14px", { "lineHeight": "20px", "letterSpacing": "0.005em", "fontWeight": "600" } ], "headline-2xl": [ "32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "800" } ], "body-sm": [ "14px", { "lineHeight": "20px", "letterSpacing": "0.005em", "fontWeight": "400" } ], "body-md-medium": [ "16px", { "lineHeight": "24px", "letterSpacing": "0.0em", "fontWeight": "500" } ], "headline-2xl-mobile": [ "26px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "800" } ], "body-md": [ "16px", { "lineHeight": "24px", "letterSpacing": "0.0em", "fontWeight": "400" } ], "headline-xl": [ "24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700" } ], "price-sm": [ "13px", { "lineHeight": "18px", "letterSpacing": "0.0em", "fontWeight": "600" } ], "caption": [ "12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" } ] } } } };</script></head><body class="bg-background font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-screen w-72 bg-primary-container z-50 flex flex-col justify-between overflow-y-auto shadow-[0_1px_8px_rgba(56,35,20,0.16)]"><div class="flex flex-col"><div class="px-space-lg pt-space-lg pb-space-md"><div class="flex items-center gap-space-sm mb-space-xs"><div class="w-9 h-9 rounded-xl bg-secondary flex items-center justify-center text-on-secondary font-headline-lg text-headline-lg leading-none shadow-[0_2px_8px_rgba(56,35,20,0.18)]">k</div><div class="flex flex-col"><span class="font-headline-xl text-headline-xl tracking-tight text-surface-bright leading-none">kama.yk</span></div></div><p class="font-caption text-caption uppercase tracking-wider text-on-primary-container">Portal Pengelola • Danurejan, YK</p><div class="mt-space-md p-space-sm rounded-xl bg-primary-dark/80 flex items-center justify-between"><div class="flex items-center gap-space-xs"><span class="w-2 h-2 rounded-full bg-tertiary-fixed animate-pulse"></span><span class="font-caption text-caption text-surface-bright">Raka • Admin On-Duty</span></div><span class="font-caption text-caption text-on-primary-container">Hendra (Owner)</span></div></div><div class="px-space-md py-space-xs"><span class="px-space-sm font-caption text-caption uppercase tracking-wider text-on-primary-container font-body-sm-semibold">Operasional Utama</span><nav class="mt-space-xs flex flex-col gap-1" data-active-classes="bg-secondary text-on-secondary font-body-sm-semibold shadow-[0_2px_8px_rgba(56,35,20,0.12)]"><a class="flex items-center justify-between px-space-md py-2.5 rounded-xl text-surface-dim hover:bg-primary-light hover:text-surface-bright transition-all" data-path="overview-master-hub" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">hub</span><span class="font-body-sm text-body-sm">Overview / Master Hub</span></div><span class="font-price-sm text-price-sm opacity-60">A-02</span></a><a class="flex items-center justify-between px-space-md py-2.5 rounded-xl text-surface-dim hover:bg-primary-light hover:text-surface-bright transition-all" data-path="kelola-menu-harga" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">restaurant_menu</span><span class="font-body-sm text-body-sm">Kelola Menu &amp; Harga</span></div><span class="font-price-sm text-price-sm opacity-60">A-03</span></a><a class="flex items-center justify-between px-space-md py-2.5 rounded-xl text-surface-dim hover:bg-primary-light hover:text-surface-bright transition-all" data-path="jam-operasional" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">schedule</span><span class="font-body-sm text-body-sm">Jam Operasional</span></div><span class="font-price-sm text-price-sm opacity-60">A-04</span></a></nav></div><div class="px-space-md py-space-xs mt-space-sm"><span class="px-space-sm font-caption text-caption uppercase tracking-wider text-on-primary-container font-body-sm-semibold">Publikasi &amp; AI Studio</span><nav class="mt-space-xs flex flex-col gap-1" data-active-classes="bg-secondary text-on-secondary font-body-sm-semibold shadow-[0_2px_8px_rgba(56,35,20,0.12)]"><a class="flex items-center justify-between px-space-md py-2.5 rounded-xl text-surface-dim hover:bg-primary-light hover:text-surface-bright transition-all" data-path="ai-content-studio" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">auto_awesome</span><span class="font-body-sm text-body-sm">AI Content Studio</span></div><span class="font-price-sm text-price-sm opacity-60">A-05</span></a><a class="flex items-center justify-between px-space-md py-2.5 rounded-xl text-surface-dim hover:bg-primary-light hover:text-surface-bright transition-all" data-path="content-planner" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">calendar_month</span><span class="font-body-sm text-body-sm">Content Planner</span></div><span class="font-price-sm text-price-sm opacity-60">A-06</span></a><a class="flex items-center justify-between px-space-md py-2.5 rounded-xl text-surface-dim hover:bg-primary-light hover:text-surface-bright transition-all" data-path="persetujuan-owner" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">verified</span><span class="font-body-sm text-body-sm">Persetujuan Owner</span></div><div class="flex items-center gap-space-xs"><span class="px-2 py-0.5 rounded-full bg-status-pending-bg text-status-pending-text font-caption text-caption border border-status-special-border">3</span><span class="font-price-sm text-price-sm opacity-60">A-07</span></div></a><a class="flex items-center justify-between px-space-md py-2.5 rounded-xl text-surface-dim hover:bg-primary-light hover:text-surface-bright transition-all" data-path="knowledge-base-ai" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">menu_book</span><span class="font-body-sm text-body-sm">Knowledge Base AI</span></div><span class="font-price-sm text-price-sm opacity-60">A-08</span></a></nav></div><div class="px-space-md py-space-xs mt-space-sm"><span class="px-space-sm font-caption text-caption uppercase tracking-wider text-on-primary-container font-body-sm-semibold">Sistem &amp; Tata Kelola</span><nav class="mt-space-xs flex flex-col gap-1" data-active-classes="bg-secondary text-on-secondary font-body-sm-semibold shadow-[0_2px_8px_rgba(56,35,20,0.12)]"><a aria-current="page" class="flex items-center justify-between px-space-md py-2.5 rounded-xl transition-all bg-secondary text-on-secondary font-body-sm-semibold shadow-[0_2px_8px_rgba(56,35,20,0.12)]" data-path="pengaturan-kedai" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">settings</span><span class="font-body-sm text-body-sm">Pengaturan Kedai</span></div><span class="font-price-sm text-price-sm text-surface-bright/80">A-09</span></a></nav></div></div><div class="p-space-md"><div class="p-space-sm rounded-xl bg-primary-dark/60 mb-space-sm flex items-center justify-between"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px] text-tertiary-fixed">verified_user</span><span class="font-caption text-caption text-surface-bright">Tervalidasi Tegalpanggung</span></div><span class="font-caption text-caption text-on-primary-container">YK</span></div><a class="w-full flex items-center justify-center gap-space-xs px-space-md py-2.5 rounded-xl text-surface-dim hover:bg-status-closed-bg hover:text-status-closed-text transition-all" data-path="keluar-portal" href="#"><span class="material-symbols-outlined text-[18px]">logout</span><span class="font-body-sm text-body-sm">Keluar Portal</span></a></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface-bright/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(56,35,20,0.04)] z-40 flex items-center justify-between px-margin-desktop"><div class="flex items-center gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><span class="hover:text-on-surface cursor-pointer">Portal Pengelola</span><span class="material-symbols-outlined text-[16px] text-outline">chevron_right</span><span class="font-body-sm-semibold text-on-surface">Pengaturan Kedai &amp; Profil Bisnis</span></div><div class="flex items-center gap-space-md"><a class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-badge-highlight-bg text-secondary hover:bg-secondary-fixed transition-colors font-body-sm-semibold text-body-sm" href="#" target="_blank"><span class="font-body-sm-semibold text-body-sm">Lihat Public Hub</span><span class="material-symbols-outlined text-[16px]">north_east</span></a><button class="relative p-2 rounded-xl text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-secondary"></span></button><div class="h-5 w-[1px] bg-surface-dim"></div><div class="flex items-center gap-space-sm"><div class="flex flex-col text-right"><span class="font-body-sm-semibold text-body-sm text-on-surface leading-tight">Raka Dananjaya</span><span class="font-caption text-caption text-on-surface-variant">Admin • Hendra (Owner)</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="relative pt-16 bg-background min-h-screen"><div class="flex flex-col w-full">
+<div class="px-margin-desktop py-space-xl space-y-space-xl">
+<!-- Top Action & Context Banner -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md pb-space-xs border-b border-surface-container">
+<div class="space-y-1">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-3 py-1 rounded-full bg-surface-container text-on-surface-variant font-caption text-caption uppercase tracking-wider font-body-sm-semibold">
+            Modul A-09 • Pusat Pengaturan Kedai &amp; Identitas Resmi (F-01, F-08, F-09)
+          </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-status-open-bg text-status-open-text font-caption text-caption font-body-sm-semibold border border-status-open-border">
+<span class="w-1.5 h-1.5 rounded-full bg-status-open-text animate-pulse"></span>
+            Data Bisnis Tervalidasi Mas Hendra • Sistem Aman
+          </span>
+</div>
+<h1 class="font-headline-2xl text-headline-2xl text-primary tracking-tight">
+          Pengaturan Kedai &amp; Profil Bisnis
+        </h1>
+<p class="font-body-md text-body-md text-text-muted max-w-3xl">
+          Kelola identitas resmi usaha, generator QR Code meja kedai, akses akun pengelola, serta proteksi nomor kontak &amp; kunci integrasi AI kedai kopi Danurejan.
+        </p>
+</div>
+<!-- Quick Action Buttons -->
+<div class="flex flex-wrap items-center gap-space-sm pt-2 lg:pt-0">
+<button class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-surface-card hover:bg-surface-container-high text-on-surface font-body-sm-semibold text-body-sm shadow-sm transition-all duration-200" id="downloadKitBtn">
+<span class="material-symbols-outlined text-[18px] text-secondary">inventory_2</span>
+<span>Unduh Kit QR Meja (ZIP)</span>
+</button>
+<button class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-surface-container-high hover:bg-surface-container-highest text-primary font-body-sm-semibold text-body-sm transition-all duration-200" id="saveDraftBtn">
+<span class="material-symbols-outlined text-[18px]">bookmark</span>
+<span>Simpan Draf Perubahan</span>
+</button>
+<button class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-secondary hover:bg-accent-terracotta-hover text-on-secondary font-body-sm-semibold text-body-sm shadow-[0_4px_14px_rgba(157,67,27,0.25)] transition-all duration-200 active:scale-[0.98]" id="submitProposalBtn">
+<span class="material-symbols-outlined text-[18px]">send</span>
+<span>+ Ajukan Perubahan Profil (F-10)</span>
+</button>
+</div>
+</div>
+<!-- 4 KPI Metrics Bar -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Card 1 -->
+<div class="bg-surface-card p-5 rounded-2xl shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-caption text-caption uppercase tracking-wider text-text-muted font-body-sm-semibold block">Identitas Kedai</span>
+<div class="font-headline-2xl text-headline-2xl text-primary mt-1">100% Lengkap</div>
+</div>
+<div class="w-11 h-11 rounded-xl bg-badge-highlight-bg text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">storefront</span>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-surface-container-low flex items-center gap-1.5 text-text-muted font-caption text-caption">
+<span class="material-symbols-outlined text-[16px] text-status-open-text">check_circle</span>
+<span>Profil, Alamat Danurejan, Sosmed Resmi Aktif</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-card p-5 rounded-2xl shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-caption text-caption uppercase tracking-wider text-text-muted font-body-sm-semibold block">QR Code Aktif</span>
+<div class="font-headline-2xl text-headline-2xl text-primary mt-1 font-price-md tracking-tight">12 Titik Meja</div>
+</div>
+<div class="w-11 h-11 rounded-xl bg-status-open-bg text-status-open-text flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">qr_code_scanner</span>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-surface-container-low flex items-center gap-1.5 text-text-muted font-caption text-caption">
+<span class="material-symbols-outlined text-[16px] text-status-open-text">lock</span>
+<span>Akses Meja Serambi &amp; Bar • URL Terkunci (F-08)</span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-card p-5 rounded-2xl shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-caption text-caption uppercase tracking-wider text-text-muted font-body-sm-semibold block">Pengguna &amp; Hak Akses</span>
+<div class="font-headline-2xl text-headline-2xl text-primary mt-1 font-price-md">3 Akun Resmi</div>
+</div>
+<div class="w-11 h-11 rounded-xl bg-surface-container-highest text-primary-light flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">badge</span>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-surface-container-low flex items-center gap-1.5 text-text-muted font-caption text-caption">
+<span class="material-symbols-outlined text-[16px] text-secondary">verified_user</span>
+<span>1 Owner (Mas Hendra), 2 Admin On-Duty</span>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-card p-5 rounded-2xl shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-caption text-caption uppercase tracking-wider text-text-muted font-body-sm-semibold block">Guardrail Privasi</span>
+<div class="font-headline-2xl text-headline-2xl text-status-open-text mt-1">Proteksi Aktif</div>
+</div>
+<div class="w-11 h-11 rounded-xl bg-status-open-bg text-status-open-text flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">security</span>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-surface-container-low flex items-center gap-1.5 text-text-muted font-caption text-caption">
+<span class="material-symbols-outlined text-[16px] text-status-open-text">shield</span>
+<span>Nomor Pribadi Barista Tersembunyi (OQ-04)</span>
+</div>
+</div>
+</div>
+<!-- Main Content Grid (65% / 35%) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- LEFT COLUMN: Forms, Settings & Guardrails (approx 7.5 / 12 = ~63%) -->
+<div class="lg:col-span-7 xl:col-span-8 flex flex-col gap-space-lg">
+<!-- Tab Navigation Bar -->
+<div class="bg-surface-card p-1.5 rounded-2xl shadow-sm flex items-center gap-1 overflow-x-auto">
+<button class="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-secondary text-on-secondary font-body-sm-semibold text-body-sm shadow-sm transition-all whitespace-nowrap">
+<span class="material-symbols-outlined text-[18px]">domain</span>
+<span>Profil Usaha &amp; Kontak</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-2.5 rounded-xl text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px]">manage_accounts</span>
+<span>Akses &amp; Peran Staf (3)</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-2.5 rounded-xl text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px]">smart_toy</span>
+<span>Integrasi KAMA AI &amp; API</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-2.5 rounded-xl text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px]">history</span>
+<span>Audit Keamanan</span>
+</button>
+</div>
+<!-- Section 1: Profil Resmi Kedai (Store_Information) -->
+<div class="bg-surface-card rounded-2xl p-space-lg shadow-sm space-y-space-md">
+<div class="flex items-center justify-between pb-space-sm border-b border-surface-container-high">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">coffee</span>
+</div>
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary">Identitas &amp; Lokasi Fisik Kedai</h2>
+<p class="font-caption text-caption text-text-muted">Data primer entitas Store_Information yang disinkronisasi ke Public Hub &amp; KAMA AI</p>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-md bg-surface-container-low text-primary-light font-caption text-caption font-price-sm">ID: STORE-YK-01</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md pt-space-xs">
+<!-- Nama Kedai -->
+<div class="space-y-1.5">
+<label class="font-body-sm-semibold text-body-sm text-on-surface flex items-center justify-between">
+<span>Nama Kedai Resmi</span>
+<span class="text-caption font-caption text-status-pending-text flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">lock</span> Terkunci Mas Hendra
+                </span>
+</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low text-on-surface px-4 py-3 rounded-xl font-body-md text-body-md font-body-sm-semibold cursor-not-allowed outline-none select-all" readonly="" type="text" value="Kedai Kopi kama.yk"/>
+<span class="absolute right-3 top-3.5 material-symbols-outlined text-[18px] text-status-open-text">verified</span>
+</div>
+<p class="font-caption text-caption text-text-muted">Identitas domain resmi brand: kama.yk</p>
+</div>
+<!-- Tagline Resmi -->
+<div class="space-y-1.5">
+<label class="font-body-sm-semibold text-body-sm text-on-surface flex items-center justify-between">
+<span>Tagline Resmi</span>
+<span class="text-caption font-caption text-status-open-text flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">check</span> PRD OQ-01 Terkonfirmasi
+                </span>
+</label>
+<div class="relative">
+<input class="w-full bg-surface-bright border border-surface-container hover:border-outline-variant focus:border-secondary focus:ring-2 focus:ring-secondary/20 text-on-surface px-4 py-3 rounded-xl font-body-md text-body-md outline-none transition-all" type="text" value="Merajut Asa di Danurejan"/>
+<span class="absolute right-3 top-3.5 text-caption font-caption text-text-muted">23/40</span>
+</div>
+<p class="font-caption text-caption text-text-muted">Muncul pada header Public Hub, struk digital, &amp; narasi Instagram AI</p>
+</div>
+</div>
+<!-- Deskripsi Usaha (About) -->
+<div class="space-y-1.5">
+<div class="flex items-center justify-between">
+<label class="font-body-sm-semibold text-body-sm text-on-surface">Deskripsi Kedai &amp; Profil Komunitas (About)</label>
+<span class="text-caption font-caption text-text-muted">145 karakter (Optimal untuk SEO lokal Danurejan)</span>
+</div>
+<textarea class="w-full bg-surface-bright border border-surface-container hover:border-outline-variant focus:border-secondary focus:ring-2 focus:ring-secondary/20 text-on-surface p-3.5 rounded-xl font-body-md text-body-md outline-none resize-none transition-all" rows="3">Kedai kopi serambi santai di Tegalpanggung, ruang guyub dan temu komunitas kreatif, penikmat seduh manual, serta sahabat nugas mahasiswa di Danurejan, Yogyakarta.</textarea>
+<p class="font-caption text-caption text-text-muted">KAMA AI Studio menggunakan paragraf ini sebagai pondasi gaya bicara (tone-of-voice) saat membalas ulasan &amp; membuat draft postingan.</p>
+</div>
+<!-- Alamat Fisik & Patokan -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="md:col-span-2 space-y-1.5">
+<label class="font-body-sm-semibold text-body-sm text-on-surface">Alamat Fisik Lengkap</label>
+<div class="relative">
+<input class="w-full bg-surface-bright border border-surface-container hover:border-outline-variant focus:border-secondary focus:ring-2 focus:ring-secondary/20 text-on-surface pl-10 pr-4 py-3 rounded-xl font-body-md text-body-md outline-none transition-all" type="text" value="Jl. Tegalpanggung, Kemantren Danurejan, Kota Yogyakarta, D.I. Yogyakarta 55212"/>
+<span class="absolute left-3 top-3.5 material-symbols-outlined text-[18px] text-secondary">location_on</span>
+</div>
+</div>
+<div class="space-y-1.5">
+<label class="font-body-sm-semibold text-body-sm text-on-surface">Patokan / Landmark</label>
+<input class="w-full bg-surface-bright border border-surface-container hover:border-outline-variant focus:border-secondary focus:ring-2 focus:ring-secondary/20 text-on-surface px-4 py-3 rounded-xl font-body-md text-body-md outline-none transition-all" type="text" value="200m barat Stasiun Lempuyangan, serambi kayu jati"/>
+</div>
+</div>
+<!-- Tautan Maps & Preview -->
+<div class="space-y-2">
+<label class="font-body-sm-semibold text-body-sm text-on-surface">Tautan Google Maps Kedai</label>
+<div class="flex flex-col sm:flex-row items-center gap-space-sm">
+<div class="relative w-full">
+<input class="w-full bg-surface-container-low text-primary-light font-price-sm text-price-sm px-4 py-3 rounded-xl outline-none select-all border border-surface-container" type="url" value="https://maps.app.goo.gl/kama-yk-danurejan"/>
+<span class="absolute right-3 top-3 material-symbols-outlined text-[20px] text-outline">link</span>
+</div>
+<button class="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-xl bg-surface-container-highest hover:bg-surface-dim text-on-surface font-body-sm-semibold text-body-sm whitespace-nowrap transition-all">
+<span class="material-symbols-outlined text-[18px]">map</span>
+<span>Uji Titik Presisi</span>
+</button>
+</div>
+</div>
+<!-- Location visual indicator -->
+<div class="w-full h-36 bg-cover bg-center rounded-xl relative overflow-hidden flex items-end p-4 shadow-inner" data-location="Jl. Tegalpanggung, Danurejan, Yogyakarta" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAOZ_bC90LQc9pwkZhitmDp-6-baAssgKq0UgRqlftZMa7sSuBnY5FxmkkF8GsLu7aOLE--2nAd9vx7IkIchoSW8pOlW41B2kNrm4wzKw8S9DLgBbaCLm5KjWRRhcaY5nfdmzJw5KJjFvMD8AXqxohYzuoqWO-PXy8BQ10ozsHo-LIptOJwpxqchSurefAB-VxgPGT-vkNxYoWPjx-H5Q8evgQ14i2BglSegYPZevg')">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent"></div>
+<div class="relative z-10 flex items-center justify-between w-full text-surface-bright">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-container text-[20px]">pin_drop</span>
+<span class="font-body-sm-semibold text-body-sm">Titik Presisi: -7.7942, 110.3734 (Serambi Danurejan)</span>
+</div>
+<span class="font-caption text-caption bg-surface-card/20 backdrop-blur-md px-2.5 py-1 rounded-md">Geocoding Valid</span>
+</div>
+</div>
+</div>
+<!-- Section 2: Kanal Komunikasi & Kebijakan Privasi Ketat (PRD OQ-04 & EC-04) -->
+<div class="bg-surface-card rounded-2xl p-space-lg shadow-sm space-y-space-md border border-status-special-border/50">
+<div class="flex items-center justify-between pb-space-sm border-b border-surface-container-high">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-badge-highlight-bg flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">contact_phone</span>
+</div>
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary">Kanal Komunikasi &amp; Privasi Barista (OQ-04)</h2>
+<p class="font-caption text-caption text-text-muted">Protokol perlindungan nomor seluler pengelola dari paparan publik</p>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-status-open-bg text-status-open-text font-caption text-caption font-body-sm-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-status-open-text"></span>
+              Aturan OQ-04 Aktif
+            </span>
+</div>
+<!-- Instagram & WA Status -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Instagram Resmi -->
+<div class="p-4 rounded-xl bg-surface-container-low space-y-2">
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption uppercase tracking-wider text-text-muted font-body-sm-semibold">Instagram Kedai Resmi</span>
+<span class="px-2 py-0.5 rounded bg-status-open-bg text-status-open-text font-caption text-caption font-body-sm-semibold">Aktif Publik</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-headline-lg text-[14px]">
+                  @
+                </div>
+<div>
+<div class="font-body-md-medium text-body-md text-primary font-body-sm-semibold">@KedaiKopiKama.yk</div>
+<div class="font-caption text-caption text-text-muted">Kanal utama interaksi, DM reservasi, &amp; live info</div>
+</div>
+</div>
+</div>
+<!-- WhatsApp Business Warning -->
+<div class="p-4 rounded-xl bg-status-special-bg border border-status-special-border space-y-2">
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption uppercase tracking-wider text-status-pending-text font-body-sm-semibold">Status WhatsApp Kedai</span>
+<span class="px-2 py-0.5 rounded bg-status-pending-bg text-status-pending-text font-caption text-caption font-body-sm-semibold">Belum Tersedia</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[24px] text-status-pending-accent">warning</span>
+<div>
+<div class="font-body-sm-semibold text-body-sm text-on-surface">Belum Memiliki WhatsApp Business Resmi</div>
+<div class="font-caption text-caption text-text-muted">Menunggu pendaftaran nomor virtual khusus kedai</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Strict Guardrail Policy Box -->
+<div class="p-4 rounded-xl bg-status-pending-bg/50 border border-status-special-border flex items-start gap-3">
+<span class="material-symbols-outlined text-[22px] text-status-pending-accent shrink-0 mt-0.5">policy</span>
+<div class="space-y-1">
+<h3 class="font-body-sm-semibold text-body-sm text-primary">Kebijakan Guardrail Privasi (PRD OQ-04 &amp; 8.1):</h3>
+<p class="font-caption text-caption text-on-surface-variant leading-relaxed">
+                Sesuai aturan keamanan data, nomor seluler pribadi Mas Hendra (+62 812-XXXX-7890) dan Barista Raka (+62 878-XXXX-1122) <strong>DILARANG KERAS</strong> ditampilkan di Public Hub atau disebarkan oleh respon KAMA AI. Seluruh rujukan kontak pelanggan wajib diarahkan eksklusif ke Direct Message Instagram <em>@KedaiKopiKama.yk</em> sampai nomor WhatsApp Business resmi didaftarkan.
+              </p>
+</div>
+</div>
+<!-- Toggle Guardrail -->
+<div class="flex items-center justify-between p-4 rounded-xl bg-surface-bright border border-surface-container">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-status-open-bg text-status-open-text flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">phonelink_erase</span>
+</div>
+<div>
+<div class="font-body-sm-semibold text-body-sm text-primary">Sembunyikan nomor pribadi staf dari KAMA AI</div>
+<div class="font-caption text-caption text-text-muted">Filter otomatis prompt injection &amp; masking nomor kontak di output publik</div>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-caption text-caption text-status-open-text font-body-sm-semibold">Terkunci Aktif</span>
+<div class="w-12 h-6 bg-status-open-text rounded-full p-1 cursor-not-allowed flex items-center justify-end">
+<div class="w-4 h-4 bg-surface-card rounded-full shadow-md"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 6: Audit Keamanan Sistem & Riwayat Aktivitas Pengaturan -->
+<div class="bg-surface-card rounded-2xl p-space-lg shadow-sm space-y-space-md">
+<div class="flex items-center justify-between pb-space-sm border-b border-surface-container-high">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary-light">
+<span class="material-symbols-outlined text-[20px]">manage_search</span>
+</div>
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary">Audit Trail Pengaturan Bisnis</h2>
+<p class="font-caption text-caption text-text-muted">Catatan permanen log modifikasi konfigurasi &amp; peran staf (PRD 8.1)</p>
+</div>
+</div>
+<span class="text-caption font-caption text-text-muted font-price-sm">3 Catatan Terakhir</span>
+</div>
+<div class="space-y-3">
+<!-- Log 1 -->
+<div class="p-3.5 rounded-xl bg-surface-container-low flex items-start justify-between gap-3">
+<div class="flex items-start gap-3">
+<span class="w-2 h-2 rounded-full bg-status-open-text mt-2 shrink-0"></span>
+<div>
+<div class="font-body-sm-semibold text-body-sm text-primary">Persetujuan Perubahan Tagline &amp; Jam Operasional</div>
+<div class="font-caption text-caption text-text-muted">Mas Hendra (Owner) menyetujui pengajuan F-10 dari Admin Raka</div>
+</div>
+</div>
+<span class="font-price-sm text-price-sm text-text-muted whitespace-nowrap">Hari ini, 09:14 WIB</span>
+</div>
+<!-- Log 2 -->
+<div class="p-3.5 rounded-xl bg-surface-container-low flex items-start justify-between gap-3">
+<div class="flex items-start gap-3">
+<span class="w-2 h-2 rounded-full bg-secondary mt-2 shrink-0"></span>
+<div>
+<div class="font-body-sm-semibold text-body-sm text-primary">Verifikasi Kunci API Gemini 1.5 Pro Server-Side</div>
+<div class="font-caption text-caption text-text-muted">Sistem melakukan health check berkala pada secret vault</div>
+</div>
+</div>
+<span class="font-price-sm text-price-sm text-text-muted whitespace-nowrap">Kemarin, 23:00 WIB</span>
+</div>
+<!-- Log 3 -->
+<div class="p-3.5 rounded-xl bg-surface-container-low flex items-start justify-between gap-3">
+<div class="flex items-start gap-3">
+<span class="w-2 h-2 rounded-full bg-outline mt-2 shrink-0"></span>
+<div>
+<div class="font-body-sm-semibold text-body-sm text-primary">Sinkronisasi Titik QR Code Meja 01-12</div>
+<div class="font-caption text-caption text-text-muted">Raka Dananjaya memperbarui payload dynamic routing ke /hub</div>
+</div>
+</div>
+<span class="font-price-sm text-price-sm text-text-muted whitespace-nowrap">12 Okt 2024</span>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN: QR Code Hub & Governance (approx 4.5 / 12 = ~37%) -->
+<div class="lg:col-span-5 xl:col-span-4 flex flex-col gap-space-lg">
+<!-- Section 3: Generator & Manajemen QR Code Publik (F-08) -->
+<div class="bg-surface-card rounded-2xl p-space-lg shadow-sm space-y-space-md border border-surface-container">
+<div class="flex items-center justify-between pb-space-sm border-b border-surface-container-high">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[22px]">qr_code_2</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">QR Code Publik (F-08)</h2>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-status-open-bg text-status-open-text font-caption text-caption font-body-sm-semibold">
+              Live Ready
+            </span>
+</div>
+<!-- Stylized QR Code Visual Card -->
+<div class="p-5 rounded-2xl bg-surface-canvas flex flex-col items-center text-center relative overflow-hidden border border-outline-variant/30">
+<!-- Decorative corner elements -->
+<div class="absolute top-2 left-2 text-text-muted/40 font-price-sm text-caption">kama.yk • QR-HUB</div>
+<div class="absolute top-2 right-2 text-secondary font-price-sm text-caption">REV-2.4</div>
+<!-- High Quality Vector Mockup of QR Code with Center Logo -->
+<div class="p-4 bg-surface-card rounded-2xl shadow-md my-2 border border-surface-container flex flex-col items-center">
+<svg class="w-48 h-48 text-primary" fill="currentColor" viewbox="0 0 100 100">
+<!-- QR Finder 1 (Top Left) -->
+<path d="M 10,10 H 34 V 34 H 10 Z M 14,14 V 30 H 30 V 14 Z M 18,18 H 26 V 26 H 18 Z"></path>
+<!-- QR Finder 2 (Top Right) -->
+<path d="M 66,10 H 90 V 34 H 66 Z M 70,14 V 30 H 86 V 14 Z M 74,18 H 82 V 26 H 74 Z"></path>
+<!-- QR Finder 3 (Bottom Left) -->
+<path d="M 10,66 H 34 V 90 H 10 Z M 14,70 V 86 H 30 V 70 Z M 18,74 H 26 V 82 H 18 Z"></path>
+<!-- Data Blocks -->
+<rect height="4" width="4" x="42" y="12"></rect>
+<rect height="4" width="8" x="48" y="12"></rect>
+<rect height="8" width="4" x="38" y="20"></rect>
+<rect height="4" width="6" x="52" y="22"></rect>
+<rect height="4" width="8" x="40" y="30"></rect>
+<rect height="4" width="6" x="12" y="42"></rect>
+<rect height="4" width="8" x="22" y="40"></rect>
+<rect height="6" width="4" x="12" y="52"></rect>
+<rect height="8" width="6" x="24" y="50"></rect>
+<rect height="4" width="8" x="68" y="42"></rect>
+<rect height="6" width="6" x="80" y="44"></rect>
+<rect height="6" width="4" x="68" y="52"></rect>
+<rect height="4" width="10" x="76" y="52"></rect>
+<rect height="4" width="6" x="40" y="66"></rect>
+<rect height="6" width="6" x="50" y="68"></rect>
+<rect height="4" width="8" x="40" y="78"></rect>
+<rect height="8" width="6" x="52" y="78"></rect>
+<rect height="4" width="8" x="68" y="66"></rect>
+<rect height="8" width="6" x="80" y="68"></rect>
+<rect height="6" width="6" x="70" y="78"></rect>
+<rect height="6" width="6" x="82" y="82"></rect>
+<!-- Center Kama Logo Badge -->
+<circle cx="50" cy="50" fill="#FFF8F5" r="13"></circle>
+<circle cx="50" cy="50" fill="#9D431B" r="11"></circle>
+<text fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" text-anchor="middle" x="50" y="54">k</text>
+</svg>
+<span class="mt-2 font-price-sm text-caption text-text-muted">Pindai Meja Serambi</span>
+</div>
+<!-- Destination URL Locked State -->
+<div class="w-full mt-2 space-y-1">
+<span class="font-caption text-caption uppercase tracking-wider text-text-muted">Target Alamat Publik (OQ-15)</span>
+<div class="px-3 py-2 bg-surface-card rounded-xl text-primary font-price-sm text-price-sm flex items-center justify-between shadow-sm">
+<span class="text-secondary font-bold">https://kama.yk/hub</span>
+<span class="material-symbols-outlined text-[16px] text-status-open-text" title="Terkunci &amp; Terverifikasi">check_circle</span>
+</div>
+<p class="font-caption text-caption text-text-muted text-left pt-1">
+                Mengarahkan pelanggan langsung ke Screen C-01 (Public Hub &amp; Live Status) dan C-02 (Digital Menu) tanpa ketik manual.
+              </p>
+</div>
+<!-- Dynamic QR Toggle Switch (FR-08.4) -->
+<div class="w-full mt-4 pt-3 border-t border-surface-container flex items-center justify-between text-left">
+<div>
+<div class="font-body-sm-semibold text-body-sm text-primary">Dynamic QR Redirection</div>
+<div class="font-caption text-caption text-text-muted">Ganti destinasi tanpa cetak ulang akrilik</div>
+</div>
+<input checked="" class="accent-secondary w-5 h-5 cursor-pointer rounded" type="checkbox"/>
+</div>
+<!-- Download Buttons -->
+<div class="grid grid-cols-2 gap-2 w-full mt-4">
+<button class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-surface-card hover:bg-surface-container-high text-primary font-body-sm-semibold text-caption shadow-sm transition-all">
+<span class="material-symbols-outlined text-[16px] text-secondary">picture_as_pdf</span>
+<span>Cetak PDF A6</span>
+</button>
+<button class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-surface-card hover:bg-surface-container-high text-primary font-body-sm-semibold text-caption shadow-sm transition-all">
+<span class="material-symbols-outlined text-[16px] text-secondary">image</span>
+<span>Stiker PNG HD</span>
+</button>
+</div>
+<button class="w-full mt-2 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-surface-container-highest hover:bg-surface-dim text-on-surface font-caption text-caption font-body-sm-semibold transition-all">
+<span class="material-symbols-outlined text-[16px]">screen_search_desktop</span>
+<span>Uji Pindai (Simulator Public Hub C-01)</span>
+</button>
+</div>
+<!-- Penempatan Titik QR Meja -->
+<div class="space-y-2 pt-2">
+<span class="font-caption text-caption uppercase tracking-wider text-text-muted font-body-sm-semibold block">Daftar Titik Penempatan QR Meja</span>
+<div class="space-y-2">
+<div class="flex items-center justify-between p-3 rounded-xl bg-surface-container-low text-on-surface font-body-sm text-body-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">table_restaurant</span>
+<span>Meja Serambi 01-06 (Nugas)</span>
+</div>
+<span class="px-2 py-0.5 rounded bg-status-open-bg text-status-open-text font-caption text-caption font-body-sm-semibold">6/6 Terpasang</span>
+</div>
+<div class="flex items-center justify-between p-3 rounded-xl bg-surface-container-low text-on-surface font-body-sm text-body-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">countertops</span>
+<span>Meja Bar Seduh Manual 07-09</span>
+</div>
+<span class="px-2 py-0.5 rounded bg-status-open-bg text-status-open-text font-caption text-caption font-body-sm-semibold">3/3 Terpasang</span>
+</div>
+<div class="flex items-center justify-between p-3 rounded-xl bg-surface-container-low text-on-surface font-body-sm text-body-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">point_of_sale</span>
+<span>Akrilik Kasir &amp; Pintu Masuk</span>
+</div>
+<span class="px-2 py-0.5 rounded bg-status-open-bg text-status-open-text font-caption text-caption font-body-sm-semibold">3/3 Terpasang</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 4: Ringkasan Pengguna & Hak Akses Pengelola (F-09 & User) -->
+<div class="bg-surface-card rounded-2xl p-space-lg shadow-sm space-y-space-md border border-surface-container">
+<div class="flex items-center justify-between pb-space-sm border-b border-surface-container-high">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[22px]">group</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Staf &amp; Pengelola (F-09)</h2>
+</div>
+<span class="text-caption font-caption text-text-muted">Role Matrix</span>
+</div>
+<div class="space-y-3">
+<!-- User 1: Hendra -->
+<div class="p-3.5 rounded-xl bg-badge-highlight-bg border border-secondary/20 space-y-1">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-body-sm-semibold text-caption">H</div>
+<span class="font-body-sm-semibold text-body-sm text-primary">Mas Hendra</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary text-on-secondary font-caption text-caption font-body-sm-semibold">Owner</span>
+</div>
+<p class="font-caption text-caption text-on-surface-variant pl-9">
+                Hak Tunggal: Persetujuan akhir harga (F-02), jam buka (F-04), dan profil resmi kedai (F-10).
+              </p>
+</div>
+<!-- User 2: Raka -->
+<div class="p-3.5 rounded-xl bg-surface-container-low space-y-1">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-body-sm-semibold text-caption">R</div>
+<span class="font-body-sm-semibold text-body-sm text-primary">Raka Dananjaya</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-primary-light font-caption text-caption font-body-sm-semibold">Admin On-Duty</span>
+</div>
+<p class="font-caption text-caption text-text-muted pl-9">
+                Input operasional, status stok harian, generator QR, &amp; pembuat draf pengajuan ke Owner.
+              </p>
+</div>
+<!-- User 3: Bayu -->
+<div class="p-3.5 rounded-xl bg-surface-container-low space-y-1">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center font-body-sm-semibold text-caption">B</div>
+<span class="font-body-sm-semibold text-body-sm text-primary">Bayu Pratama</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-text-muted font-caption text-caption font-body-sm-semibold">Barista Staff</span>
+</div>
+<p class="font-caption text-caption text-text-muted pl-9">
+                Akses shift kasir, centang habis stok sirup/beans, &amp; konsultasi prompt KAMA AI.
+              </p>
+</div>
+</div>
+<button class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-surface-container-highest hover:bg-surface-dim text-on-surface font-body-sm-semibold text-body-sm transition-all">
+<span class="material-symbols-outlined text-[18px]">admin_panel_settings</span>
+<span>Kelola Kredensial &amp; Role Staf</span>
+</button>
+</div>
+<!-- Section 5: Proteksi Integrasi Kunci API (PRD 8.1 & OQ-12) -->
+<div class="bg-primary text-on-primary rounded-2xl p-space-lg shadow-md space-y-space-md relative overflow-hidden">
+<div class="flex items-center justify-between pb-space-sm border-b border-primary-light">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary-fixed text-[22px]">key</span>
+<h2 class="font-headline-lg text-headline-lg text-surface-bright">Server-Side API Vault</h2>
+</div>
+<span class="px-2 py-0.5 rounded bg-tertiary-container text-tertiary-fixed font-caption text-caption font-body-sm-semibold">
+              99.98% Uptime
+            </span>
+</div>
+<p class="font-caption text-caption text-surface-dim leading-relaxed">
+            Kunci API Google Gemini (1.5 Pro &amp; Flash) disimpan dalam environment aman backend (Server-side vault). Klien browser staf tidak memiliki akses langsung terhadap kredensial rahasia ini.
+          </p>
+<div class="p-3 rounded-xl bg-primary-dark/80 space-y-2 border border-primary-light/40">
+<div class="flex items-center justify-between text-caption font-caption text-surface-dim">
+<span>Model Produksi:</span>
+<span class="font-price-sm text-tertiary-fixed">gemini-1.5-pro-002</span>
+</div>
+<div class="flex items-center justify-between text-caption font-caption text-surface-dim">
+<span>Token Usage (Bulan Ini):</span>
+<span class="font-price-sm text-surface-bright">142.850 / 1.000.000</span>
+</div>
+<div class="flex items-center justify-between text-caption font-caption text-surface-dim">
+<span>Vault Isolation Status:</span>
+<span class="text-tertiary-fixed flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed"></span> Encrypted KMS
+              </span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="text-caption font-caption text-surface-dim">Rotasi Kunci: 90 Hari Sekali</span>
+<button class="inline-flex items-center gap-1 text-tertiary-fixed hover:text-surface-bright text-caption font-body-sm-semibold transition-colors">
+<span>Health Check KAMA AI</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Notification Toast Simulation -->
+<div class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none" id="toastNotification">
+<div class="bg-primary text-surface-bright px-5 py-3.5 rounded-xl shadow-2xl flex items-center gap-3 border border-secondary/30">
+<span class="material-symbols-outlined text-tertiary-fixed text-[20px]">check_circle</span>
+<div>
+<div class="font-body-sm-semibold text-body-sm text-surface-bright" id="toastTitle">Draf Disimpan</div>
+<div class="font-caption text-caption text-surface-dim" id="toastDesc">Perubahan profil tersimpan di cache lokal portal.</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function() {
+    const toast = document.getElementById('toastNotification');
+    const toastTitle = document.getElementById('toastTitle');
+    const toastDesc = document.getElementById('toastDesc');
+    let toastTimeout;
+
+    function showToast(title, desc) {
+      if (toastTimeout) clearTimeout(toastTimeout);
+      toastTitle.textContent = title;
+      toastDesc.textContent = desc;
+      toast.classList.remove('translate-y-24', 'opacity-0');
+      toast.classList.add('translate-y-0', 'opacity-100');
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('translate-y-24', 'opacity-0');
+        toast.classList.remove('translate-y-0', 'opacity-100');
+      }, 3500);
+    }
+
+    const saveDraftBtn = document.getElementById('saveDraftBtn');
+    if (saveDraftBtn) {
+      saveDraftBtn.addEventListener('click', () => {
+        showToast('Draf Pengaturan Tersimpan', 'Perubahan teks profil dan deskripsi disimpan secara aman.');
+      });
+    }
+
+    const submitProposalBtn = document.getElementById('submitProposalBtn');
+    if (submitProposalBtn) {
+      submitProposalBtn.addEventListener('click', () => {
+        showToast('Pengajuan Terkirim ke Mas Hendra', 'Tiket F-10 #PR-2024-889 telah dibuat untuk verifikasi Owner.');
+      });
+    }
+
+    const downloadKitBtn = document.getElementById('downloadKitBtn');
+    if (downloadKitBtn) {
+      downloadKitBtn.addEventListener('click', () => {
+        showToast('Mengunduh Bundle QR Meja (ZIP)', 'Format PDF A6 dan file SVG/PNG resolusi tinggi siap dicetak.');
+      });
+    }
+  })();
+</script></main></div></body></html>

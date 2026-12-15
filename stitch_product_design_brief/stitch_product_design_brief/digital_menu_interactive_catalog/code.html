@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "tertiary-fixed-dim": "#95d5a9", "primary-dark": "#23150A", "on-secondary": "#ffffff", "surface-tint": "#745946", "tertiary-container": "#002f18", "error-container": "#ffdad6", "inverse-surface": "#392e28", "surface-container-low": "#fff1ea", "on-tertiary-container": "#5e9c74", "on-primary-fixed": "#2a1709", "status-closed-text": "#A63228", "secondary": "#9d431b", "tertiary-fixed": "#b0f1c4", "secondary-fixed": "#ffdbce", "status-special-border": "#FBE1A8", "secondary-container": "#fe8c5e", "on-surface": "#231a14", "status-closed-bg": "#FBEAE8", "inverse-primary": "#e3bfa9", "surface-card": "#FFFFFF", "surface-subtle": "#F0EAE1", "primary-light": "#543821", "surface-dim": "#e8d7cc", "on-error-container": "#93000a", "background": "#fff8f5", "badge-highlight-bg": "#FDF1EB", "status-pending-text": "#8F6306", "secondary-fixed-dim": "#ffb599", "surface-variant": "#f1dfd5", "status-open-text": "#2E6B47", "primary": "#200f03", "on-secondary-fixed": "#370e00", "on-error": "#ffffff", "status-pending-accent": "#B88214", "outline-variant": "#d3c4bb", "on-primary-fixed-variant": "#5a4130", "surface-container-highest": "#f1dfd5", "surface-container": "#fdeae0", "surface-container-lowest": "#ffffff", "status-closed-border": "#F3C2BE", "status-pending-bg": "#FFF3D6", "on-secondary-container": "#732600", "on-surface-variant": "#4f453e", "text-muted": "#6E6259", "on-background": "#231a14", "tertiary": "#001809", "primary-fixed": "#ffdcc6", "on-primary-container": "#a88874", "on-primary": "#ffffff", "outline": "#81756d", "surface": "#fff8f5", "on-tertiary": "#ffffff", "error": "#ba1a1a", "status-open-border": "#C4E3CE", "status-open-bg": "#E8F4EC", "on-tertiary-fixed-variant": "#0f5130", "inverse-on-surface": "#ffede4", "accent-terracotta-hover": "#A54B24", "primary-fixed-dim": "#e3bfa9", "surface-canvas": "#F9F6F0", "primary-container": "#382314", "status-special-bg": "#FEF6E7", "surface-bright": "#fff8f5", "on-secondary-fixed-variant": "#7e2c04", "surface-container-high": "#f7e5da", "on-tertiary-fixed": "#00210f" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-sm": "0.5rem", "space-2xl": "3rem", "space-3xl": "4rem", "margin-desktop": "2.5rem", "space-lg": "1.5rem", "gutter-desktop": "1.5rem", "space-xl": "2rem", "margin": "1rem", "space-xs": "0.25rem", "margin-tablet": "1.5rem", "space-md": "1rem", "gutter": "1rem" }, "fontFamily": { "body-md": ["Plus Jakarta Sans"], "body-sm-semibold": ["Plus Jakarta Sans"], "headline-2xl-mobile": ["Plus Jakarta Sans"], "price-md": ["JetBrains Mono"], "caption": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "body-md-medium": ["Plus Jakarta Sans"], "headline-2xl": ["Plus Jakarta Sans"], "price-sm": ["JetBrains Mono"], "headline-xl": ["Plus Jakarta Sans"] }, "fontSize": { "body-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.0em", "fontWeight": "400" }], "body-sm-semibold": ["14px", { "lineHeight": "20px", "letterSpacing": "0.005em", "fontWeight": "600" }], "headline-2xl-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "price-md": ["16px", { "lineHeight": "20px", "letterSpacing": "0.0em", "fontWeight": "700" }], "caption": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }], "headline-lg": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "body-sm": ["14px", { "lineHeight": "20px", "letterSpacing": "0.005em", "fontWeight": "400" }], "body-md-medium": ["16px", { "lineHeight": "24px", "letterSpacing": "0.0em", "fontWeight": "500" }], "headline-2xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "price-sm": ["13px", { "lineHeight": "18px", "letterSpacing": "0.0em", "fontWeight": "600" }], "headline-xl": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700" }] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head><body class="bg-surface-canvas font-body-md text-body-md text-on-surface flex flex-col min-h-screen selection:bg-secondary-fixed selection:text-on-secondary-fixed"><header class="fixed top-0 w-full z-50 bg-surface-canvas/90 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(56,35,20,0.04)]"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="kama.yk Brand Logo" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNpKMDZohtb_SwJuexdz5WxjjM53bjdZtNircCsS1GImmBoPW4N6bHZFzj8o6eETbNB_xseRcrgkOCkIGmSMo05lvd-IOAejX7tjrjsF7Ta0Pjgyk-XMS0ZbivXZlD7T95dxOfvWqWdbrSdEFPLaaDXWiSSp0ikrP66EDbcpoe3cu-vcyUtMxhYVuFMGiIhqyYZv1lFPAAxwbWA0sD8ZOBCXjM1G6oOgRwZzp9vNc"/><div class="flex flex-col min-w-0"><div class="flex items-center gap-space-xs"><span class="font-headline-lg text-headline-lg tracking-tight text-primary leading-none truncate">kama.yk</span><span class="relative flex h-2 w-2 ml-1"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-status-open-text opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-status-open-text"></span></span></div><span class="font-caption text-caption text-text-muted leading-tight truncate">Tegalpanggung • Public Hub</span></div></div><div class="flex items-center gap-space-xs flex-shrink-0"><a aria-label="Instagram @KedaiKopiKama.yk" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-secondary hover:bg-surface-subtle transition-colors" href="https://instagram.com/KedaiKopiKama.yk" rel="noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px]">photo_camera</span></a><a class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-primary-container text-on-primary font-body-sm-semibold text-body-sm-semibold shadow-[0_2px_8px_rgba(56,35,20,0.08)] hover:bg-primary-dark transition-all" data-path="kama-ai-assistant" href="#"><span class="material-symbols-outlined text-secondary-container text-[18px]">smart_toy</span><span class="hidden xs:inline">AI Helper</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-0.5"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface-canvas min-h-screen"><div class="flex flex-col w-full relative">
+<!-- Sticky Sub-Header with Breadcrumb, Title & Live Search -->
+<div class="sticky top-0 z-30 bg-surface-canvas/95 backdrop-blur-md px-margin pt-3 pb-3 space-y-3">
+<!-- Breadcrumb & Back Context -->
+<div class="flex items-center justify-between">
+<a class="inline-flex items-center gap-1.5 text-on-surface-variant hover:text-secondary transition-colors font-body-sm-semibold text-body-sm-semibold py-1" data-path="public-hub" href="#">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+<span>Kembali ke Public Hub</span>
+</a>
+<span class="font-caption text-caption text-text-muted bg-surface-subtle px-2 py-0.5 rounded-full">Kedai #01 • Danurejan</span>
+</div>
+<!-- Editorial Header Title -->
+<div class="flex flex-col">
+<h1 class="font-headline-2xl-mobile text-headline-2xl-mobile text-primary tracking-tight">Katalog Menu kama.yk</h1>
+<p class="font-caption text-caption text-text-muted mt-0.5">24 Racikan Pilihan Kedai • Terverifikasi Barista Pukul 08.00 WIB</p>
+</div>
+<!-- Live Search Input -->
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3.5 text-text-muted text-[20px] pointer-events-none">search</span>
+<input class="w-full h-11 pl-10 pr-9 rounded-xl bg-surface-card text-on-surface placeholder:text-text-muted/70 font-body-sm text-body-sm focus:outline-none shadow-sm transition-all" id="menu-search-input" placeholder="Cari kopi, matcha, artisan tea, atau camilan..." type="search"/>
+<button aria-label="Bersihkan pencarian" class="absolute right-3 w-6 h-6 rounded-full flex items-center justify-center text-text-muted hover:text-primary transition-colors hidden" id="clear-search-btn">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+</div>
+<!-- Operational Notice Banner -->
+<div class="px-margin pt-1 pb-2">
+<div class="bg-status-open-bg rounded-xl p-3 flex items-center justify-between gap-2 shadow-sm">
+<div class="flex items-center gap-2 min-w-0">
+<span class="relative flex h-2.5 w-2.5 flex-shrink-0">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-status-open-text opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-status-open-text"></span>
+</span>
+<span class="font-caption text-caption text-status-open-text font-semibold truncate">Bar seduh aktif • Pesan langsung di meja kasir/barista</span>
+</div>
+<span class="material-symbols-outlined text-status-open-text text-[18px] flex-shrink-0">storefront</span>
+</div>
+</div>
+<!-- Horizontal Scrollable Category Filter Pills with Swipe Clue -->
+<div class="relative w-full pt-1 pb-2">
+<div class="flex items-center gap-2 overflow-x-auto px-margin no-scrollbar scroll-smooth" id="category-pill-container">
+<!-- Semua -->
+<button class="category-pill flex-shrink-0 flex items-center gap-1.5 px-3.5 py-2 rounded-full font-body-sm-semibold text-body-sm-semibold bg-surface-subtle text-on-surface hover:bg-secondary-fixed transition-colors" data-category="all">
+<span>Semua</span>
+<span class="font-price-sm text-price-sm px-1.5 py-0.2 rounded-full bg-surface-canvas text-text-muted">24</span>
+</button>
+<!-- Kopi-Susu (Active default) -->
+<button class="category-pill active flex-shrink-0 flex items-center gap-1.5 px-4 py-2 rounded-full font-body-sm-semibold text-body-sm-semibold bg-secondary text-on-secondary shadow-sm" data-category="kopi-susu">
+<span class="material-symbols-outlined text-[16px]">coffee</span>
+<span>Kopi-Susu</span>
+</button>
+<!-- Signature -->
+<button class="category-pill flex-shrink-0 flex items-center gap-1.5 px-3.5 py-2 rounded-full font-body-sm-semibold text-body-sm-semibold bg-surface-subtle text-on-surface hover:bg-secondary-fixed transition-colors" data-category="signature">
+<span class="material-symbols-outlined text-[16px]">local_bar</span>
+<span>Signature</span>
+</button>
+<!-- Classic -->
+<button class="category-pill flex-shrink-0 flex items-center gap-1.5 px-3.5 py-2 rounded-full font-body-sm-semibold text-body-sm-semibold bg-surface-subtle text-on-surface hover:bg-secondary-fixed transition-colors" data-category="classic">
+<span class="material-symbols-outlined text-[16px]">coffee_maker</span>
+<span>Classic</span>
+</button>
+<!-- White -->
+<button class="category-pill flex-shrink-0 flex items-center gap-1.5 px-3.5 py-2 rounded-full font-body-sm-semibold text-body-sm-semibold bg-surface-subtle text-on-surface hover:bg-secondary-fixed transition-colors" data-category="white">
+<span class="material-symbols-outlined text-[16px]">water_drop</span>
+<span>White</span>
+</button>
+<!-- Non-Coffee -->
+<button class="category-pill flex-shrink-0 flex items-center gap-1.5 px-3.5 py-2 rounded-full font-body-sm-semibold text-body-sm-semibold bg-surface-subtle text-on-surface hover:bg-secondary-fixed transition-colors" data-category="non-coffee">
+<span class="material-symbols-outlined text-[16px]">emoji_food_beverage</span>
+<span>Non-Coffee</span>
+</button>
+<!-- Line-Up / Camilan -->
+<button class="category-pill flex-shrink-0 flex items-center gap-1.5 px-3.5 py-2 rounded-full font-body-sm-semibold text-body-sm-semibold bg-surface-subtle text-on-surface hover:bg-secondary-fixed transition-colors" data-category="line-up">
+<span class="material-symbols-outlined text-[16px]">bakery_dining</span>
+<span>Line-Up &amp; Camilan</span>
+</button>
+</div>
+<!-- Subtle fade shadow on the right indicating horizontal swipe -->
+<div class="pointer-events-none absolute right-0 top-0 bottom-0 w-8 bg-gradient-to-l from-surface-canvas to-transparent"></div>
+</div>
+<!-- Secondary Toggles (In-Stock & Best Seller Chips) -->
+<div class="flex items-center justify-between px-margin py-2">
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar">
+<button class="flex items-center gap-1 px-2.5 py-1 rounded-full text-[12px] font-medium bg-surface-card text-on-surface-variant hover:bg-surface-subtle transition-colors shadow-sm" id="toggle-stock">
+<span class="material-symbols-outlined text-[14px] text-status-open-text">check_circle</span>
+<span>Hanya Tersedia</span>
+</button>
+<button class="flex items-center gap-1 px-2.5 py-1 rounded-full text-[12px] font-medium bg-surface-card text-on-surface-variant hover:bg-surface-subtle transition-colors shadow-sm" id="toggle-bestseller">
+<span class="material-symbols-outlined text-[14px] text-secondary">local_fire_department</span>
+<span>Best Seller</span>
+</button>
+</div>
+<span class="font-caption text-caption text-text-muted whitespace-nowrap">10 menu ditampilkan</span>
+</div>
+<!-- Product Catalog List -->
+<div class="flex flex-col gap-3 px-margin pt-2 pb-20" id="product-list-container">
+<!-- ITEM 1: Kopi Susu Kama (Best Seller) -->
+<article class="product-item bg-surface-card rounded-2xl p-3.5 shadow-sm flex flex-col gap-3 transition-transform active:scale-[0.99]" data-bestseller="true" data-category="kopi-susu" data-stock="true">
+<div class="flex gap-3">
+<!-- Photo Container -->
+<div class="relative w-24 h-24 flex-shrink-0 rounded-xl overflow-hidden bg-surface-subtle">
+<img class="w-full h-full object-cover" data-alt="Authentic iced Indonesian brown sugar palm coffee in a tactile ribbed glass with dense espresso crema, creamy fresh milk swirl, and Danurejan palm sugar syrup at the base, warm morning lighting on a rustic wooden coffee bar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfJcKsSzv3eBQHMLZ5RkjJU4ufXsGCd8Q-kpu2SnaQ6KJKTPD0mtY9RKhbqfvDO50V4tBYA9Wr-N3-zpVuS6vkjmgSQpKftQ-MgBEFS7fhyQXaACaHgA-JsagO9UrUdXaJwK4EjEbyK4Uk-9j2DMWLbp4B3nu2FY2toAgqDP507l4S4vAwTHymk5zJ4qZHBAkWCiLzpGAuI7H2LfftGJvUj0CUG5K55jrqi9OSjKI"/>
+<span class="absolute top-1.5 left-1.5 bg-secondary text-on-secondary font-caption text-[10px] font-bold px-1.5 py-0.5 rounded-full shadow-sm">
+            Best Seller
+          </span>
+</div>
+<!-- Detail Info -->
+<div class="flex flex-col justify-between flex-1 min-w-0">
+<div>
+<div class="flex items-center justify-between gap-1">
+<span class="font-caption text-caption text-secondary font-semibold uppercase tracking-wider">Kopi-Susu</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-status-open-bg text-status-open-text font-caption text-[11px] font-medium">
+<span class="h-1.5 w-1.5 rounded-full bg-status-open-text"></span>
+                Tersedia
+              </span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight leading-snug mt-0.5 truncate">Kopi Susu Kama</h2>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2 mt-1">
+              Espresso house blend robusta-arabica, fresh milk, sirup aren racikan kedai Danurejan.
+            </p>
+</div>
+<!-- Pricing & Modal Trigger -->
+<div class="flex items-center justify-between pt-1">
+<span class="font-price-md text-price-md text-primary tracking-tight">Rp 18.000</span>
+<button class="open-detail-btn flex items-center gap-1 px-3 py-1.5 rounded-xl bg-surface-subtle hover:bg-secondary-fixed text-primary font-body-sm-semibold text-body-sm transition-colors" data-id="1">
+<span>Detail</span>
+<span class="material-symbols-outlined text-[16px]">tune</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+<!-- ITEM 2: Signature Berry Breeze -->
+<article class="product-item bg-surface-card rounded-2xl p-3.5 shadow-sm flex flex-col gap-3 transition-transform active:scale-[0.99]" data-bestseller="false" data-category="signature" data-stock="true">
+<div class="flex gap-3">
+<div class="relative w-24 h-24 flex-shrink-0 rounded-xl overflow-hidden bg-surface-subtle">
+<img class="w-full h-full object-cover" data-alt="Artisanal iced cold brew coffee mixed with vibrant dark berry compote, sparkling mineral tonic, topped with fresh rosemary sprig and dehydrated citrus slice, warm café aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxfQLStMcsHynU3-C5n51pRYbcXUnknOBKxnbuF0qLfImdOmN0gBsg0okCFJAGA5Ml65mlZqhxmIAA5XIQumHkZbc_zdvLgmif7smgNn6YTAM1Tg2n_vduMdT68vJSUOiGZKoLde-Pg0v-zlSNWFlZsKGY1Wv6TuFzPoi9RnZT2-CC21Tz_5cfkh76zQNFTgXwdEwQT86nXohReVaelweIkTZfcvnv239GZzNJI0E"/>
+<span class="absolute top-1.5 left-1.5 bg-primary-container text-on-primary font-caption text-[10px] font-bold px-1.5 py-0.5 rounded-full shadow-sm">
+            Signature
+          </span>
+</div>
+<div class="flex flex-col justify-between flex-1 min-w-0">
+<div>
+<div class="flex items-center justify-between gap-1">
+<span class="font-caption text-caption text-secondary font-semibold uppercase tracking-wider">Signature</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-status-open-bg text-status-open-text font-caption text-[11px] font-medium">
+<span class="h-1.5 w-1.5 rounded-full bg-status-open-text"></span>
+                Tersedia
+              </span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight leading-snug mt-0.5 truncate">Signature Berry Breeze</h2>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2 mt-1">
+              Cold brew infusion, berry reduction, sparkling water, sprig rosemary segar.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-price-md text-price-md text-primary tracking-tight">Rp 22.000</span>
+<button class="open-detail-btn flex items-center gap-1 px-3 py-1.5 rounded-xl bg-surface-subtle hover:bg-secondary-fixed text-primary font-body-sm-semibold text-body-sm transition-colors" data-id="2">
+<span>Detail</span>
+<span class="material-symbols-outlined text-[16px]">tune</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+<!-- ITEM 3: Kopi Susu Pandan Wangi -->
+<article class="product-item bg-surface-card rounded-2xl p-3.5 shadow-sm flex flex-col gap-3 transition-transform active:scale-[0.99]" data-bestseller="false" data-category="kopi-susu" data-stock="true">
+<div class="flex gap-3">
+<div class="relative w-24 h-24 flex-shrink-0 rounded-xl overflow-hidden bg-surface-subtle">
+<img class="w-full h-full object-cover" data-alt="Layered iced espresso drink with natural green pandan leaf extraction at bottom, rich whole milk in the center, and dark espresso float on top, garnished with knotted pandan leaf on stoneware coaster" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHwJpbt-rFQTvlkUtgyLXpURvuY__wv6mJWW5r2O3RcxAV2a7jMJ_bMa5pg1w0br2xXoUTgV39yddUMGKZ9YhE-2_N-k-eX6S1ZO3pfAoE2BlMW8lNsgJVWq2c344v9Z25_GqMVrvC5W4IvBXX1vd4E6dbNIvy5AhB3CC-ky7ZdtyBzWglpNRIDII9uoen6LHI5Gkg8ZLNPnwtWaP8FaWjR0DU4zpYNjXvAeS4ofI"/>
+</div>
+<div class="flex flex-col justify-between flex-1 min-w-0">
+<div>
+<div class="flex items-center justify-between gap-1">
+<span class="font-caption text-caption text-secondary font-semibold uppercase tracking-wider">Kopi-Susu</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-status-open-bg text-status-open-text font-caption text-[11px] font-medium">
+<span class="h-1.5 w-1.5 rounded-full bg-status-open-text"></span>
+                Tersedia
+              </span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight leading-snug mt-0.5 truncate">Kopi Susu Pandan Wangi</h2>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2 mt-1">
+              Espresso shot, infused daun pandan asli, susu segar gurih aromatik.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-price-md text-price-md text-primary tracking-tight">Rp 19.000</span>
+<button class="open-detail-btn flex items-center gap-1 px-3 py-1.5 rounded-xl bg-surface-subtle hover:bg-secondary-fixed text-primary font-body-sm-semibold text-body-sm transition-colors" data-id="3">
+<span>Detail</span>
+<span class="material-symbols-outlined text-[16px]">tune</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+<!-- ITEM 4: Americano Double Shot -->
+<article class="product-item bg-surface-card rounded-2xl p-3.5 shadow-sm flex flex-col gap-3 transition-transform active:scale-[0.99]" data-bestseller="false" data-category="classic" data-stock="true">
+<div class="flex gap-3">
+<div class="relative w-24 h-24 flex-shrink-0 rounded-xl overflow-hidden bg-surface-subtle">
+<img class="w-full h-full object-cover" data-alt="Double shot iced Americano coffee in a minimalist clear glass with golden-brown crema rim and clear square ice cubes on Danurejan terracotta tabletop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeFp32lORS-hJj_h1L2g7b0oQX90tVR71xwr_0Qhvas5thPTySJB7mQRownlmOTQuNOnp4iMVE4f8_20WGiJOPFQCPXCcOOnFQ0r94CxMRHnsUMyJ0f7rPI3VmL0wEpWaYmIfnYeOtUekqS5vVYkAZVC7VFuBYjhwSki-k6-FaKeDraNvnAw13Pl11qDQjzLxoFhfo00JEqc5lKMnGUi814UypVfkDUVGLHslSruM"/>
+</div>
+<div class="flex flex-col justify-between flex-1 min-w-0">
+<div>
+<div class="flex items-center justify-between gap-1">
+<span class="font-caption text-caption text-secondary font-semibold uppercase tracking-wider">Classic</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-status-open-bg text-status-open-text font-caption text-[11px] font-medium">
+<span class="h-1.5 w-1.5 rounded-full bg-status-open-text"></span>
+                Tersedia
+              </span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight leading-snug mt-0.5 truncate">Americano Double Shot</h2>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2 mt-1">
+              Double ristretto espresso, air mineral suhu seimbang. Karakter clean &amp; nutty.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-price-md text-price-md text-primary tracking-tight">Rp 15.000</span>
+<button class="open-detail-btn flex items-center gap-1 px-3 py-1.5 rounded-xl bg-surface-subtle hover:bg-secondary-fixed text-primary font-body-sm-semibold text-body-sm transition-colors" data-id="4">
+<span>Detail</span>
+<span class="material-symbols-outlined text-[16px]">tune</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+<!-- ITEM 5: Caffè Latte / Flat White -->
+<article class="product-item bg-surface-card rounded-2xl p-3.5 shadow-sm flex flex-col gap-3 transition-transform active:scale-[0.99]" data-bestseller="false" data-category="white" data-stock="true">
+<div class="flex gap-3">
+<div class="relative w-24 h-24 flex-shrink-0 rounded-xl overflow-hidden bg-surface-subtle">
+<img class="w-full h-full object-cover" data-alt="Hot artisanal caffè latte in handcrafted earthy beige ceramic cup featuring intricate rosette latte art, soft natural sunlight streaming onto wooden cafe table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfzlBolRbNz7DSHn8vVAAC5ltnCsjcHHcMTOj7Nvhp6v0kKBaqEhjfrxc-DChBKbCs4v8K1WNT7fuanTwL7XdoBoIMzqbB82nJHSPTdqK77yYavcJhecztrq1xb1B2BA1VY4-U1TlcRsEubQ041gGhFbxGgwxGSQ2foM0kCZ3k903wMNKvXuZ7IGBm2y8CPHrxqRBuQDg487uGffL9AzdcyyussmCUaAWlQLvVels"/>
+</div>
+<div class="flex flex-col justify-between flex-1 min-w-0">
+<div>
+<div class="flex items-center justify-between gap-1">
+<span class="font-caption text-caption text-secondary font-semibold uppercase tracking-wider">White</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-status-open-bg text-status-open-text font-caption text-[11px] font-medium">
+<span class="h-1.5 w-1.5 rounded-full bg-status-open-text"></span>
+                Tersedia
+              </span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight leading-snug mt-0.5 truncate">Caffè Latte / Flat White</h2>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2 mt-1">
+              Espresso arabica blend, silky steamed milk, microfoam lembut bertingkat.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-price-md text-price-md text-primary tracking-tight">Rp 20.000</span>
+<button class="open-detail-btn flex items-center gap-1 px-3 py-1.5 rounded-xl bg-surface-subtle hover:bg-secondary-fixed text-primary font-body-sm-semibold text-body-sm transition-colors" data-id="5">
+<span>Detail</span>
+<span class="material-symbols-outlined text-[16px]">tune</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+<!-- ITEM 6: Matcha-Latte Uji (PRD EC-01: 'Konfirmasi di Bar') -->
+<article class="product-item bg-surface-card rounded-2xl p-3.5 shadow-sm flex flex-col gap-3 transition-transform active:scale-[0.99]" data-bestseller="false" data-category="non-coffee" data-stock="true">
+<div class="flex gap-3">
+<div class="relative w-24 h-24 flex-shrink-0 rounded-xl overflow-hidden bg-surface-subtle">
+<img class="w-full h-full object-cover" data-alt="Japanese ceremonial grade iced matcha latte in a ribbed glassware showing vibrant emerald green matcha layered over creamy fresh milk, chasen whisk resting beside on bamboo mat" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWzLj63UYBL_g4FuFAds5mGqDwo865GCYdYgS9fikjKg69nLUQUOrnjVzyh4IqGD2rFjGbt6e4_JXzIOAPrG06SwQsQPLieTTRTOvwRInFjOH1sxvmqLkalTyESWsjcPbrBA_I1ozRqPs5YfYiqSz1NXhYonKrCFSByyVsb0Q0nmZCuXWLmNW9aEMV0JRv9HrTRd0_yUOeAnq-iZNjSls-yrC4yClBJae4xWHC7eU"/>
+</div>
+<div class="flex flex-col justify-between flex-1 min-w-0">
+<div>
+<div class="flex items-center justify-between gap-1">
+<span class="font-caption text-caption text-secondary font-semibold uppercase tracking-wider">Non-Coffee</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-status-open-bg text-status-open-text font-caption text-[11px] font-medium">
+<span class="h-1.5 w-1.5 rounded-full bg-status-open-text"></span>
+                Tersedia
+              </span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight leading-snug mt-0.5 truncate">Matcha-Latte Uji</h2>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2 mt-1">
+              Pure ceremonial grade Uji matcha, steamed fresh milk halus &amp; umami seimbang.
+            </p>
+</div>
+<!-- PRD Special pricing pill -->
+<div class="flex items-center justify-between pt-1">
+<span class="font-caption text-caption font-semibold px-2.5 py-1 rounded-full bg-status-special-bg text-status-pending-text">
+              Konfirmasi di Bar
+            </span>
+<button class="open-detail-btn flex items-center gap-1 px-3 py-1.5 rounded-xl bg-surface-subtle hover:bg-secondary-fixed text-primary font-body-sm-semibold text-body-sm transition-colors" data-id="6">
+<span>Detail</span>
+<span class="material-symbols-outlined text-[16px]">tune</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+<!-- ITEM 7: Soklat Danurejan (PRD EC-01: 'Konfirmasi di Bar') -->
+<article class="product-item bg-surface-card rounded-2xl p-3.5 shadow-sm flex flex-col gap-3 transition-transform active:scale-[0.99]" data-bestseller="false" data-category="non-coffee" data-stock="true">
+<div class="flex gap-3">
+<div class="relative w-24 h-24 flex-shrink-0 rounded-xl overflow-hidden bg-surface-subtle">
+<img class="w-full h-full object-cover" data-alt="Rich dark artisan chocolate beverage poured over ice in a glass, chocolate shavings dusted on top with cocoa beans scattered nearby in soft ambient cafe lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAo-MNemF0izdxDkZytu-OJ-PfRPf1O9w7J6P6dRHma7KFsFmB_VsLS6KjoJKPr-s8cyMfTOLOl_QLkLc4lrPYc1tKgtUQm4o1AcPJz4MD7BB3nuuvIvc2lFQbTVrE9HvwwL6CuCTlhchTM_1koIC-v7QBA11KEEJBLXO7TRwXfHoxMrDJuXelwd2rMiXnaTtu3K43UCdijO-IqboHgmwMgQ9kUMT8i8nNLJg-R--g"/>
+</div>
+<div class="flex flex-col justify-between flex-1 min-w-0">
+<div>
+<div class="flex items-center justify-between gap-1">
+<span class="font-caption text-caption text-secondary font-semibold uppercase tracking-wider">Non-Coffee</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-status-open-bg text-status-open-text font-caption text-[11px] font-medium">
+<span class="h-1.5 w-1.5 rounded-full bg-status-open-text"></span>
+                Tersedia
+              </span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight leading-snug mt-0.5 truncate">Soklat Danurejan</h2>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2 mt-1">
+              Dark chocolate artisan lokal, susu segar, sentuhan brown sugar legit.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-caption text-caption font-semibold px-2.5 py-1 rounded-full bg-status-special-bg text-status-pending-text">
+              Konfirmasi di Bar
+            </span>
+<button class="open-detail-btn flex items-center gap-1 px-3 py-1.5 rounded-xl bg-surface-subtle hover:bg-secondary-fixed text-primary font-body-sm-semibold text-body-sm transition-colors" data-id="7">
+<span>Detail</span>
+<span class="material-symbols-outlined text-[16px]">tune</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+<!-- ITEM 8: Manual Brew V60 (Gayo Wine) -->
+<article class="product-item bg-surface-card rounded-2xl p-3.5 shadow-sm flex flex-col gap-3 transition-transform active:scale-[0.99]" data-bestseller="false" data-category="line-up" data-stock="true">
+<div class="flex gap-3">
+<div class="relative w-24 h-24 flex-shrink-0 rounded-xl overflow-hidden bg-surface-subtle">
+<img class="w-full h-full object-cover" data-alt="Manual pourover coffee ritual with Hario V60 dripper, gooseneck kettle pouring amber hot water into blooming coffee grounds, glass server capturing clear coffee on wooden bench" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABlpA_Grnj7sw7fu_CNbVL3L6SO-FLntCFjBk8536MGVt3pSbNs2S_rjgBGt-JzI7it3hIrpjUEOjwy6mY2JKnLNXDDMz8_uuqTKUsz1PgBZJlQ2awn-8y40cFBZKtLgL67-_udzuBVMcPNijPODByvDdOrdZTLeQeJYkqGhhqcbLqzyx_8aoTlNK9-p-AdPi8a8gKNAbL39k_aXuHbK3P2uWllJAVQXBMSe0LK20"/>
+<span class="absolute top-1.5 left-1.5 bg-status-pending-accent text-on-primary font-caption text-[10px] font-bold px-1.5 py-0.5 rounded-full shadow-sm">
+            Limited Beans
+          </span>
+</div>
+<div class="flex flex-col justify-between flex-1 min-w-0">
+<div>
+<div class="flex items-center justify-between gap-1">
+<span class="font-caption text-caption text-secondary font-semibold uppercase tracking-wider">Line-Up</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-status-open-bg text-status-open-text font-caption text-[11px] font-medium">
+<span class="h-1.5 w-1.5 rounded-full bg-status-open-text"></span>
+                Tersedia
+              </span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight leading-snug mt-0.5 truncate">V60 (Gayo Wine)</h2>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2 mt-1">
+              Single origin Gayo Wine process. Notes: fermented grape, floral, sweet finish.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-price-md text-price-md text-primary tracking-tight">Rp 23.000</span>
+<button class="open-detail-btn flex items-center gap-1 px-3 py-1.5 rounded-xl bg-surface-subtle hover:bg-secondary-fixed text-primary font-body-sm-semibold text-body-sm transition-colors" data-id="8">
+<span>Detail</span>
+<span class="material-symbols-outlined text-[16px]">tune</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+<!-- ITEM 9: Pisang Bakar Gula Aren Keju (Camilan) -->
+<article class="product-item bg-surface-card rounded-2xl p-3.5 shadow-sm flex flex-col gap-3 transition-transform active:scale-[0.99]" data-bestseller="true" data-category="line-up" data-stock="true">
+<div class="flex gap-3">
+<div class="relative w-24 h-24 flex-shrink-0 rounded-xl overflow-hidden bg-surface-subtle">
+<img class="w-full h-full object-cover" data-alt="Grilled caramelized Indonesian kepok banana served on rustic stoneware dish, topped generously with shredded cheddar cheese and drizzled thick palm sugar syrup" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-HBcTsufKNxx5ncL-MO1vBPELDgltmMdGceEEImRi2wBBmONlRb-eYFSYbyGBcakTOaHMQsC66Hr_qo6Gnth1jGJZI-IGW5RGkwS-JUtv-oHcI3MtZMgTJyRSbHEFBiiL0CiRR0rdSpkx2RLr9AJ5x9zAkPryxm-D3L8XtkkUcx2UttKDEGJUcHvZk2HWlEIeV-bgQEvZ6sMxdcXXaaM8I0s73xgrN5UylwGS_AU"/>
+<span class="absolute top-1.5 left-1.5 bg-secondary text-on-secondary font-caption text-[10px] font-bold px-1.5 py-0.5 rounded-full shadow-sm">
+            Best Seller
+          </span>
+</div>
+<div class="flex flex-col justify-between flex-1 min-w-0">
+<div>
+<div class="flex items-center justify-between gap-1">
+<span class="font-caption text-caption text-secondary font-semibold uppercase tracking-wider">Camilan</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-status-open-bg text-status-open-text font-caption text-[11px] font-medium">
+<span class="h-1.5 w-1.5 rounded-full bg-status-open-text"></span>
+                Tersedia
+              </span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight leading-snug mt-0.5 truncate">Pisang Bakar Aren Keju</h2>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2 mt-1">
+              Pisang kepok bakar mentega, serutan keju cheddar melimpah, sirup aren legit.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-price-md text-price-md text-primary tracking-tight">Rp 16.000</span>
+<button class="open-detail-btn flex items-center gap-1 px-3 py-1.5 rounded-xl bg-surface-subtle hover:bg-secondary-fixed text-primary font-body-sm-semibold text-body-sm transition-colors" data-id="9">
+<span>Detail</span>
+<span class="material-symbols-outlined text-[16px]">tune</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+<!-- ITEM 10: Cold Drip Ethiopia (SOLD OUT) -->
+<article class="product-item opacity-60 bg-surface-card rounded-2xl p-3.5 shadow-sm flex flex-col gap-3 transition-opacity" data-bestseller="false" data-category="signature" data-stock="false">
+<div class="flex gap-3">
+<!-- Photo with Grayscale & Out of Stock Overlay -->
+<div class="relative w-24 h-24 flex-shrink-0 rounded-xl overflow-hidden bg-surface-subtle">
+<img class="w-full h-full object-cover grayscale" data-alt="Artisanal glass flask containing dark amber cold drip coffee beside a vintage slow drip glass tower in Danurejan Yogyakarta cafe interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbkAlXgfcry8OVsJwzju5facFV5hdIoNcRsFDWPIiF5fV-1Ej0tpLTgnyK7CwPjpk14xrsZ8z81C6yAH_EXhBOl3oFI9uPMAFUdItCN5XFK5TgGXIhJOmcGKxlKqlFTl-NxBS7JOEuK2CoVSeh64MC3MB48OAjm2vJqtRr2MFBREWypvU8NcJidP4zApGm-CoyB_IWLeGuTJxIzYb0aofH3ejI11b6eNUqpCSCvp8"/>
+<div class="absolute inset-0 bg-primary/40 flex items-center justify-center p-1">
+<span class="bg-status-closed-bg text-status-closed-text font-caption text-[10px] font-bold px-2 py-1 rounded-full shadow-sm text-center leading-tight">
+              Habis Terjual
+            </span>
+</div>
+</div>
+<div class="flex flex-col justify-between flex-1 min-w-0">
+<div>
+<div class="flex items-center justify-between gap-1">
+<span class="font-caption text-caption text-text-muted font-semibold uppercase tracking-wider">Signature</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-status-closed-bg text-status-closed-text font-caption text-[11px] font-medium">
+                Habis Hari Ini
+              </span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-text-muted tracking-tight leading-snug mt-0.5 truncate">Cold Drip Ethiopia</h2>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2 mt-1">
+              Ekstraksi tetes lambat 12 jam, karakter bright jasmine, citrus &amp; peach.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-price-md text-price-md text-text-muted line-through tracking-tight">Rp 25.000</span>
+<button class="flex items-center gap-1 px-3 py-1.5 rounded-xl bg-surface-subtle text-text-muted cursor-not-allowed font-body-sm text-body-sm opacity-50" disabled="">
+<span>Habis</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+</div>
+<!-- Empty State when filter or search has no matches -->
+<div class="hidden flex-col items-center justify-center text-center px-margin py-12 space-y-3" id="empty-state">
+<div class="w-16 h-16 rounded-full bg-surface-subtle flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[32px]">coffee_maker</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-headline-lg text-headline-lg text-primary">Menu tidak ditemukan</h3>
+<p class="font-body-sm text-body-sm text-text-muted max-w-xs">
+        Belum menemukan yang pas? Coba kata kunci lain atau tanyakan racikan rahasia ke Barista langsung.
+      </p>
+</div>
+<button class="px-4 py-2 rounded-xl bg-secondary text-on-secondary font-body-sm-semibold text-body-sm transition-colors" id="reset-search-btn">
+      Tampilkan Semua Menu
+    </button>
+</div>
+<!-- Interactive Modal Bottom Sheet: Detail Tasting Notes & Customization -->
+<div class="fixed inset-0 z-50 bg-primary/40 backdrop-blur-sm transition-opacity duration-300 opacity-0 pointer-events-none flex items-end justify-center" id="detail-bottom-sheet">
+<div class="w-full max-w-md bg-surface-card rounded-t-3xl p-margin space-y-4 shadow-xl transform translate-y-full transition-transform duration-300 ease-out" id="sheet-content">
+<!-- Drag handle -->
+<div class="w-12 h-1.5 rounded-full bg-surface-subtle mx-auto"></div>
+<!-- Header row in Sheet -->
+<div class="flex items-start justify-between gap-3">
+<div>
+<span class="inline-flex items-center gap-1 text-[11px] font-semibold text-secondary uppercase tracking-wider bg-badge-highlight-bg px-2 py-0.5 rounded-full" id="modal-category">
+            Kopi-Susu
+          </span>
+<h3 class="font-headline-xl text-headline-xl text-primary mt-1" id="modal-title">Kopi Susu Kama</h3>
+<p class="font-price-md text-price-md text-secondary mt-0.5" id="modal-price">Rp 18.000</p>
+</div>
+<button aria-label="Tutup" class="w-9 h-9 rounded-full bg-surface-subtle flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors" id="close-modal-btn">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Description -->
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed" id="modal-desc">
+        Espresso house blend robusta-arabica racikan kedai Danurejan dipadukan dengan susu segar dan sirup aren kental yang legit tanpa rasa asam menusuk.
+      </p>
+<!-- Tasting Profile Dial (1-5 dots indicator) -->
+<div class="bg-surface-canvas rounded-2xl p-3.5 space-y-2.5">
+<h4 class="font-caption text-caption text-text-muted font-bold uppercase tracking-wider">Karakter Rasa (Tasting Notes)</h4>
+<!-- Acidity -->
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface">Keasaman (Acidity)</span>
+<div class="flex items-center gap-1.5" id="dots-acidity">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-surface-subtle"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-surface-subtle"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-surface-subtle"></span>
+</div>
+</div>
+<!-- Sweetness -->
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface">Kemanisan (Sweetness)</span>
+<div class="flex items-center gap-1.5" id="dots-sweetness">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-surface-subtle"></span>
+</div>
+</div>
+<!-- Body -->
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface">Ketebalan (Body)</span>
+<div class="flex items-center gap-1.5" id="dots-body">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+</div>
+</div>
+</div>
+<!-- Customization Options Info Banner -->
+<div class="p-3 bg-secondary-fixed/50 rounded-xl flex items-start gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[20px] flex-shrink-0 mt-0.5">room_service</span>
+<div class="text-[13px] text-on-secondary-fixed leading-snug">
+<strong class="font-semibold block mb-0.5">Opsi Kustomisasi Barista</strong>
+          Bisa request tingkat gula (Less Sweet / Normal) atau ganti Susu Oat (+Rp 5.000). Sampaikan langsung ke Barista saat memesan di kasir.
+        </div>
+</div>
+<!-- Action Footer -->
+<div class="pt-2">
+<button class="w-full py-3.5 rounded-xl bg-secondary text-on-secondary font-body-sm-semibold text-body-sm flex items-center justify-center gap-2 shadow-sm hover:bg-accent-terracotta-hover transition-colors" id="modal-done-btn">
+<span class="material-symbols-outlined text-[18px]">check</span>
+<span>Mengerti, Saya Pesan di Kasir</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Floating KAMA AI Assistant Dock (Positioned above bottom nav) -->
+<div class="fixed bottom-20 right-4 z-40">
+<a class="flex items-center gap-2 pl-3 pr-4 py-2.5 rounded-full bg-primary text-on-primary shadow-xl hover:bg-primary-dark transition-all transform active:scale-95 group" data-path="kama-ai-assistant" href="#">
+<span class="flex items-center justify-center w-7 h-7 rounded-full bg-secondary text-on-secondary">
+<span class="material-symbols-outlined text-[17px]">smart_toy</span>
+</span>
+<div class="flex flex-col text-left">
+<span class="font-caption text-[11px] text-secondary-fixed leading-tight font-medium">Bingung pilih?</span>
+<span class="font-body-sm-semibold text-[13px] leading-tight text-surface-canvas">Tanya KAMA AI</span>
+</div>
+</a>
+</div>
+</div>
+<!-- Client-side Interactive Behaviors -->
+<script>
+  (function() {
+    // Data store for modal tasting notes
+    const menuMetadata = {
+      '1': {
+        category: 'Kopi-Susu',
+        title: 'Kopi Susu Kama',
+        price: 'Rp 18.000',
+        desc: 'Espresso house blend robusta-arabica racikan kedai Danurejan dipadukan dengan susu segar dan sirup aren kental yang legit tanpa rasa asam menusuk.',
+        acidity: 2,
+        sweetness: 4,
+        body: 5
+      },
+      '2': {
+        category: 'Signature',
+        title: 'Signature Berry Breeze',
+        price: 'Rp 22.000',
+        desc: 'Cold brew extraction dipadukan dengan reduksi buah beri asli, soda tonik berkarbonasi ringan, dan aroma rosemary yang menyegarkan dahaga siang hari.',
+        acidity: 4,
+        sweetness: 3,
+        body: 2
+      },
+      '3': {
+        category: 'Kopi-Susu',
+        title: 'Kopi Susu Pandan Wangi',
+        price: 'Rp 19.000',
+        desc: 'Ekstraksi espresso kuat berpadu dengan rebusan pandan wangi alami tanpa perisa sintetis, berkarakter harum dan gurih menenangkan.',
+        acidity: 1,
+        sweetness: 3,
+        body: 4
+      },
+      '4': {
+        category: 'Classic',
+        title: 'Americano Double Shot',
+        price: 'Rp 15.000',
+        desc: 'Double ristretto espresso diseduh dengan rasio air seimbang. Memberikan profil nutty cokelat gelap dengan aftertaste yang sangat bersih.',
+        acidity: 2,
+        sweetness: 1,
+        body: 3
+      },
+      '5': {
+        category: 'White',
+        title: 'Caffè Latte / Flat White',
+        price: 'Rp 20.000',
+        desc: 'Kombinasi klasik single shot espresso arabica dengan susu sapi segar yang disteam lembut bertekstur beludru (velvety microfoam).',
+        acidity: 1,
+        sweetness: 2,
+        body: 4
+      },
+      '6': {
+        category: 'Non-Coffee',
+        title: 'Matcha-Latte Uji',
+        price: 'Konfirmasi di Bar',
+        desc: 'Bubuk teh hijau Uji ceremonial asli dari Kyoto dengan profil umami tebal dan rasa pahit nabati elegan, dipadukan susu hangat atau es segar.',
+        acidity: 1,
+        sweetness: 2,
+        body: 4
+      },
+      '7': {
+        category: 'Non-Coffee',
+        title: 'Soklat Danurejan',
+        price: 'Konfirmasi di Bar',
+        desc: 'Cokelat hitam artisan dari petani lokal Yogyakarta, dikentalkan dengan susu murni dan sedikit gula tebu cokelat untuk rasa comfort yang dalam.',
+        acidity: 1,
+        sweetness: 4,
+        body: 4
+      },
+      '8': {
+        category: 'Line-Up',
+        title: 'Manual Brew V60 (Gayo Wine)',
+        price: 'Rp 23.000',
+        desc: 'Biji kopi pilihan Gayo dengan proses fermentasi wine alami. Menghasilkan rasa anggur matang, bunga liar, dan tingkat keasaman cerah memanjakan lidah.',
+        acidity: 5,
+        sweetness: 3,
+        body: 2
+      },
+      '9': {
+        category: 'Camilan',
+        title: 'Pisang Bakar Gula Aren Keju',
+        price: 'Rp 16.000',
+        desc: 'Pisang kepok matang dipanggang dengan mentega wangi di atas wajan baja, ditaburi keju cheddar gurih dan diguyur saus gula kelapa asli.',
+        acidity: 1,
+        sweetness: 5,
+        body: 4
+      }
+    };
+
+    // Category Filter Elements
+    const pills = document.querySelectorAll('.category-pill');
+    const items = document.querySelectorAll('.product-item');
+    const searchInput = document.getElementById('menu-search-input');
+    const clearSearchBtn = document.getElementById('clear-search-btn');
+    const emptyState = document.getElementById('empty-state');
+    const resetSearchBtn = document.getElementById('reset-search-btn');
+    const toggleStockBtn = document.getElementById('toggle-stock');
+    const toggleBestSellerBtn = document.getElementById('toggle-bestseller');
+
+    let currentCategory = 'all';
+    let onlyStock = false;
+    let onlyBestSeller = false;
+
+    // Filter Logic
+    function applyFilters() {
+      const searchTerm = (searchInput.value || '').toLowerCase().trim();
+      let visibleCount = 0;
+
+      items.forEach(item => {
+        const itemCategory = item.getAttribute('data-category');
+        const itemStock = item.getAttribute('data-stock') === 'true';
+        const itemBestSeller = item.getAttribute('data-bestseller') === 'true';
+        const title = (item.querySelector('h2')?.textContent || '').toLowerCase();
+        const desc = (item.querySelector('p')?.textContent || '').toLowerCase();
+
+        const matchCat = (currentCategory === 'all') || (itemCategory === currentCategory);
+        const matchSearch = (!searchTerm) || title.includes(searchTerm) || desc.includes(searchTerm);
+        const matchStock = (!onlyStock) || itemStock;
+        const matchBest = (!onlyBestSeller) || itemBestSeller;
+
+        if (matchCat && matchSearch && matchStock && matchBest) {
+          item.style.display = 'flex';
+          visibleCount++;
+        } else {
+          item.style.display = 'none';
+        }
+      });
+
+      if (visibleCount === 0) {
+        emptyState.classList.remove('hidden');
+        emptyState.classList.add('flex');
+      } else {
+        emptyState.classList.add('hidden');
+        emptyState.classList.remove('flex');
+      }
+
+      if (searchTerm.length > 0) {
+        clearSearchBtn.classList.remove('hidden');
+      } else {
+        clearSearchBtn.classList.add('hidden');
+      }
+    }
+
+    // Category Pill Click
+    pills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        pills.forEach(p => {
+          p.classList.remove('active', 'bg-secondary', 'text-on-secondary', 'shadow-sm');
+          p.classList.add('bg-surface-subtle', 'text-on-surface');
+        });
+        pill.classList.remove('bg-surface-subtle', 'text-on-surface');
+        pill.classList.add('active', 'bg-secondary', 'text-on-secondary', 'shadow-sm');
+        
+        currentCategory = pill.getAttribute('data-category');
+        applyFilters();
+      });
+    });
+
+    // Toggle stock button
+    toggleStockBtn.addEventListener('click', () => {
+      onlyStock = !onlyStock;
+      if (onlyStock) {
+        toggleStockBtn.classList.add('bg-secondary', 'text-on-secondary');
+        toggleStockBtn.classList.remove('bg-surface-card', 'text-on-surface-variant');
+      } else {
+        toggleStockBtn.classList.remove('bg-secondary', 'text-on-secondary');
+        toggleStockBtn.classList.add('bg-surface-card', 'text-on-surface-variant');
+      }
+      applyFilters();
+    });
+
+    // Toggle bestseller button
+    toggleBestSellerBtn.addEventListener('click', () => {
+      onlyBestSeller = !onlyBestSeller;
+      if (onlyBestSeller) {
+        toggleBestSellerBtn.classList.add('bg-secondary', 'text-on-secondary');
+        toggleBestSellerBtn.classList.remove('bg-surface-card', 'text-on-surface-variant');
+      } else {
+        toggleBestSellerBtn.classList.remove('bg-secondary', 'text-on-secondary');
+        toggleBestSellerBtn.classList.add('bg-surface-card', 'text-on-surface-variant');
+      }
+      applyFilters();
+    });
+
+    // Live search event
+    searchInput.addEventListener('input', applyFilters);
+    clearSearchBtn.addEventListener('click', () => {
+      searchInput.value = '';
+      applyFilters();
+      searchInput.focus();
+    });
+
+    // Reset search
+    resetSearchBtn.addEventListener('click', () => {
+      searchInput.value = '';
+      currentCategory = 'all';
+      onlyStock = false;
+      onlyBestSeller = false;
+
+      toggleStockBtn.classList.remove('bg-secondary', 'text-on-secondary');
+      toggleStockBtn.classList.add('bg-surface-card', 'text-on-surface-variant');
+
+      toggleBestSellerBtn.classList.remove('bg-secondary', 'text-on-secondary');
+      toggleBestSellerBtn.classList.add('bg-surface-card', 'text-on-surface-variant');
+
+      pills.forEach((p, idx) => {
+        p.classList.remove('active', 'bg-secondary', 'text-on-secondary', 'shadow-sm');
+        p.classList.add('bg-surface-subtle', 'text-on-surface');
+        if (idx === 0) {
+          p.classList.add('active', 'bg-secondary', 'text-on-secondary');
+          p.classList.remove('bg-surface-subtle', 'text-on-surface');
+        }
+      });
+      applyFilters();
+    });
+
+    // Bottom Sheet Detail Modal Management
+    const bottomSheet = document.getElementById('detail-bottom-sheet');
+    const sheetContent = document.getElementById('sheet-content');
+    const closeModalBtn = document.getElementById('close-modal-btn');
+    const modalDoneBtn = document.getElementById('modal-done-btn');
+    const openDetailBtns = document.querySelectorAll('.open-detail-btn');
+
+    function renderDots(containerId, score) {
+      const container = document.getElementById(containerId);
+      if (!container) return;
+      container.innerHTML = '';
+      for (let i = 1; i <= 5; i++) {
+        const dot = document.createElement('span');
+        dot.className = `w-2.5 h-2.5 rounded-full ${i <= score ? 'bg-secondary' : 'bg-surface-subtle'}`;
+        container.appendChild(dot);
+      }
+    }
+
+    function openModal(id) {
+      const data = menuMetadata[id];
+      if (!data) return;
+
+      document.getElementById('modal-category').textContent = data.category;
+      document.getElementById('modal-title').textContent = data.title;
+      document.getElementById('modal-price').textContent = data.price;
+      document.getElementById('modal-desc').textContent = data.desc;
+
+      renderDots('dots-acidity', data.acidity);
+      renderDots('dots-sweetness', data.sweetness);
+      renderDots('dots-body', data.body);
+
+      bottomSheet.classList.remove('pointer-events-none', 'opacity-0');
+      bottomSheet.classList.add('opacity-100');
+      sheetContent.classList.remove('translate-y-full');
+      sheetContent.classList.add('translate-y-0');
+    }
+
+    function closeModal() {
+      sheetContent.classList.add('translate-y-full');
+      sheetContent.classList.remove('translate-y-0');
+      bottomSheet.classList.add('opacity-0');
+      setTimeout(() => {
+        bottomSheet.classList.add('pointer-events-none');
+      }, 300);
+    }
+
+    openDetailBtns.forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const id = btn.getAttribute('data-id');
+        openModal(id);
+      });
+    });
+
+    closeModalBtn.addEventListener('click', closeModal);
+    modalDoneBtn.addEventListener('click', closeModal);
+    bottomSheet.addEventListener('click', (e) => {
+      if (e.target === bottomSheet) closeModal();
+    });
+
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-canvas/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(56,35,20,0.05)]" data-active-classes="text-secondary font-body-sm-semibold"><div class="flex items-center justify-around h-16 px-space-sm max-w-md mx-auto"><a class="flex flex-col items-center justify-center flex-1 h-full gap-0.5 text-on-surface-variant font-body-sm text-body-sm transition-colors" data-path="public-hub" href="#"><span class="material-symbols-outlined text-[22px]">coffee</span><span class="font-caption text-caption">Kedai</span></a><a class="flex flex-col items-center justify-center flex-1 h-full gap-0.5 text-on-surface-variant font-body-sm text-body-sm transition-colors" data-path="digital-menu" href="#"><span class="material-symbols-outlined text-[22px]">menu_book</span><span class="font-caption text-caption">Menu</span></a><a class="flex flex-col items-center justify-center flex-1 h-full gap-0.5 text-on-surface-variant font-body-sm text-body-sm transition-colors" data-path="kama-ai-assistant" href="#"><span class="material-symbols-outlined text-[22px]">auto_awesome</span><span class="font-caption text-caption">KAMA AI</span></a></div></nav></body></html>

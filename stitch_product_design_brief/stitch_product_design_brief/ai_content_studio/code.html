@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="web_dashboard" name="shell-type"/>
+<title>Jam Operasional &amp; Jadwal Khusus - kama.yk Portal Pengelola</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    @layer base {
+      html, body { margin: 0; padding: 0; }
+      body { overscroll-behavior: none; }
+      main > :first-child { margin-top: 0 !important; }
+      main > :last-child { margin-bottom: 0 !important; }
+    }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #d3c4bb; border-radius: 9999px; }
+  </style>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "on-error": "#ffffff",
+            "status-pending-bg": "#FFF3D6",
+            "primary": "#200f03",
+            "secondary-fixed-dim": "#ffb599",
+            "status-closed-bg": "#FBEAE8",
+            "primary-container": "#382314",
+            "surface-container-lowest": "#ffffff",
+            "surface-card": "#FFFFFF",
+            "outline-variant": "#d3c4bb",
+            "badge-highlight-bg": "#FDF1EB",
+            "surface-container-low": "#fff1ea",
+            "on-error-container": "#93000a",
+            "surface-subtle": "#F0EAE1",
+            "outline": "#81756d",
+            "status-special-bg": "#FEF6E7",
+            "status-open-bg": "#E8F4EC",
+            "inverse-primary": "#e3bfa9",
+            "error-container": "#ffdad6",
+            "tertiary-container": "#002f18",
+            "surface-dim": "#e8d7cc",
+            "text-muted": "#6E6259",
+            "surface-container": "#fdeae0",
+            "status-closed-text": "#A63228",
+            "error": "#ba1a1a",
+            "on-secondary-fixed": "#370e00",
+            "inverse-surface": "#392e28",
+            "surface-tint": "#745946",
+            "on-primary-container": "#a88874",
+            "surface-container-high": "#f7e5da",
+            "status-open-text": "#2E6B47",
+            "on-surface-variant": "#4f453e",
+            "accent-terracotta-hover": "#A54B24",
+            "on-surface": "#231a14",
+            "tertiary-fixed-dim": "#95d5a9",
+            "on-secondary-fixed-variant": "#7e2c04",
+            "primary-light": "#543821",
+            "background": "#fff8f5",
+            "on-tertiary-fixed-variant": "#0f5130",
+            "on-tertiary-container": "#5e9c74",
+            "tertiary-fixed": "#b0f1c4",
+            "inverse-on-surface": "#ffede4",
+            "on-primary": "#ffffff",
+            "on-primary-fixed": "#2a1709",
+            "primary-fixed": "#ffdcc6",
+            "surface-bright": "#fff8f5",
+            "status-pending-text": "#8F6306",
+            "status-closed-border": "#F3C2BE",
+            "on-tertiary": "#ffffff",
+            "primary-fixed-dim": "#e3bfa9",
+            "on-secondary": "#ffffff",
+            "tertiary": "#001809",
+            "on-secondary-container": "#732600",
+            "surface-variant": "#f1dfd5",
+            "secondary": "#9d431b",
+            "on-tertiary-fixed": "#00210f",
+            "primary-dark": "#23150A",
+            "surface-container-highest": "#f1dfd5",
+            "secondary-fixed": "#ffdbce",
+            "status-pending-accent": "#B88214",
+            "on-background": "#231a14",
+            "status-special-border": "#FBE1A8",
+            "status-open-border": "#C4E3CE",
+            "surface": "#fff8f5",
+            "surface-canvas": "#F9F6F0",
+            "secondary-container": "#fe8c5e",
+            "on-primary-fixed-variant": "#5a4130"
+          },
+          fontFamily: {
+            "body-md-medium": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-xl": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-2xl": ["Plus Jakarta Sans", "sans-serif"],
+            "body-md": ["Plus Jakarta Sans", "sans-serif"],
+            "body-sm": ["Plus Jakarta Sans", "sans-serif"],
+            "price-sm": ["JetBrains Mono", "monospace"],
+            "headline-2xl-mobile": ["Plus Jakarta Sans", "sans-serif"],
+            "body-sm-semibold": ["Plus Jakarta Sans", "sans-serif"],
+            "price-md": ["JetBrains Mono", "monospace"],
+            "caption": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-lg": ["Plus Jakarta Sans", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-background font-body-md text-on-surface antialiased min-h-screen">
+<!-- SIDEBAR NAVIGATION (260px, Deep Espresso #382314) -->
+<aside class="fixed left-0 top-0 h-full w-[260px] bg-primary-container z-50 flex flex-col justify-between shadow-[0_12px_24px_-4px_rgba(56,35,20,0.2)] border-r border-[#4A3220]">
+<div class="flex flex-col">
+<!-- Brand Header -->
+<div class="px-5 pt-6 pb-5 border-b border-primary-light/40">
+<div class="flex items-baseline gap-1.5">
+<span class="font-headline-xl text-2xl text-white tracking-tight font-extrabold">kama.yk</span>
+<span class="font-caption text-[10px] uppercase text-primary-fixed tracking-wider font-bold bg-primary-light/80 px-1.5 py-0.5 rounded">PORTAL PENGELOLA</span>
+</div>
+<div class="font-caption text-[11px] text-primary-fixed-dim/90 uppercase tracking-widest mt-1.5 font-semibold">TEGALPANGGUNG, DANUREJAN</div>
+<div class="mt-3.5 inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary-light/60 border border-primary-light/80 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed animate-pulse"></span>
+<span class="font-caption text-[11px] text-surface font-semibold">Raka • Admin On-Duty</span>
+</div>
+</div>
+<!-- Navigation Links -->
+<nav class="px-3 space-y-1.5 mt-4">
+<a class="flex items-center justify-between px-3 py-2.5 rounded-xl text-primary-fixed-dim hover:bg-surface/10 hover:text-surface transition-all font-body-sm text-[13px] group" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[19px] text-primary-fixed-dim group-hover:text-surface">dashboard</span>
+<span>Overview / Master Hub</span>
+</div>
+</a>
+<a class="flex items-center justify-between px-3 py-2.5 rounded-xl text-primary-fixed-dim hover:bg-surface/10 hover:text-surface transition-all font-body-sm text-[13px] group" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[19px] text-primary-fixed-dim group-hover:text-surface">restaurant_menu</span>
+<span>Kelola Menu &amp; Harga</span>
+</div>
+</a>
+<!-- ACTIVE: Jam Operasional (Warm terracotta pill) -->
+<a class="flex items-center justify-between px-3 py-2.5 rounded-xl text-primary-fixed-dim hover:bg-surface/10 hover:text-surface transition-all font-body-sm text-[13px] group" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[19px] text-on-secondary">schedule</span>
+<span>Jam Operasional</span>
+</div>
+<span class="w-1.5 h-1.5 rounded-full bg-on-secondary"></span>
+</a>
+<a class="flex items-center justify-between px-3 py-2.5 rounded-xl text-primary-fixed-dim hover:bg-surface/10 hover:text-surface transition-all font-body-sm text-[13px] group" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[19px] text-primary-fixed-dim group-hover:text-surface">auto_awesome</span>
+<span>AI Content Studio</span>
+</div>
+</a>
+<a class="flex items-center justify-between px-3 py-2.5 rounded-xl text-primary-fixed-dim hover:bg-surface/10 hover:text-surface transition-all font-body-sm text-[13px] group" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[19px] text-primary-fixed-dim group-hover:text-surface">calendar_month</span>
+<span>Content Planner</span>
+</div>
+</a>
+<a class="flex items-center justify-between px-3 py-2.5 rounded-xl text-primary-fixed-dim hover:bg-surface/10 hover:text-surface transition-all font-body-sm text-[13px] group" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[19px] text-primary-fixed-dim group-hover:text-surface">rule</span>
+<span>Persetujuan Owner</span>
+</div>
+<span class="w-5 h-5 rounded-full bg-secondary-container text-on-secondary-container font-caption text-[11px] font-bold flex items-center justify-center shadow-inner">3</span>
+</a>
+<a class="flex items-center justify-between px-3 py-2.5 rounded-xl text-primary-fixed-dim hover:bg-surface/10 hover:text-surface transition-all font-body-sm text-[13px] group" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[19px] text-primary-fixed-dim group-hover:text-surface">menu_book</span>
+<span>Knowledge Base AI</span>
+</div>
+</a>
+<a class="flex items-center justify-between px-3 py-2.5 rounded-xl text-primary-fixed-dim hover:bg-surface/10 hover:text-surface transition-all font-body-sm text-[13px] group" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[19px] text-primary-fixed-dim group-hover:text-surface">settings</span>
+<span>Pengaturan Kedai</span>
+</div>
+</a>
+</nav>
+</div>
+<!-- Sidebar Bottom / Footer -->
+<div class="p-3 border-t border-primary-light/40 space-y-2">
+<div class="p-2.5 rounded-xl bg-primary-dark/95 border border-primary-light/40">
+<div class="flex items-center gap-2 text-primary-fixed-dim">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed">verified_user</span>
+<span class="font-caption text-[11px] font-semibold text-surface">Data Tervalidasi</span>
+</div>
+<div class="font-caption text-[10px] text-outline-variant mt-0.5 font-price-sm">08:00 WIB • Tegalpanggung</div>
+</div>
+<a class="w-full flex items-center justify-center gap-2 py-2 px-3 rounded-xl bg-surface/10 text-surface hover:bg-surface/20 transition-all font-body-sm-semibold text-[12px]" href="#">
+<span class="material-symbols-outlined text-[18px]">logout</span>
+<span>Keluar Portal</span>
+</a>
+</div>
+</aside>
+<!-- MAIN WRAPPER (Offset for 260px sidebar) -->
+<div class="pl-[260px]">
+<!-- TOP HEADER BAR -->
+<header class="fixed top-0 left-[260px] right-0 h-16 bg-surface-card z-40 border-b border-surface-dim/70 shadow-[0_2px_8px_rgba(56,35,20,0.04)] flex items-center justify-between px-6">
+<!-- Breadcrumb -->
+<div class="flex items-center gap-2 font-body-sm text-[13px]">
+<span class="text-text-muted">Portal Pengelola</span>
+<span class="text-outline-variant">/</span>
+<span class="font-body-sm-semibold text-on-surface font-semibold">Jam Operasional &amp; Jadwal Khusus</span>
+</div>
+<!-- Header Right Utilities -->
+<div class="flex items-center gap-3">
+<!-- Lihat Public Hub Button -->
+<a class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl border border-outline-variant bg-surface hover:bg-surface-variant hover:border-secondary/40 text-primary transition-all text-[13px] font-body-sm-semibold shadow-sm" href="#">
+<span>Lihat Public Hub</span>
+<span class="material-symbols-outlined text-[15px]">north_east</span>
+</a>
+<!-- Notification Bell with badge 3 -->
+<div class="relative">
+<button class="w-9 h-9 rounded-xl border border-surface-dim flex items-center justify-center bg-surface-canvas text-on-surface hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+</button>
+<span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-caption text-[10px] font-bold shadow-sm">3</span>
+</div>
+<!-- Admin Avatar Profile -->
+<div class="flex items-center gap-2.5 pl-2 border-l border-surface-dim">
+<div class="w-9 h-9 rounded-xl bg-primary text-surface flex items-center justify-center font-headline-lg text-[13px] font-bold shadow-sm">
+            RD
+          </div>
+<div class="hidden xl:block text-left leading-tight">
+<div class="font-body-sm-semibold text-[13px] text-on-surface font-bold">Raka Dananjaya</div>
+<div class="font-caption text-[11px] text-text-muted">Admin Kedai</div>
+</div>
+</div>
+</div>
+</header>
+<!-- MAIN DASHBOARD CONTENT -->
+<main class="w-full pt-20 bg-background min-h-[calc(100vh-4rem)] px-6 pb-12 space-y-5 max-w-[1440px] mx-auto"><div class="flex flex-col w-full space-y-6">
+<!-- TOP BANNER: ZERO HALLUCINATION ENGINE STATUS -->
+<section class="w-full rounded-2xl bg-surface-card p-6 shadow-md relative overflow-hidden">
+<div class="absolute -right-16 -top-16 w-64 h-64 rounded-full bg-secondary-fixed/40 blur-3xl pointer-events-none"></div>
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 relative z-10">
+<div class="space-y-2 max-w-3xl">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-status-open-bg text-status-open-text font-caption text-caption font-semibold">
+<span class="w-2 h-2 rounded-full bg-status-open-text animate-pulse"></span>
+<span>AI CONTENT STUDIO • TERVALIDASI BASIS PENGETAHUAN KEDAI (ZERO HALLUCINATION)</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-primary font-bold tracking-tight">
+          Studio Kurasi Narasi &amp; Komunikasi Resmi kama.yk
+        </h1>
+<p class="font-body-sm text-body-sm text-text-muted leading-relaxed">
+          Menghasilkan draf narasi Instagram Caption, Pengumuman Operasional, &amp; Story Promosi berbasis data resmi terkonfirmasi tanpa halusinasi harga (A-03) atau jadwal kedai (A-04).
+        </p>
+</div>
+<!-- Quick Action Buttons -->
+<div class="flex flex-wrap items-center gap-2.5 shrink-0">
+<button class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-secondary text-on-secondary hover:bg-accent-terracotta-hover transition-colors font-body-sm-semibold text-body-sm-semibold shadow-sm cursor-pointer" onclick="document.getElementById('prompt-builder-card').scrollIntoView({behavior: 'smooth'})">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+<span>+ Buat Draf Konten Baru</span>
+</button>
+<button class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-surface-subtle text-primary hover:bg-surface-dim transition-colors font-body-sm-semibold text-body-sm-semibold cursor-pointer" onclick="showToast('Membuka jadwal tayang Content Planner A-06...')">
+<span class="material-symbols-outlined text-[18px] text-text-muted">calendar_month</span>
+<span>Content Planner (A-06)</span>
+</button>
+<button class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-surface-subtle text-primary hover:bg-surface-dim transition-colors font-body-sm-semibold text-body-sm-semibold cursor-pointer" onclick="toggleBrandGuideModal()">
+<span class="material-symbols-outlined text-[18px] text-secondary">menu_book</span>
+<span>Panduan Gaya Bahasa</span>
+</button>
+</div>
+</div>
+</section>
+<!-- 4 STATS / KPI CARDS GRID -->
+<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+<!-- Stat Card 1 -->
+<div class="bg-surface-card rounded-2xl p-5 shadow-sm space-y-3 relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption text-text-muted font-medium uppercase tracking-wider">Draf AI Dihasilkan</span>
+<div class="w-9 h-9 rounded-xl bg-badge-highlight-bg text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">auto_awesome</span>
+</div>
+</div>
+<div>
+<div class="font-headline-2xl text-headline-2xl text-primary font-extrabold tracking-tight">18 <span class="text-sm font-normal text-text-muted">Draf</span></div>
+<div class="font-caption text-caption text-text-muted mt-1 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-status-open-text">trending_up</span>
+<span>Bulan Oktober 2024 (Aktif)</span>
+</div>
+</div>
+<div class="w-full bg-surface-subtle rounded-full h-1.5 overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 72%"></div>
+</div>
+</div>
+<!-- Stat Card 2 -->
+<div class="bg-surface-card rounded-2xl p-5 shadow-sm space-y-3 relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption text-text-muted font-medium uppercase tracking-wider">Menunggu Persetujuan</span>
+<div class="w-9 h-9 rounded-xl bg-status-pending-bg text-status-pending-accent flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">pending_actions</span>
+</div>
+</div>
+<div>
+<div class="font-headline-2xl text-headline-2xl text-status-pending-accent font-extrabold tracking-tight">2 <span class="text-sm font-normal text-text-muted">Draf</span></div>
+<div class="font-caption text-caption text-text-muted mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-status-pending-accent">hourglass_top</span>
+<span>Antrean Review Mas Hendra (Owner)</span>
+</div>
+</div>
+<div class="w-full bg-surface-subtle rounded-full h-1.5 overflow-hidden">
+<div class="bg-status-pending-accent h-full rounded-full" style="width: 35%"></div>
+</div>
+</div>
+<!-- Stat Card 3 -->
+<div class="bg-surface-card rounded-2xl p-5 shadow-sm space-y-3 relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption text-text-muted font-medium uppercase tracking-wider">Siap Terbit (Approved)</span>
+<div class="w-9 h-9 rounded-xl bg-status-open-bg text-status-open-text flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">task_alt</span>
+</div>
+</div>
+<div>
+<div class="font-headline-2xl text-headline-2xl text-status-open-text font-extrabold tracking-tight">5 <span class="text-sm font-normal text-text-muted">Draf</span></div>
+<div class="font-caption text-caption text-text-muted mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-status-open-text">check</span>
+<span>Dijadwalkan di Content Planner</span>
+</div>
+</div>
+<div class="w-full bg-surface-subtle rounded-full h-1.5 overflow-hidden">
+<div class="bg-status-open-text h-full rounded-full" style="width: 85%"></div>
+</div>
+</div>
+<!-- Stat Card 4 -->
+<div class="bg-surface-card rounded-2xl p-5 shadow-sm space-y-3 relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption text-text-muted font-medium uppercase tracking-wider">Kepatuhan Fakta Bisnis</span>
+<div class="w-9 h-9 rounded-xl bg-surface-subtle text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">verified_user</span>
+</div>
+</div>
+<div>
+<div class="font-headline-2xl text-headline-2xl text-primary font-extrabold tracking-tight font-price-md">100% <span class="text-sm font-normal text-status-open-text">Valid</span></div>
+<div class="font-caption text-caption text-text-muted mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-status-open-text">lock_reset</span>
+<span>Sinkron data harga &amp; menu terverifikasi</span>
+</div>
+</div>
+<div class="w-full bg-surface-subtle rounded-full h-1.5 overflow-hidden">
+<div class="bg-tertiary-fixed-dim h-full rounded-full" style="width: 100%"></div>
+</div>
+</div>
+</section>
+<!-- MAIN WORKSPACE: SPLIT ASYMMETRIC LAYOUT (60% Left, 40% Right) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+<!-- LEFT COLUMN (60% -> 7 Cols) -->
+<div class="lg:col-span-7 flex flex-col space-y-6">
+<!-- CARD 1: Interactive Content Generator & Prompt Builder (FR-05.1 to FR-05.7) -->
+<section class="bg-surface-card rounded-2xl p-6 shadow-sm space-y-5" id="prompt-builder-card">
+<div class="flex items-center justify-between pb-3">
+<div class="flex items-center gap-2.5">
+<div class="w-9 h-9 rounded-xl bg-primary text-surface flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[19px]">tune</span>
+</div>
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold">AI Prompt Builder &amp; Generator</h2>
+<p class="font-caption text-caption text-text-muted">Konfigurasikan konteks sebelum menyusun narasi</p>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-surface-canvas text-text-muted font-caption text-caption font-semibold">Model: KAMA-LLM v2.4</span>
+</div>
+<form class="space-y-4" id="ai-generator-form" onsubmit="handleGenerateDraft(event)">
+<!-- Pilihan Jenis Konten (Segmented Pills) -->
+<div class="space-y-2">
+<label class="block font-body-sm-semibold text-body-sm-semibold text-on-surface">1. Jenis Konten Publikasi</label>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+<button class="content-type-btn px-3 py-2.5 rounded-xl font-body-sm-semibold text-body-sm text-center transition-all bg-secondary text-on-secondary shadow-sm" onclick="selectContentType(this, 'instagram_feed')" type="button">
+                Feed Instagram
+              </button>
+<button class="content-type-btn px-3 py-2.5 rounded-xl font-body-sm-semibold text-body-sm text-center transition-all bg-surface-subtle text-on-surface hover:bg-surface-dim" onclick="selectContentType(this, 'story_pengumuman')" type="button">
+                Story / Kilat
+              </button>
+<button class="content-type-btn px-3 py-2.5 rounded-xl font-body-sm-semibold text-body-sm text-center transition-all bg-surface-subtle text-on-surface hover:bg-surface-dim" onclick="selectContentType(this, 'deskripsi_menu')" type="button">
+                Deskripsi Menu
+              </button>
+<button class="content-type-btn px-3 py-2.5 rounded-xl font-body-sm-semibold text-body-sm text-center transition-all bg-surface-subtle text-on-surface hover:bg-surface-dim" onclick="selectContentType(this, 'whatsapp_blast')" type="button">
+                WA Komunitas
+              </button>
+</div>
+</div>
+<!-- Pilihan Fokus & Produk Kedai (Verified from A-03 & A-04) -->
+<div class="space-y-2">
+<div class="flex items-center justify-between">
+<label class="block font-body-sm-semibold text-body-sm-semibold text-on-surface">2. Fokus Produk / Topik Resmi</label>
+<span class="font-caption text-caption text-status-open-text flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">check_circle</span>
+                Tersinkron Master Hub (A-02)
+              </span>
+</div>
+<select class="w-full h-12 px-4 rounded-xl bg-surface-canvas text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-secondary/50" id="product-focus-select">
+<option selected="" value="kopi_susu_kama">Kopi Susu Kama (Best Seller • Rp 18.000 • Es Kopi Susu Aren Tegalpanggung)</option>
+<option value="soklat_danurejan">Soklat Danurejan (Signature Non-Coffee • Cokelat Asli Racikan Klasik)</option>
+<option value="jadwal_cupping">Jadwal Jam Khusus Cupping 09 Nov (Event Cupping Eksklusif 19:00 WIB)</option>
+<option value="suasana_serambi">Suasana Sore Serambi Tegalpanggung (Slow Living &amp; Suasana Tenang Danurejan)</option>
+</select>
+</div>
+<!-- Grid: Tone of Voice & Target Audiens -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<!-- Tone of Voice (OQ-09) -->
+<div class="space-y-2">
+<label class="block font-body-sm-semibold text-body-sm-semibold text-on-surface">3. Karakter Suara Kedai (OQ-09)</label>
+<select class="w-full h-12 px-4 rounded-xl bg-surface-canvas text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-secondary/50" id="tone-select">
+<option selected="" value="poetic">Hangat, Guyub, &amp; Puitis Tegalpanggung</option>
+<option value="relaxed">Santai &amp; Komunitas Seduh</option>
+<option value="informative">Informatif, Lugas, &amp; Ringkas</option>
+</select>
+</div>
+<!-- Target Audiens -->
+<div class="space-y-2">
+<label class="block font-body-sm-semibold text-body-sm-semibold text-on-surface">4. Target Pembaca</label>
+<select class="w-full h-12 px-4 rounded-xl bg-surface-canvas text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-secondary/50" id="audience-select">
+<option selected="" value="remote_workers">Mahasiswa &amp; Remote Worker Danurejan</option>
+<option value="coffee_geeks">Pecinta Manual Brew &amp; Penikmat Kopi Santai</option>
+<option value="neighborhood">Warga Sekitar Tegalpanggung &amp; Komunitas Jogja</option>
+</select>
+</div>
+</div>
+<!-- Poin Kunci Tambahan -->
+<div class="space-y-2">
+<div class="flex items-center justify-between">
+<label class="block font-body-sm-semibold text-body-sm-semibold text-on-surface">5. Catatan / Konteks Tambahan Barista</label>
+<span class="font-caption text-caption text-text-muted">Opsional (Maks. 200 karakter)</span>
+</div>
+<textarea class="w-full p-3.5 rounded-xl bg-surface-canvas text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-secondary/50 resize-none" id="additional-prompt-input" placeholder="Contoh: Sorot sore teduh di serambi Danurejan, cocok buat nugas santai ditemani es kopi susu gula aren asli." rows="2">Sorot sore teduh di serambi Danurejan, cocok buat nugas santai ditemani es kopi susu gula aren asli.</textarea>
+</div>
+<!-- Action buttons -->
+<div class="flex items-center justify-between pt-2">
+<button class="px-4 py-2.5 rounded-xl bg-surface-subtle text-text-muted hover:text-on-surface hover:bg-surface-dim transition-colors font-body-sm-semibold text-body-sm cursor-pointer" onclick="resetPromptBuilder()" type="button">
+              Reset Input
+            </button>
+<button class="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl bg-primary text-surface hover:bg-primary-dark transition-all font-body-sm-semibold text-body-sm cursor-pointer shadow-md" id="generate-button" type="submit">
+<span class="material-symbols-outlined text-[19px] text-tertiary-fixed">auto_awesome</span>
+<span>✨ Generate Draf AI Baru (Pakai Data Tervalidasi)</span>
+</button>
+</div>
+</form>
+</section>
+<!-- CARD 2: Output Preview Box & Live Draft Editor (FR-05.5) -->
+<section class="bg-surface-card rounded-2xl p-6 shadow-md space-y-4 relative">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-status-pending-accent"></span>
+<span class="font-headline-lg text-[16px] text-primary font-bold">Draf Hasil AI #CR-104</span>
+<span class="px-2.5 py-0.5 rounded-full bg-status-pending-bg text-status-pending-text font-caption text-caption font-semibold">
+              Menunggu Pengajuan Persetujuan
+            </span>
+</div>
+<span class="font-caption text-caption text-text-muted flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px]">schedule</span>
+            Digenerate: Baru Saja (15:20 WIB)
+          </span>
+</div>
+<!-- Editable Rich Caption Textarea -->
+<div class="relative bg-surface-canvas rounded-xl p-4">
+<textarea class="w-full bg-transparent text-on-surface font-body-md text-body-md leading-relaxed focus:outline-none resize-y" id="live-draft-textarea" oninput="updateMetrics(this)" rows="11">Sore di Tegalpanggung selalu punya cerita teduh. Matahari yang condong perlahan ke barat, aroma seduhan Kopi Susu Kama yang creamy berpadu legitnya gula aren asli Jogja, dan derit langkah kereta di kejauhan Danurejan. Buat kamu yang butuh ruang rehat sejenak atau meja fokus menyelesaikan deadline hari ini, serambi kami masih terbuka hangat sampai 23:00 WIB.
+
+📍 Tegalpanggung, Danurejan, Yogyakarta
+☕ Kopi Susu Kama: Rp 18.000 (Harga Resmi)
+🌿 Buka normal setiap hari: 10:00 - 23:00 WIB
+
+#kamayk #ngopididanurejan #kopijogja #slowlivingjogja #kulinerjogja</textarea>
+</div>
+<!-- Metric bar below draft -->
+<div class="p-3 bg-surface-subtle/70 rounded-xl flex flex-wrap items-center justify-between gap-3 text-caption font-caption text-text-muted">
+<div class="flex items-center gap-4 flex-wrap">
+<span class="font-price-sm text-price-sm font-semibold text-primary" id="char-count">482 Karakter</span>
+<span>•</span>
+<span class="font-price-sm text-price-sm font-semibold text-primary" id="word-count">61 Kata</span>
+<span>•</span>
+<span class="font-price-sm text-price-sm font-semibold text-primary" id="hashtag-count">5 Tagar</span>
+</div>
+<div class="flex items-center gap-1.5 text-status-open-text font-semibold">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span>100% Fakta Terverifikasi (Katalog C-02 &amp; Jam C-01)</span>
+</div>
+</div>
+<!-- Actions bar -->
+<div class="flex flex-col sm:flex-row items-center justify-between gap-3 pt-2">
+<div class="flex items-center gap-2 w-full sm:w-auto">
+<button class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-surface-subtle text-primary hover:bg-surface-dim transition-colors font-body-sm-semibold text-body-sm cursor-pointer" onclick="copyDraftToClipboard()">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+<span>Salin Teks</span>
+</button>
+<button class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-surface-subtle text-primary hover:bg-surface-dim transition-colors font-body-sm-semibold text-body-sm cursor-pointer" onclick="regenerateVariation()">
+<span class="material-symbols-outlined text-[18px]">cached</span>
+<span>Regenerate Variasi</span>
+</button>
+</div>
+<button class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-secondary text-on-secondary hover:bg-accent-terracotta-hover transition-all font-body-sm-semibold text-body-sm shadow-md cursor-pointer" onclick="submitToOwnerApproval()">
+<span>Ajukan ke Antrean Owner (F-10 Flow)</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- Visual Context / Brand Imagery Showcase -->
+<section class="bg-surface-card rounded-2xl p-5 shadow-sm space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">photo_library</span>
+<h3 class="font-headline-lg text-[15px] text-primary font-bold">Rekomendasi Aset Visual Terlampir</h3>
+</div>
+<span class="font-caption text-caption text-text-muted">Aset Terverifikasi Kedai</span>
+</div>
+<div class="grid grid-cols-3 gap-3">
+<div class="group relative rounded-xl overflow-hidden aspect-video bg-surface-dim shadow-inner cursor-pointer" onclick="showToast('Aset 1 terpilih untuk draf #CR-104')">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A warm artisan iced milk coffee with brown palm sugar swirl in a clear fluted glass sitting on a weathered teakwood outdoor porch table at kama.yk in Tegalpanggung Yogyakarta. Soft warm afternoon golden hour sunlight, terracotta ceramic saucer, slow living Kinfolk aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD113viHXQbOsOzKbkDsccWUio0hXcLBYtfXW87_TZSxJTpBaP4hGthKdR-yD2hmlNzIWQxscRIIGW_8hpZDrcQWdv-flvUKVhXtsJ-j83EnrZr8tqeH4b5x7OyGzBAQFI6iF3xe0Th4oieTp6IEGbSUF3aDa6TXRImhesQaIsCyVPMRQKPKnmv3xQyMvfecwp99Tl07WeenOtOQZc5ruFnWiWGPWM-cRR7IlPregk"/>
+<div class="absolute inset-0 bg-primary/20 group-hover:bg-primary/10 transition-colors"></div>
+<span class="absolute bottom-2 left-2 px-2 py-0.5 rounded-md bg-primary-dark/80 text-surface font-caption text-[10px] font-semibold">Kopi Susu Kama</span>
+</div>
+<div class="group relative rounded-xl overflow-hidden aspect-video bg-surface-dim shadow-inner cursor-pointer" onclick="showToast('Aset 2 terpilih untuk draf #CR-104')">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Serene outdoor terrace of a quiet slow-living coffee shop in Tegalpanggung Danurejan Yogyakarta. Green potted tropical plants, rustic cream plaster walls, deep espresso dark timber benches with warm natural daylight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBav2i0DhHnI_BCJg-C9UH9fpjpGDWq-lw62BcRYDR0H7XMHSj3SzE3FhyKaqq1W6slPOH5XrMfCc8hRw2Zs4xIBKdn8uX0zjm3-j3_ofnan206rhagQrwW7tXQkSRGdSnAESVgqA1JI52gNkC2d2rfI4gRayI9H6zPUMiM6rr6-ke-peUitJEe6oRU1fIXW1pytW4fHoGfrk9cstA58ZhJCEf1UIJx1D-Djng_tys"/>
+<div class="absolute inset-0 bg-primary/20 group-hover:bg-primary/10 transition-colors"></div>
+<span class="absolute bottom-2 left-2 px-2 py-0.5 rounded-md bg-primary-dark/80 text-surface font-caption text-[10px] font-semibold">Serambi Sore</span>
+</div>
+<div class="group relative rounded-xl overflow-hidden aspect-video bg-surface-dim shadow-inner cursor-pointer" onclick="showToast('Aset 3 terpilih untuk draf #CR-104')">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Artisanal barista hands pouring hot steamed fresh milk into a dark glazed terracotta mug of rich dark artisanal chocolate drink at kama.yk cafe Danurejan Jogja. Warm gentle natural daylight and clean slow lifestyle editorial aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkSl4Eyycar4dMvhQRX7F08xLD8O8zW_PAYAddJLfBrPFoPZkhUW1q86VcyZ0cfQ0-wFm4tifyBIkA5L_5COAzHiU68EOkO5t7yP4HkyuCb_79jzLbnbWgu0B3hMB5HZM9LjIKxl0KNUhyRU8nNw3L2C1vnE4y_wydCMszt0DPLvnY6B5BttaYMkt2IuYHE9-KaxqiVD2x4YCHHXqNninpJQiITwjjhAY_rgUZIrM"/>
+<div class="absolute inset-0 bg-primary/20 group-hover:bg-primary/10 transition-colors"></div>
+<span class="absolute bottom-2 left-2 px-2 py-0.5 rounded-md bg-primary-dark/80 text-surface font-caption text-[10px] font-semibold">Soklat Danurejan</span>
+</div>
+</div>
+</section>
+</div>
+<!-- RIGHT COLUMN (40% -> 5 Cols) -->
+<div class="lg:col-span-5 flex flex-col space-y-6">
+<!-- CARD 1: Antrean Persetujuan Konten (Owner Review - F-10) -->
+<section class="bg-surface-card rounded-2xl p-5 shadow-sm space-y-4">
+<div class="flex items-center justify-between pb-2">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-xl bg-status-pending-bg text-status-pending-accent flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">rule</span>
+</div>
+<div>
+<h3 class="font-headline-lg text-[16px] text-primary font-bold">Antrean Persetujuan Owner (F-10)</h3>
+<p class="font-caption text-caption text-text-muted">Sinkron langsung ke Portal Mas Hendra</p>
+</div>
+</div>
+<span class="w-5 h-5 rounded-full bg-secondary-container text-on-secondary-container font-caption text-caption font-bold flex items-center justify-center">2</span>
+</div>
+<div class="space-y-3">
+<!-- Draft Item 1: Pending Owner -->
+<div class="p-3.5 rounded-xl bg-surface-canvas space-y-2.5 hover:bg-surface-container transition-colors">
+<div class="flex items-start justify-between gap-2">
+<div>
+<h4 class="font-body-sm-semibold text-body-sm text-primary font-bold">Kama Saturday Acoustic &amp; Cupping Promo</h4>
+<div class="font-caption text-caption text-text-muted mt-0.5">Tipe: Instagram Feed • Event 09 Nov • Raka (Barista)</div>
+</div>
+<span class="shrink-0 px-2 py-0.5 rounded-full bg-status-pending-bg text-status-pending-text font-caption text-[11px] font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">hourglass_top</span>
+                Pending Review
+              </span>
+</div>
+<p class="font-body-sm text-[12px] text-text-muted line-clamp-2 leading-relaxed bg-surface-card/60 p-2 rounded-lg">
+              "Sabtu malam minggu ini kita kumpul intim di serambi Danurejan. Menyesap batch beans terbaru hasil roasting minggu lalu..."
+            </p>
+<div class="flex items-center justify-between pt-1">
+<span class="font-caption text-[11px] text-text-muted">Diajukan 2 jam yang lalu</span>
+<button class="px-3 py-1 rounded-lg bg-surface-subtle hover:bg-surface-dim text-primary font-body-sm-semibold text-[11px] transition-colors cursor-pointer" onclick="viewDraftDetail('Kama Saturday Acoustic')">
+                Tinjau Draf
+              </button>
+</div>
+</div>
+<!-- Draft Item 2: Blocked by Policy EC-01 -->
+<div class="p-3.5 rounded-xl bg-status-closed-bg/40 space-y-2.5">
+<div class="flex items-start justify-between gap-2">
+<div>
+<h4 class="font-body-sm-semibold text-body-sm text-status-closed-text font-bold">Kenalan Sama Soklat Danurejan</h4>
+<div class="font-caption text-caption text-text-muted mt-0.5">Tipe: Carousel Menu • Catatan: Kebijakan EC-01</div>
+</div>
+<span class="shrink-0 px-2 py-0.5 rounded-full bg-status-closed-bg text-status-closed-text font-caption text-[11px] font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">block</span>
+                Harga Belum Sah
+              </span>
+</div>
+<p class="font-body-sm text-[12px] text-status-closed-text/90 line-clamp-2 leading-relaxed bg-surface-card/60 p-2 rounded-lg">
+              Draf ditahan sistem karena harga Rp 20.000 belum disahkan di Screen A-03 Kelola Menu. Selesaikan penetapan harga sebelum diajukan.
+            </p>
+<div class="flex items-center justify-between pt-1">
+<span class="font-caption text-[11px] text-text-muted">Sinkronisasi A-03 Tertunda</span>
+<button class="px-3 py-1 rounded-lg bg-surface-card hover:bg-surface text-status-closed-text font-body-sm-semibold text-[11px] shadow-sm transition-colors cursor-pointer" onclick="showToast('Beralih ke Screen A-03 untuk konfirmasi harga Soklat Danurejan')">
+                Buka Menu A-03
+              </button>
+</div>
+</div>
+<!-- Draft Item 3: Approved -->
+<div class="p-3.5 rounded-xl bg-status-open-bg/40 space-y-2.5">
+<div class="flex items-start justify-between gap-2">
+<div>
+<h4 class="font-body-sm-semibold text-body-sm text-status-open-text font-bold">Suasana Nugas Sore Danurejan</h4>
+<div class="font-caption text-caption text-text-muted mt-0.5">Tipe: Story &amp; Feed • Raka (Barista)</div>
+</div>
+<span class="shrink-0 px-2 py-0.5 rounded-full bg-status-open-bg text-status-open-text font-caption text-[11px] font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">check_circle</span>
+                Disetujui Mas Hendra
+              </span>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-caption text-[11px] text-status-open-text font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">alarm</span>
+                Siap terbit hari ini 16:30 WIB
+              </span>
+<button class="px-3 py-1 rounded-lg bg-status-open-bg hover:bg-status-open-border text-status-open-text font-body-sm-semibold text-[11px] transition-colors cursor-pointer" onclick="showToast('Draf sudah masuk antrean Content Planner')">
+                Lihat di Planner
+              </button>
+</div>
+</div>
+</div>
+</section>
+<!-- CARD 2: Pedoman Brand Voice & Fakta Kedai (Zero Hallucination Guardrails) -->
+<section class="bg-surface-card rounded-2xl p-5 shadow-sm space-y-4">
+<div class="flex items-center gap-2 pb-1">
+<div class="w-8 h-8 rounded-xl bg-badge-highlight-bg text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</div>
+<div>
+<h3 class="font-headline-lg text-[16px] text-primary font-bold">Guardrails Fakta Kedai (Zero Hallucination)</h3>
+<p class="font-caption text-caption text-text-muted">Kepatuhan otomatis pada parameter operasional</p>
+</div>
+</div>
+<div class="space-y-2.5 font-body-sm text-[13px] text-on-surface">
+<div class="flex items-start gap-2.5 p-2.5 rounded-xl bg-surface-canvas">
+<span class="material-symbols-outlined text-status-open-text text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span class="leading-relaxed">AI hanya merujuk harga menu yang berstatus <strong>Approved</strong> di Screen A-03 Kelola Menu.</span>
+</div>
+<div class="flex items-start gap-2.5 p-2.5 rounded-xl bg-surface-canvas">
+<span class="material-symbols-outlined text-status-open-text text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span class="leading-relaxed">AI dilarang membuat klaim diskon atau promo fiktif tanpa persetujuan tertulis owner (<strong>Aturan EC-02</strong>).</span>
+</div>
+<div class="flex items-start gap-2.5 p-2.5 rounded-xl bg-surface-canvas">
+<span class="material-symbols-outlined text-status-open-text text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span class="leading-relaxed">Jam operasional tersinkron otomatis ke konfigurasi reguler (<strong>10:00 - 23:00 WIB</strong>) atau jadwal khusus (A-04).</span>
+</div>
+<div class="flex items-start gap-2.5 p-2.5 rounded-xl bg-surface-canvas">
+<span class="material-symbols-outlined text-status-open-text text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span class="leading-relaxed">Kontak WhatsApp personal barista tidak boleh disebarkan sebelum WhatsApp Business resmi aktif (<strong>Aturan OQ-04</strong>).</span>
+</div>
+</div>
+<div class="p-3 bg-secondary-fixed/30 rounded-xl text-caption font-caption text-on-secondary-fixed flex items-center gap-2">
+<span class="material-symbols-outlined text-[17px] text-secondary">security</span>
+<span>Engine terkunci. Halusinasi data dihentikan sebelum draf masuk ke antrean.</span>
+</div>
+</section>
+<!-- CARD 3: Jadwal Terbit Terdekat (Content Planner Quick Sync) -->
+<section class="bg-surface-card rounded-2xl p-5 shadow-sm space-y-4">
+<div class="flex items-center justify-between pb-1">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-xl bg-surface-subtle text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+</div>
+<div>
+<h3 class="font-headline-lg text-[16px] text-primary font-bold">Jadwal Terbit Terdekat</h3>
+<p class="font-caption text-caption text-text-muted">Sinkronisasi cepat Content Planner (A-06)</p>
+</div>
+</div>
+<span class="font-caption text-caption font-bold text-secondary">Hari Ini &amp; Besok</span>
+</div>
+<!-- Mini Calendar / Post Schedule -->
+<div class="space-y-2 font-body-sm text-[13px]">
+<!-- Post 1: Hari ini -->
+<div class="flex items-center justify-between p-3 rounded-xl bg-surface-canvas">
+<div class="flex items-center gap-3">
+<div class="text-center px-2 py-1 rounded-lg bg-surface-subtle">
+<span class="block font-caption text-[10px] text-text-muted uppercase">Hari Ini</span>
+<span class="block font-headline-lg text-[15px] font-bold text-primary font-price-md">16:30</span>
+</div>
+<div>
+<span class="block font-body-sm-semibold text-primary font-bold">Story Suasana Sore</span>
+<span class="block font-caption text-[11px] text-text-muted">Instagram Story • Auto Publish</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-status-open-bg text-status-open-text font-caption text-[10px] font-bold">Ready</span>
+</div>
+<!-- Post 2: Besok pagi -->
+<div class="flex items-center justify-between p-3 rounded-xl bg-surface-canvas">
+<div class="flex items-center gap-3">
+<div class="text-center px-2 py-1 rounded-lg bg-surface-subtle">
+<span class="block font-caption text-[10px] text-text-muted uppercase">Besok</span>
+<span class="block font-headline-lg text-[15px] font-bold text-primary font-price-md">09:45</span>
+</div>
+<div>
+<span class="block font-body-sm-semibold text-primary font-bold">Buka Kedai &amp; Seduhan Pagi</span>
+<span class="block font-caption text-[11px] text-text-muted">Instagram Story &amp; WhatsApp Status</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-status-pending-bg text-status-pending-text font-caption text-[10px] font-bold">Review</span>
+</div>
+</div>
+<button class="w-full py-2.5 rounded-xl bg-surface-subtle hover:bg-surface-dim text-primary font-body-sm-semibold text-body-sm transition-colors flex items-center justify-center gap-2 cursor-pointer" onclick="showToast('Membuka kalender penuh Content Planner A-06')">
+<span>Buka Kalender Publikasi Penuh (A-06)</span>
+<span class="material-symbols-outlined text-[17px]">arrow_forward</span>
+</button>
+</section>
+</div>
+</div>
+<!-- FLOATING AI ASSISTANT TRIGGER (FR-05.6 / Global Standard) -->
+<button class="fixed bottom-6 right-6 z-40 inline-flex items-center gap-2.5 px-4 py-3 rounded-full bg-gradient-to-r from-primary-container to-primary-light text-surface shadow-2xl hover:scale-105 transition-all cursor-pointer" onclick="openInstantActionModal('KAMA AI Copywriter Assistant', 'Asisten AI siap membantu menyempurnakan diksi, memendekkan caption Instagram, atau merancang pengumuman darurat kedai secara otomatis.', 'info')">
+<span class="material-symbols-outlined text-[20px] text-secondary-container">arrow_back_ios_new</span>
+<span class="font-body-sm-semibold text-[13px] tracking-wide">KAMA AI Assistant</span>
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed animate-ping"></span>
+</button>
+<!-- MODAL: BRAND VOICE & STYLE GUIDE (OQ-09) -->
+<div class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-primary-dark/60 backdrop-blur-sm hidden" id="brand-guide-modal">
+<div class="bg-surface-card rounded-2xl p-6 max-w-xl w-full shadow-2xl space-y-4 max-h-[90vh] overflow-y-auto">
+<div class="flex items-center justify-between pb-3">
+<div class="flex items-center gap-2.5">
+<div class="w-9 h-9 rounded-xl bg-badge-highlight-bg text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">auto_stories</span>
+</div>
+<div>
+<h3 class="font-headline-lg text-[18px] text-primary font-bold">Panduan Gaya Bahasa &amp; Karakter kama.yk</h3>
+<span class="font-caption text-caption text-text-muted">Karakteristik Komunikasi Resmi (OQ-09)</span>
+</div>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-subtle flex items-center justify-center text-text-muted hover:text-on-surface cursor-pointer" onclick="toggleBrandGuideModal()">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<div class="space-y-4 font-body-sm text-body-sm leading-relaxed text-on-surface">
+<div class="p-3.5 rounded-xl bg-surface-canvas space-y-1">
+<h4 class="font-body-sm-semibold text-primary font-bold">1. Karakter Dasar: Guyub, Puitis, &amp; Membumi</h4>
+<p class="text-text-muted text-[13px]">
+            kama.yk bukan kedai kopi komersial yang bising. Diksi condong pada ketenangan serambi Danurejan, keramahan Tegalpanggung, dan kehangatan cangkir kopi yang menemani obrolan santai atau ruang fokus kerja.
+          </p>
+</div>
+<div class="p-3.5 rounded-xl bg-surface-canvas space-y-1">
+<h4 class="font-body-sm-semibold text-primary font-bold">2. Penulisan Angka &amp; Mata Uang (JetBrains Mono)</h4>
+<p class="text-text-muted text-[13px]">
+            Harga wajib ditulis format resmi Indonesia dengan spasi: <code>Rp 18.000</code>. Jangan disingkat '18k' pada caption resmi feed. Jam selalu menggunakan WIB: <code>10:00 - 23:00 WIB</code>.
+          </p>
+</div>
+<div class="p-3.5 rounded-xl bg-surface-canvas space-y-1">
+<h4 class="font-body-sm-semibold text-primary font-bold">3. Batasan Promo &amp; Diskon (EC-02)</h4>
+<p class="text-text-muted text-[13px]">
+            Dilarang membuat gimik promo "Diskon 50%" atau "Beli 1 Gratis 1" yang tidak terdaftar dalam kalender promosi yang telah disetujui Mas Hendra (Owner).
+          </p>
+</div>
+</div>
+<div class="flex items-center justify-end pt-3">
+<button class="px-4 py-2 rounded-xl bg-primary text-surface font-body-sm-semibold text-body-sm cursor-pointer" onclick="toggleBrandGuideModal()">
+          Mengerti Panduan
+        </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Client-side Script -->
+<script>
+  let activeContentType = 'instagram_feed';
+
+  function selectContentType(button, type) {
+    activeContentType = type;
+    const buttons = document.querySelectorAll('.content-type-btn');
+    buttons.forEach(btn => {
+      btn.className = 'content-type-btn px-3 py-2.5 rounded-xl font-body-sm-semibold text-body-sm text-center transition-all bg-surface-subtle text-on-surface hover:bg-surface-dim cursor-pointer';
+    });
+    button.className = 'content-type-btn px-3 py-2.5 rounded-xl font-body-sm-semibold text-body-sm text-center transition-all bg-secondary text-on-secondary shadow-sm cursor-pointer';
+
+    // Update prompt input placeholder depending on type
+    const promptInput = document.getElementById('additional-prompt-input');
+    if (type === 'story_pengumuman') {
+      promptInput.value = 'Sorot jam buka normal hari ini sampai 23:00 WIB dan cuaca cerah di serambi.';
+    } else if (type === 'deskripsi_menu') {
+      promptInput.value = 'Jelaskan profil rasa Kopi Susu Kama yang creamy berpadu gula aren lokal Danurejan.';
+    } else if (type === 'whatsapp_blast') {
+      promptInput.value = 'Kirim sapaan hangat kepada pelanggan setia komunitas seduh kama.yk.';
+    } else {
+      promptInput.value = 'Sorot sore teduh di serambi Danurejan, cocok buat nugas santai ditemani es kopi susu gula aren asli.';
+    }
+  }
+
+  function handleGenerateDraft(e) {
+    e.preventDefault();
+    const generateBtn = document.getElementById('generate-button');
+    const originalText = generateBtn.innerHTML;
+    
+    generateBtn.disabled = true;
+    generateBtn.innerHTML = '<span class="material-symbols-outlined text-[19px] animate-spin">refresh</span><span>Menyusun Narasi Tervalidasi...</span>';
+
+    setTimeout(() => {
+      generateBtn.disabled = false;
+      generateBtn.innerHTML = originalText;
+      
+      const textarea = document.getElementById('live-draft-textarea');
+      const focus = document.getElementById('product-focus-select').value;
+      
+      if (focus === 'soklat_danurejan') {
+        textarea.value = `Tak melulu tentang kopi, sore di kama.yk juga merayakan manisnya jeda. Soklat Danurejan diseduh dari cokelat pilihan dengan kelembutan susu murni, menghadirkan rasa hangat yang memeluk ingatan.\n\n📍 Serambi kama.yk, Tegalpanggung, Danurejan\n🍫 Soklat Danurejan: Rp 20.000 (Konfirmasi Status A-03)\n🌿 Buka hangat setiap hari: 10:00 - 23:00 WIB\n\n#kamayk #soklatdanurejan #cokelatjogja #noncoffeejogja #kulinerjogja`;
+      } else if (focus === 'jadwal_cupping') {
+        textarea.value = `Ruang temu penikmat rasa. Sabtu ini kita kumpul intim dalam sesi Kama Cupping Session. Menyesap karakter unik biji kopi nusantara pilihan barista kami.\n\n🗓️ Sabtu, 09 November 2024\n🕖 Pukul: 19:00 WIB - Selesai\n📍 Tegalpanggung, Danurejan\n\nSlot terbatas untuk 12 orang demi kenyamanan diskusi rasa. Silakan reservasi via Public Hub.\n\n#kamayk #cuppingjogja #manualbrewjogja #kopisore`;
+      } else {
+        textarea.value = `Sore di Tegalpanggung selalu punya cerita teduh. Matahari yang condong perlahan ke barat, aroma seduhan Kopi Susu Kama yang creamy berpadu legitnya gula aren asli Jogja, dan derit langkah kereta di kejauhan Danurejan. Buat kamu yang butuh ruang rehat sejenak atau meja fokus menyelesaikan deadline hari ini, serambi kami masih terbuka hangat sampai 23:00 WIB.\n\n📍 Tegalpanggung, Danurejan, Yogyakarta\n☕ Kopi Susu Kama: Rp 18.000 (Harga Resmi)\n🌿 Buka normal setiap hari: 10:00 - 23:00 WIB\n\n#kamayk #ngopididanurejan #kopijogja #slowlivingjogja #kulinerjogja`;
+      }
+      
+      updateMetrics(textarea);
+      showToast('Draf baru berhasil disusun berdasarkan data tervalidasi!');
+    }, 800);
+  }
+
+  function updateMetrics(textarea) {
+    const text = textarea.value;
+    const chars = text.length;
+    const words = text.trim() ? text.trim().split(/\s+/).length : 0;
+    const hashtags = (text.match(/#[a-zA-Z0-9_]+/g) || []).length;
+
+    document.getElementById('char-count').innerText = `${chars} Karakter`;
+    document.getElementById('word-count').innerText = `${words} Kata`;
+    document.getElementById('hashtag-count').innerText = `${hashtags} Tagar`;
+  }
+
+  function resetPromptBuilder() {
+    document.getElementById('ai-generator-form').reset();
+    showToast('Parameter prompt builder berhasil dikembalikan ke default.');
+  }
+
+  function copyDraftToClipboard() {
+    const textarea = document.getElementById('live-draft-textarea');
+    navigator.clipboard.writeText(textarea.value).then(() => {
+      showToast('Teks draf berhasil disalin ke papan klip!');
+    }).catch(() => {
+      showToast('Teks draf siap digunakan!');
+    });
+  }
+
+  function regenerateVariation() {
+    const textarea = document.getElementById('live-draft-textarea');
+    textarea.value = `Ada jeda di antara hiruk pikuk Danurejan yang selalu pantas dirayakan. Menyesap segelas Kopi Susu Kama dingin saat semilir angin serambi Tegalpanggung menyapa pelan.\n\nMeja kerja tenang, koneksi stabil, dan seduhan kopi gula aren terpercaya siap menemani sampai jam 23:00 WIB nanti.\n\n📍 Jl. Tegalpanggung, Danurejan, Yogyakarta\n☕ Kopi Susu Kama: Rp 18.000\n\n#kamayk #slowlifestyle #jogjacoffee #danurejan #ngopidijogja`;
+    updateMetrics(textarea);
+    showToast('Variasi narasi baru selesai dimuat!');
+  }
+
+  function submitToOwnerApproval() {
+    openInstantActionModal(
+      'Ajukan Draf ke Mas Hendra (Owner)',
+      'Draf narasi #CR-104 akan diteruskan ke antrean Persetujuan Owner (F-10). Setelah disetujui, draf otomatis dijadwalkan di Content Planner.',
+      'info'
+    );
+  }
+
+  function toggleBrandGuideModal() {
+    const modal = document.getElementById('brand-guide-modal');
+    modal.classList.toggle('hidden');
+  }
+
+  function viewDraftDetail(title) {
+    openInstantActionModal(
+      `Tinjau Draf: ${title}`,
+      'Draf ini menunggu persetujuan akhir dari Mas Hendra. Anda dapat mengedit teks sebelum disahkan atau menambahkan catatan barista.',
+      'neutral'
+    );
+  }
+</script></main>
+</div>
+<!-- Instant Override / Action Modal -->
+<div class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-primary-dark/60 backdrop-blur-sm hidden" id="action-modal">
+<div class="bg-surface-card rounded-2xl border border-surface-dim p-6 max-w-md w-full shadow-2xl space-y-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-status-closed-bg text-status-closed-text flex items-center justify-center shrink-0" id="modal-icon-bg">
+<span class="material-symbols-outlined text-[22px]">warning</span>
+</div>
+<div>
+<h3 class="font-headline-lg text-[16px] text-primary font-bold" id="modal-title">Tutup Sementara</h3>
+<span class="font-caption text-[11px] text-text-muted">Override Instan Hari Ini</span>
+</div>
+</div>
+<p class="font-body-sm text-[13px] text-text-muted leading-relaxed" id="modal-desc">
+        Deskripsi aksi konfirmasi operasional.
+      </p>
+<div class="p-3 bg-surface-canvas border border-surface-dim rounded-xl text-caption font-caption text-[11px] text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-status-open-text text-[18px]">verified</span>
+<span>Perubahan berlaku langsung di Public Hub &amp; KAMA AI bot.</span>
+</div>
+<div class="flex items-center justify-end gap-2 pt-2">
+<button class="px-4 py-2 rounded-xl border border-outline-variant bg-surface-card text-text-muted hover:text-on-surface font-body-sm-semibold text-[12px] transition-colors cursor-pointer" onclick="closeActionModal()">
+          Batalkan
+        </button>
+<button class="px-4 py-2 rounded-xl bg-secondary text-on-secondary hover:bg-accent-terracotta-hover font-body-sm-semibold text-[12px] shadow transition-colors cursor-pointer" onclick="confirmActionModal()">
+          Terapkan Sekarang
+        </button>
+</div>
+</div>
+</div>
+<!-- Toast Notification -->
+<div class="fixed bottom-6 right-6 z-50 hidden flex items-center gap-2 px-4 py-3 rounded-xl bg-primary text-surface shadow-xl text-[12px] font-body-sm-semibold" id="global-toast">
+<span class="material-symbols-outlined text-tertiary-fixed text-[18px]">check_circle</span>
+<span id="toast-message">Operasional diperbarui &amp; disinkronkan ke Public Hub!</span>
+</div>
+<script>
+    function openInstantActionModal(title, desc, type) {
+      const modal = document.getElementById("action-modal");
+      const modalTitle = document.getElementById("modal-title");
+      const modalDesc = document.getElementById("modal-desc");
+      const modalIconBg = document.getElementById("modal-icon-bg");
+
+      modalTitle.innerText = title;
+      modalDesc.innerText = desc;
+
+      if (type === "warning") {
+        modalIconBg.className = "w-10 h-10 rounded-xl bg-status-closed-bg text-status-closed-text flex items-center justify-center shrink-0";
+      } else if (type === "info") {
+        modalIconBg.className = "w-10 h-10 rounded-xl bg-status-special-bg text-status-pending-text flex items-center justify-center shrink-0";
+      } else {
+        modalIconBg.className = "w-10 h-10 rounded-xl bg-surface-subtle text-primary flex items-center justify-center shrink-0";
+      }
+
+      modal.classList.remove("hidden");
+    }
+
+    function closeActionModal() {
+      document.getElementById("action-modal").classList.add("hidden");
+    }
+
+    function confirmActionModal() {
+      closeActionModal();
+      showToast("Perubahan operasional hari ini berhasil disiarkan ke Public Hub C-01!");
+    }
+
+    function handleFormSubmission(event) {
+      event.preventDefault();
+      showToast("Pengajuan jadwal khusus berhasil dikirimkan ke menu Persetujuan Owner!");
+      document.getElementById("special-schedule-form").reset();
+    }
+
+    function editDayPrompt(dayName) {
+      openInstantActionModal(
+        `Penyesuaian Khusus: Hari ${dayName}`,
+        `Terapkan jam buka dan tutup spesifik untuk hari ${dayName} ini tanpa merusak konfigurasi reguler pekan mendatang.`,
+        "neutral"
+      );
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById("global-toast");
+      const toastText = document.getElementById("toast-message");
+      toastText.innerText = msg;
+      toast.classList.remove("hidden");
+      setTimeout(() => {
+        toast.classList.add("hidden");
+      }, 3500);
+    }
+  </script>
+</body></html>

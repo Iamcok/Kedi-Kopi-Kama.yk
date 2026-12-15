@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="web_dashboard" name="shell-type"/>
+<title>Jam Operasional &amp; Jadwal Khusus - kama.yk Portal Pengelola</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    @layer base {
+      html, body { margin: 0; padding: 0; }
+      body { overscroll-behavior: none; }
+      main > :first-child { margin-top: 0 !important; }
+      main > :last-child { margin-bottom: 0 !important; }
+    }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #d3c4bb; border-radius: 9999px; }
+  </style>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "on-error": "#ffffff",
+            "status-pending-bg": "#FFF3D6",
+            "primary": "#200f03",
+            "secondary-fixed-dim": "#ffb599",
+            "status-closed-bg": "#FBEAE8",
+            "primary-container": "#382314",
+            "surface-container-lowest": "#ffffff",
+            "surface-card": "#FFFFFF",
+            "outline-variant": "#d3c4bb",
+            "badge-highlight-bg": "#FDF1EB",
+            "surface-container-low": "#fff1ea",
+            "on-error-container": "#93000a",
+            "surface-subtle": "#F0EAE1",
+            "outline": "#81756d",
+            "status-special-bg": "#FEF6E7",
+            "status-open-bg": "#E8F4EC",
+            "inverse-primary": "#e3bfa9",
+            "error-container": "#ffdad6",
+            "tertiary-container": "#002f18",
+            "surface-dim": "#e8d7cc",
+            "text-muted": "#6E6259",
+            "surface-container": "#fdeae0",
+            "status-closed-text": "#A63228",
+            "error": "#ba1a1a",
+            "on-secondary-fixed": "#370e00",
+            "inverse-surface": "#392e28",
+            "surface-tint": "#745946",
+            "on-primary-container": "#a88874",
+            "surface-container-high": "#f7e5da",
+            "status-open-text": "#2E6B47",
+            "on-surface-variant": "#4f453e",
+            "accent-terracotta-hover": "#A54B24",
+            "on-surface": "#231a14",
+            "tertiary-fixed-dim": "#95d5a9",
+            "on-secondary-fixed-variant": "#7e2c04",
+            "primary-light": "#543821",
+            "background": "#fff8f5",
+            "on-tertiary-fixed-variant": "#0f5130",
+            "on-tertiary-container": "#5e9c74",
+            "tertiary-fixed": "#b0f1c4",
+            "inverse-on-surface": "#ffede4",
+            "on-primary": "#ffffff",
+            "on-primary-fixed": "#2a1709",
+            "primary-fixed": "#ffdcc6",
+            "surface-bright": "#fff8f5",
+            "status-pending-text": "#8F6306",
+            "status-closed-border": "#F3C2BE",
+            "on-tertiary": "#ffffff",
+            "primary-fixed-dim": "#e3bfa9",
+            "on-secondary": "#ffffff",
+            "tertiary": "#001809",
+            "on-secondary-container": "#732600",
+            "surface-variant": "#f1dfd5",
+            "secondary": "#9d431b",
+            "on-tertiary-fixed": "#00210f",
+            "primary-dark": "#23150A",
+            "surface-container-highest": "#f1dfd5",
+            "secondary-fixed": "#ffdbce",
+            "status-pending-accent": "#B88214",
+            "on-background": "#231a14",
+            "status-special-border": "#FBE1A8",
+            "status-open-border": "#C4E3CE",
+            "surface": "#fff8f5",
+            "surface-canvas": "#F9F6F0",
+            "secondary-container": "#fe8c5e",
+            "on-primary-fixed-variant": "#5a4130"
+          },
+          fontFamily: {
+            "body-md-medium": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-xl": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-2xl": ["Plus Jakarta Sans", "sans-serif"],
+            "body-md": ["Plus Jakarta Sans", "sans-serif"],
+            "body-sm": ["Plus Jakarta Sans", "sans-serif"],
+            "price-sm": ["JetBrains Mono", "monospace"],
+            "headline-2xl-mobile": ["Plus Jakarta Sans", "sans-serif"],
+            "body-sm-semibold": ["Plus Jakarta Sans", "sans-serif"],
+            "price-md": ["JetBrains Mono", "monospace"],
+            "caption": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-lg": ["Plus Jakarta Sans", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-background font-body-md text-on-surface antialiased min-h-screen">
+<!-- SIDEBAR NAVIGATION (260px, Deep Espresso #382314) -->
+<aside class="fixed left-0 top-0 h-full w-[260px] bg-primary-container z-50 flex flex-col justify-between shadow-[0_12px_24px_-4px_rgba(56,35,20,0.2)] border-r border-[#4A3220]">
+<div class="flex flex-col">
+<!-- Brand Header -->
+<div class="px-5 pt-6 pb-5 border-b border-primary-light/40">
+<div class="flex items-baseline gap-1.5">
+<span class="font-headline-xl text-2xl text-white tracking-tight font-extrabold">kama.yk</span>
+<span class="font-caption text-[10px] uppercase text-primary-fixed tracking-wider font-bold bg-primary-light/80 px-1.5 py-0.5 rounded">PORTAL PENGELOLA</span>
+</div>
+<div class="font-caption text-[11px] text-primary-fixed-dim/90 uppercase tracking-widest mt-1.5 font-semibold">TEGALPANGGUNG, DANUREJAN</div>
+<div class="mt-3.5 inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary-light/60 border border-primary-light/80 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed animate-pulse"></span>
+<span class="font-caption text-[11px] text-surface font-semibold">Raka • Admin On-Duty</span>
+</div>
+</div>
+<!-- Navigation Links -->
+<nav class="px-3 space-y-1.5 mt-4">
+<a class="flex items-center justify-between px-3 py-2.5 rounded-xl text-primary-fixed-dim hover:bg-surface/10 hover:text-surface transition-all font-body-sm text-[13px] group" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[19px] text-primary-fixed-dim group-hover:text-surface">dashboard</span>
+<span>Overview / Master Hub</span>
+</div>
+</a>
+<a class="flex items-center justify-between px-3 py-2.5 rounded-xl text-primary-fixed-dim hover:bg-surface/10 hover:text-surface transition-all font-body-sm text-[13px] group" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[19px] text-primary-fixed-dim group-hover:text-surface">restaurant_menu</span>
+<span>Kelola Menu &amp; Harga</span>
+</div>
+</a>
+<!-- ACTIVE: Jam Operasional (Warm terracotta pill) -->
+<a aria-current="page" class="flex items-center justify-between px-3 py-2.5 rounded-xl bg-secondary text-on-secondary shadow-md font-body-sm-semibold text-[13px] transition-all" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[19px] text-on-secondary">schedule</span>
+<span>Jam Operasional</span>
+</div>
+<span class="w-1.5 h-1.5 rounded-full bg-on-secondary"></span>
+</a>
+<a class="flex items-center justify-between px-3 py-2.5 rounded-xl text-primary-fixed-dim hover:bg-surface/10 hover:text-surface transition-all font-body-sm text-[13px] group" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[19px] text-primary-fixed-dim group-hover:text-surface">auto_awesome</span>
+<span>AI Content Studio</span>
+</div>
+</a>
+<a class="flex items-center justify-between px-3 py-2.5 rounded-xl text-primary-fixed-dim hover:bg-surface/10 hover:text-surface transition-all font-body-sm text-[13px] group" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[19px] text-primary-fixed-dim group-hover:text-surface">calendar_month</span>
+<span>Content Planner</span>
+</div>
+</a>
+<a class="flex items-center justify-between px-3 py-2.5 rounded-xl text-primary-fixed-dim hover:bg-surface/10 hover:text-surface transition-all font-body-sm text-[13px] group" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[19px] text-primary-fixed-dim group-hover:text-surface">rule</span>
+<span>Persetujuan Owner</span>
+</div>
+<span class="w-5 h-5 rounded-full bg-secondary-container text-on-secondary-container font-caption text-[11px] font-bold flex items-center justify-center shadow-inner">3</span>
+</a>
+<a class="flex items-center justify-between px-3 py-2.5 rounded-xl text-primary-fixed-dim hover:bg-surface/10 hover:text-surface transition-all font-body-sm text-[13px] group" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[19px] text-primary-fixed-dim group-hover:text-surface">menu_book</span>
+<span>Knowledge Base AI</span>
+</div>
+</a>
+<a class="flex items-center justify-between px-3 py-2.5 rounded-xl text-primary-fixed-dim hover:bg-surface/10 hover:text-surface transition-all font-body-sm text-[13px] group" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[19px] text-primary-fixed-dim group-hover:text-surface">settings</span>
+<span>Pengaturan Kedai</span>
+</div>
+</a>
+</nav>
+</div>
+<!-- Sidebar Bottom / Footer -->
+<div class="p-3 border-t border-primary-light/40 space-y-2">
+<div class="p-2.5 rounded-xl bg-primary-dark/95 border border-primary-light/40">
+<div class="flex items-center gap-2 text-primary-fixed-dim">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed">verified_user</span>
+<span class="font-caption text-[11px] font-semibold text-surface">Data Tervalidasi</span>
+</div>
+<div class="font-caption text-[10px] text-outline-variant mt-0.5 font-price-sm">08:00 WIB • Tegalpanggung</div>
+</div>
+<a class="w-full flex items-center justify-center gap-2 py-2 px-3 rounded-xl bg-surface/10 text-surface hover:bg-surface/20 transition-all font-body-sm-semibold text-[12px]" href="#">
+<span class="material-symbols-outlined text-[18px]">logout</span>
+<span>Keluar Portal</span>
+</a>
+</div>
+</aside>
+<!-- MAIN WRAPPER (Offset for 260px sidebar) -->
+<div class="pl-[260px]">
+<!-- TOP HEADER BAR -->
+<header class="fixed top-0 left-[260px] right-0 h-16 bg-surface-card z-40 border-b border-surface-dim/70 shadow-[0_2px_8px_rgba(56,35,20,0.04)] flex items-center justify-between px-6">
+<!-- Breadcrumb -->
+<div class="flex items-center gap-2 font-body-sm text-[13px]">
+<span class="text-text-muted">Portal Pengelola</span>
+<span class="text-outline-variant">/</span>
+<span class="font-body-sm-semibold text-on-surface font-semibold">Jam Operasional &amp; Jadwal Khusus</span>
+</div>
+<!-- Header Right Utilities -->
+<div class="flex items-center gap-3">
+<!-- Lihat Public Hub Button -->
+<a class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl border border-outline-variant bg-surface hover:bg-surface-variant hover:border-secondary/40 text-primary transition-all text-[13px] font-body-sm-semibold shadow-sm" href="#">
+<span>Lihat Public Hub</span>
+<span class="material-symbols-outlined text-[15px]">north_east</span>
+</a>
+<!-- Notification Bell with badge 3 -->
+<div class="relative">
+<button class="w-9 h-9 rounded-xl border border-surface-dim flex items-center justify-center bg-surface-canvas text-on-surface hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+</button>
+<span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-caption text-[10px] font-bold shadow-sm">3</span>
+</div>
+<!-- Admin Avatar Profile -->
+<div class="flex items-center gap-2.5 pl-2 border-l border-surface-dim">
+<div class="w-9 h-9 rounded-xl bg-primary text-surface flex items-center justify-center font-headline-lg text-[13px] font-bold shadow-sm">
+            RD
+          </div>
+<div class="hidden xl:block text-left leading-tight">
+<div class="font-body-sm-semibold text-[13px] text-on-surface font-bold">Raka Dananjaya</div>
+<div class="font-caption text-[11px] text-text-muted">Admin Kedai</div>
+</div>
+</div>
+</div>
+</header>
+<!-- MAIN DASHBOARD CONTENT -->
+<main class="w-full pt-20 bg-background min-h-[calc(100vh-4rem)] px-6 pb-12 space-y-5 max-w-[1440px] mx-auto">
+<!-- 1. TOP OPERATIONAL SYNC BANNER -->
+<section class="rounded-2xl bg-surface-card border border-surface-dim p-4 sm:p-5 shadow-sm space-y-3">
+<div class="flex flex-col xl:flex-row xl:items-center xl:justify-between gap-3.5">
+<div class="space-y-1.5">
+<div class="flex flex-wrap items-center gap-2.5">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-status-open-bg border border-status-open-border text-status-open-text font-caption text-[11px] font-bold tracking-wider uppercase">
+<span class="w-2 h-2 rounded-full bg-status-open-text animate-pulse"></span>
+                STATUS HARI INI: BUKA NORMAL (10:00 - 23:00 WIB)
+              </span>
+<span class="font-body-sm-semibold text-[13px] text-on-surface font-bold">
+                Raka Dananjaya &amp; Bayu Pratama • Kamis, 24 Oktober 2024
+              </span>
+</div>
+<p class="font-caption text-[12px] text-text-muted flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary">bolt</span>
+<span>Perubahan instan disiarkan ke <strong class="text-on-surface">Public Hub C-01 (&lt; 1s)</strong> dan <strong class="text-on-surface">Knowledge Base KAMA AI C-03</strong>.</span>
+</p>
+</div>
+<div class="flex flex-wrap items-center gap-2 shrink-0">
+<button class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-status-closed-border bg-status-closed-bg text-status-closed-text hover:bg-red-100 transition-all cursor-pointer font-body-sm-semibold text-[12px] shadow-sm" onclick="openInstantActionModal('Tutup Sementara (Darurat)', 'Apakah Anda yakin ingin menutup operasional kedai sementara waktu? Status ini akan segera tertera di Public Hub C-01 dan KAMA AI akan mengabari bahwa order sedang terjeda.', 'warning')">
+<span class="material-symbols-outlined text-[16px]">pause_circle</span>
+<span>Tutup Sementara (Darurat)</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-status-special-border bg-status-special-bg text-status-pending-text hover:bg-amber-100 transition-all cursor-pointer font-body-sm-semibold text-[12px] shadow-sm" onclick="openInstantActionModal('Perpanjang Jam (+1 Jam)', 'Menambah operasional +1 jam (Hingga 00:00 WIB) untuk malam ini. Pengunjung sedang ramai nugas santai di Danurejan.', 'info')">
+<span class="material-symbols-outlined text-[16px]">alarm_add</span>
+<span>Perpanjang Jam (+1 Jam)</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-outline-variant bg-surface-canvas text-primary hover:bg-surface-subtle transition-all cursor-pointer font-body-sm-semibold text-[12px] shadow-sm" onclick="openInstantActionModal('Tutup Awal (Deep Clean)', 'Mengakhiri operasional kedai 2 jam lebih awal untuk deep cleaning espresso machine dan persiapan sesi roasting.', 'neutral')">
+<span class="material-symbols-outlined text-[16px]">bedtime</span>
+<span>Tutup Awal (Deep Clean)</span>
+</button>
+</div>
+</div>
+</section>
+<!-- 2. 4 KPI CARDS ROW -->
+<section class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+<!-- Card 1: Jadwal Mingguan -->
+<div class="p-4 rounded-2xl bg-surface-card border border-surface-dim shadow-sm flex flex-col justify-between hover:shadow-md transition-all">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-caption text-[11px] text-text-muted font-bold tracking-wider uppercase">JADWAL MINGGUAN</span>
+<div class="mt-1 flex items-baseline gap-1.5">
+<span class="font-headline-2xl text-[26px] font-extrabold text-on-surface leading-none">7 Hari Aktif</span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-xl bg-surface-container border border-surface-dim flex items-center justify-center text-primary-light">
+<span class="material-symbols-outlined text-[20px]">calendar_today</span>
+</div>
+</div>
+<div class="mt-3.5 pt-2.5 border-t border-surface-variant flex items-center justify-between text-caption font-caption text-text-muted text-[11px]">
+<span class="truncate pr-1">Senin – Minggu: 10:00 - 23:00 WIB</span>
+<span class="text-status-open-text font-bold shrink-0">Konfigurasi Reguler Lengkap</span>
+</div>
+</div>
+<!-- Card 2: Jadwal Khusus -->
+<div class="p-4 rounded-2xl bg-surface-card border border-surface-dim shadow-sm flex flex-col justify-between hover:shadow-md transition-all">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-caption text-[11px] text-text-muted font-bold tracking-wider uppercase">JADWAL KHUSUS</span>
+<div class="mt-1 flex items-baseline gap-1.5">
+<span class="font-headline-2xl text-[26px] font-extrabold text-on-surface leading-none">2 Terjadwal</span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-xl bg-badge-highlight-bg border border-surface-dim flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">event_note</span>
+</div>
+</div>
+<div class="mt-3.5 pt-2.5 border-t border-surface-variant flex items-center justify-between text-caption font-caption text-text-muted text-[11px]">
+<span class="truncate">Terdekat: 01 Nov Maintenance Mesin</span>
+<span class="text-secondary font-bold shrink-0">Aktif</span>
+</div>
+</div>
+<!-- Card 3: Validasi Owner (F-10) -->
+<div class="p-4 rounded-2xl bg-surface-card border border-surface-dim shadow-sm flex flex-col justify-between hover:shadow-md transition-all">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-caption text-[11px] text-status-pending-text font-bold tracking-wider uppercase">VALIDASI OWNER (F-10)</span>
+<div class="mt-1 flex items-baseline gap-1.5">
+<span class="font-headline-2xl text-[26px] font-extrabold text-status-pending-accent leading-none">1 Pengajuan</span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-xl bg-status-pending-bg border border-status-special-border flex items-center justify-center text-status-pending-accent">
+<span class="material-symbols-outlined text-[20px]">hourglass_top</span>
+</div>
+</div>
+<div class="mt-3.5 pt-2.5 border-t border-surface-variant flex items-center justify-between text-caption font-caption text-[11px]">
+<span class="text-text-muted truncate pr-1">Event Akustik &amp; Cupping 09 Nov</span>
+<span class="px-2 py-0.5 rounded-full bg-status-pending-bg text-status-pending-text font-bold shrink-0">Review</span>
+</div>
+</div>
+<!-- Card 4: Akurasi KAMA AI -->
+<div class="p-4 rounded-2xl bg-surface-card border border-surface-dim shadow-sm flex flex-col justify-between hover:shadow-md transition-all">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-caption text-[11px] text-text-muted font-bold tracking-wider uppercase">AKURASI KAMA AI</span>
+<div class="mt-1 flex items-baseline gap-1.5">
+<span class="font-headline-2xl text-[26px] font-extrabold text-status-open-text leading-none">100% Valid</span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-xl bg-status-open-bg border border-status-open-border flex items-center justify-center text-status-open-text">
+<span class="material-symbols-outlined text-[20px]">verified</span>
+</div>
+</div>
+<div class="mt-3.5 pt-2.5 border-t border-surface-variant flex items-center justify-between text-caption font-caption text-[11px]">
+<span class="text-text-muted truncate">Zero Hallucination Guarantee</span>
+<span class="px-2 py-0.5 rounded-full bg-status-open-bg text-status-open-text font-bold shrink-0">Live Context</span>
+</div>
+</div>
+</section>
+<!-- 3. MAIN SPLIT LAYOUT (Left ~62%, Right ~38%) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+<!-- LEFT COLUMN (~62% -> 7 cols) -->
+<section class="lg:col-span-7 space-y-5">
+<!-- Card 1: Jadwal Reguler Mingguan (Base Schedule) -->
+<div class="rounded-2xl bg-surface-card border border-surface-dim shadow-sm overflow-hidden">
+<div class="p-5 border-b border-surface-dim flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-surface-canvas/50">
+<div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">date_range</span>
+<h2 class="font-headline-lg text-[16px] font-bold text-primary">Jadwal Reguler Mingguan (Base Schedule)</h2>
+</div>
+<p class="font-caption text-[12px] text-text-muted mt-0.5">Standar operasional berulang setiap pekan untuk bar espresso dan serambi Tegalpanggung.</p>
+</div>
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-outline-variant bg-surface-card text-primary hover:bg-surface-subtle transition-colors font-body-sm-semibold text-[12px] shrink-0 shadow-sm cursor-pointer" onclick="showToast('Membuka draf perubahan jadwal reguler mingguan untuk diajukan ke Owner.')">
+<span class="material-symbols-outlined text-[16px]">edit_calendar</span>
+<span>Ubah Base Reguler</span>
+</button>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-canvas border-b border-surface-dim text-text-muted font-caption text-[11px] uppercase tracking-wider">
+<th class="py-3 px-4 font-bold">Hari</th>
+<th class="py-3 px-3 font-bold">Status Kedai</th>
+<th class="py-3 px-3 font-bold">Jam Buka</th>
+<th class="py-3 px-3 font-bold">Jam Tutup</th>
+<th class="py-3 px-3 font-bold">Trafik Kunjungan</th>
+<th class="py-3 px-4 text-right font-bold">Aksi</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-variant font-body-sm text-[13px] text-on-surface">
+<!-- Senin -->
+<tr class="hover:bg-background transition-colors">
+<td class="py-3 px-4 font-body-sm-semibold font-bold text-primary">Senin</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-status-open-bg border border-status-open-border text-status-open-text font-caption text-[11px] font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-status-open-text"></span> Buka Normal
+                      </span>
+</td>
+<td class="py-3 px-3 font-price-sm text-[12px] font-semibold text-primary">10:00 WIB</td>
+<td class="py-3 px-3 font-price-sm text-[12px] font-semibold text-primary">23:00 WIB</td>
+<td class="py-3 px-3 font-caption text-[11px] text-text-muted">Sedang • Shift Siang Nugas</td>
+<td class="py-3 px-4 text-right">
+<button class="p-1.5 rounded-lg text-text-muted hover:text-primary hover:bg-surface-subtle transition-colors" onclick="editDayPrompt('Senin')" title="Penyesuaian Hari Ini">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+</td>
+</tr>
+<!-- Selasa -->
+<tr class="hover:bg-background transition-colors">
+<td class="py-3 px-4 font-body-sm-semibold font-bold text-primary">Selasa</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-status-open-bg border border-status-open-border text-status-open-text font-caption text-[11px] font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-status-open-text"></span> Buka Normal
+                      </span>
+</td>
+<td class="py-3 px-3 font-price-sm text-[12px] font-semibold text-primary">10:00 WIB</td>
+<td class="py-3 px-3 font-price-sm text-[12px] font-semibold text-primary">23:00 WIB</td>
+<td class="py-3 px-3 font-caption text-[11px] text-text-muted">Sedang • Dominan Remote Worker</td>
+<td class="py-3 px-4 text-right">
+<button class="p-1.5 rounded-lg text-text-muted hover:text-primary hover:bg-surface-subtle transition-colors" onclick="editDayPrompt('Selasa')" title="Penyesuaian Hari Ini">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+</td>
+</tr>
+<!-- Rabu -->
+<tr class="hover:bg-background transition-colors">
+<td class="py-3 px-4 font-body-sm-semibold font-bold text-primary">Rabu</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-status-open-bg border border-status-open-border text-status-open-text font-caption text-[11px] font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-status-open-text"></span> Buka Normal
+                      </span>
+</td>
+<td class="py-3 px-3 font-price-sm text-[12px] font-semibold text-primary">10:00 WIB</td>
+<td class="py-3 px-3 font-price-sm text-[12px] font-semibold text-primary">23:00 WIB</td>
+<td class="py-3 px-3 font-caption text-[11px] text-text-muted">Sedang • Sore Teduh Serambi</td>
+<td class="py-3 px-4 text-right">
+<button class="p-1.5 rounded-lg text-text-muted hover:text-primary hover:bg-surface-subtle transition-colors" onclick="editDayPrompt('Rabu')" title="Penyesuaian Hari Ini">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+</td>
+</tr>
+<!-- Kamis (HARI INI Highlight) -->
+<tr class="bg-badge-highlight-bg/60 border-l-4 border-l-secondary">
+<td class="py-3 px-4 font-body-sm-semibold font-bold text-secondary">
+<div class="flex items-center gap-1.5">
+<span>Kamis</span>
+<span class="px-1.5 py-0.5 rounded bg-secondary text-on-secondary font-caption text-[9px] font-bold uppercase tracking-wider">HARI INI</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-status-open-bg border border-status-open-border text-status-open-text font-caption text-[11px] font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-status-open-text animate-pulse"></span> Buka Normal
+                      </span>
+</td>
+<td class="py-3 px-3 font-price-sm text-[12px] font-bold text-primary">10:00 WIB</td>
+<td class="py-3 px-3 font-price-sm text-[12px] font-bold text-primary">23:00 WIB</td>
+<td class="py-3 px-3 font-caption text-[11px] text-primary font-semibold">Ramai • Komunitas Seduh Danurejan</td>
+<td class="py-3 px-4 text-right">
+<button class="p-1.5 rounded-lg text-secondary hover:bg-surface-variant transition-colors" onclick="editDayPrompt('Kamis')" title="Override Hari Ini">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+</td>
+</tr>
+<!-- Jumat -->
+<tr class="hover:bg-background transition-colors">
+<td class="py-3 px-4 font-body-sm-semibold font-bold text-primary">Jumat</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-status-open-bg border border-status-open-border text-status-open-text font-caption text-[11px] font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-status-open-text"></span> Buka Normal
+                      </span>
+</td>
+<td class="py-3 px-3 font-price-sm text-[12px] font-semibold text-primary">10:00 WIB</td>
+<td class="py-3 px-3 font-price-sm text-[12px] font-semibold text-primary">23:00 WIB</td>
+<td class="py-3 px-3 font-caption text-[11px] text-text-muted">Sangat Ramai • Puncak Sore &amp; Malam</td>
+<td class="py-3 px-4 text-right">
+<button class="p-1.5 rounded-lg text-text-muted hover:text-primary hover:bg-surface-subtle transition-colors" onclick="editDayPrompt('Jumat')" title="Penyesuaian Hari Ini">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+</td>
+</tr>
+<!-- Sabtu -->
+<tr class="hover:bg-background transition-colors">
+<td class="py-3 px-4 font-body-sm-semibold font-bold text-primary">Sabtu</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-status-open-bg border border-status-open-border text-status-open-text font-caption text-[11px] font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-status-open-text"></span> Buka Normal
+                      </span>
+</td>
+<td class="py-3 px-3 font-price-sm text-[12px] font-semibold text-primary">10:00 WIB</td>
+<td class="py-3 px-3 font-price-sm text-[12px] font-semibold text-primary">23:00 WIB</td>
+<td class="py-3 px-3 font-caption text-[11px] text-text-muted">Kapasitas Penuh (100%) • Slow Living Night</td>
+<td class="py-3 px-4 text-right">
+<button class="p-1.5 rounded-lg text-text-muted hover:text-primary hover:bg-surface-subtle transition-colors" onclick="editDayPrompt('Sabtu')" title="Penyesuaian Hari Ini">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+</td>
+</tr>
+<!-- Minggu -->
+<tr class="hover:bg-background transition-colors">
+<td class="py-3 px-4 font-body-sm-semibold font-bold text-primary">Minggu</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-status-open-bg border border-status-open-border text-status-open-text font-caption text-[11px] font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-status-open-text"></span> Buka Normal
+                      </span>
+</td>
+<td class="py-3 px-3 font-price-sm text-[12px] font-semibold text-primary">10:00 WIB</td>
+<td class="py-3 px-3 font-price-sm text-[12px] font-semibold text-primary">23:00 WIB</td>
+<td class="py-3 px-3 font-caption text-[11px] text-text-muted">Ramai • Pagi Gowes &amp; Cupping Santai</td>
+<td class="py-3 px-4 text-right">
+<button class="p-1.5 rounded-lg text-text-muted hover:text-primary hover:bg-surface-subtle transition-colors" onclick="editDayPrompt('Minggu')" title="Penyesuaian Hari Ini">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Compliance Note OQ-02 / OQ-03 -->
+<div class="p-4 bg-surface-canvas border-t border-surface-dim flex items-start gap-2.5 text-text-muted font-caption text-[11px]">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">policy</span>
+<p class="leading-relaxed">
+<strong class="text-on-surface">Kepatuhan Operasional Tegalpanggung (OQ-02/OQ-03):</strong>
+                Jadwal reguler default mengikat seluruh kanal publik. Perubahan jam buka/tutup permanen membutuhkan konfirmasi dan tanda tangan digital Owner. Modifikasi insidental satu hari dapat diinisiasi barista on-duty dan tercatat di log audit.
+              </p>
+</div>
+</div>
+<!-- Card 2: Daftar Jadwal Khusus Mendatang -->
+<div class="rounded-2xl bg-surface-card border border-surface-dim p-5 shadow-sm space-y-4">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-surface-variant">
+<div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">event_upcoming</span>
+<h2 class="font-headline-lg text-[16px] font-bold text-primary">Daftar Jadwal Khusus Mendatang</h2>
+</div>
+<p class="font-caption text-[12px] text-text-muted mt-0.5">Jadwal penyesuaian khusus (event, libur nasional, sanitasi bar) yang telah dijadwalkan atau diajukan.</p>
+</div>
+<!-- Filter Tabs -->
+<div class="inline-flex rounded-xl bg-surface-canvas border border-surface-dim p-1 text-[11px] font-body-sm-semibold shrink-0">
+<button class="px-2.5 py-1 rounded-lg bg-surface-card text-primary shadow-sm">Semua</button>
+<button class="px-2.5 py-1 rounded-lg text-text-muted hover:text-primary transition-colors">Menunggu (1)</button>
+<button class="px-2.5 py-1 rounded-lg text-text-muted hover:text-primary transition-colors">Disetujui (2)</button>
+</div>
+</div>
+<div class="space-y-3">
+<!-- Item 1: 01 NOV -->
+<div class="rounded-xl bg-surface-canvas/70 border border-surface-dim p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+<div class="flex items-start gap-3.5">
+<div class="w-11 h-11 rounded-xl bg-surface-card border border-surface-dim flex flex-col items-center justify-center text-primary shadow-sm shrink-0">
+<span class="font-price-sm text-[14px] font-extrabold leading-none">01</span>
+<span class="font-caption text-[10px] uppercase tracking-wider text-secondary font-bold">NOV</span>
+</div>
+<div>
+<div class="flex flex-wrap items-center gap-2">
+<h3 class="font-body-sm-semibold text-[14px] font-bold text-primary">Maintenance Rutin &amp; Descaling Mesin La Marzocco</h3>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-status-open-bg border border-status-open-border text-status-open-text font-caption text-[10px] font-bold">
+<span class="material-symbols-outlined text-[12px]">check_circle</span> Disetujui Owner
+                      </span>
+</div>
+<p class="font-caption text-[11px] text-text-muted mt-1">
+<span class="font-price-sm font-semibold text-on-surface">10:00 - 21:00 WIB</span> • Tutup 2 jam lebih awal • Disetujui Mas Hendra
+                    </p>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-lg bg-surface-card border border-surface-dim text-text-muted font-price-sm text-[11px] font-semibold self-start sm:self-center shrink-0">FR-03.7</span>
+</div>
+<!-- Item 2: 09 NOV (Pending Owner) -->
+<div class="rounded-xl bg-status-pending-bg/40 border border-status-special-border p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+<div class="flex items-start gap-3.5">
+<div class="w-11 h-11 rounded-xl bg-status-pending-bg border border-status-special-border flex flex-col items-center justify-center text-status-pending-text shadow-sm shrink-0">
+<span class="font-price-sm text-[14px] font-extrabold leading-none">09</span>
+<span class="font-caption text-[10px] uppercase tracking-wider font-bold">NOV</span>
+</div>
+<div>
+<div class="flex flex-wrap items-center gap-2">
+<h3 class="font-body-sm-semibold text-[14px] font-bold text-primary">Kama Saturday Acoustic &amp; Manual Brew Cupping</h3>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-status-pending-bg border border-status-special-border text-status-pending-text font-caption text-[10px] font-bold">
+<span class="material-symbols-outlined text-[12px]">hourglass_top</span> Pending Owner
+                      </span>
+</div>
+<p class="font-caption text-[11px] text-text-muted mt-1">
+<span class="font-price-sm font-semibold text-secondary">10:00 - 00:00 WIB</span> • Extend +1 Jam • Diajukan Raka Dananjaya
+                    </p>
+</div>
+</div>
+<a class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-status-pending-accent text-white hover:opacity-95 transition-opacity font-body-sm-semibold text-[11px] shadow-sm self-start sm:self-center shrink-0" href="#" onclick="showToast('Mengarahkan ke menu Persetujuan Owner (F-10) untuk review pengajuan 09 Nov.')">
+<span class="material-symbols-outlined text-[14px]">rule</span>
+<span>Review Pengajuan</span>
+</a>
+</div>
+<!-- Item 3: 25 DES -->
+<div class="rounded-xl bg-surface-canvas/70 border border-surface-dim p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+<div class="flex items-start gap-3.5">
+<div class="w-11 h-11 rounded-xl bg-surface-card border border-surface-dim flex flex-col items-center justify-center text-primary shadow-sm shrink-0">
+<span class="font-price-sm text-[14px] font-extrabold leading-none">25</span>
+<span class="font-caption text-[10px] uppercase tracking-wider text-secondary font-bold">DES</span>
+</div>
+<div>
+<div class="flex flex-wrap items-center gap-2">
+<h3 class="font-body-sm-semibold text-[14px] font-bold text-primary">Libur Hari Raya</h3>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-status-open-bg border border-status-open-border text-status-open-text font-caption text-[10px] font-bold">
+<span class="material-symbols-outlined text-[12px]">check_circle</span> Disetujui Owner
+                      </span>
+</div>
+<p class="font-caption text-[11px] text-status-closed-text font-semibold mt-1">
+                      Tutup Seharian • All Shifts Off • Disetujui Mas Hendra
+                    </p>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-lg bg-surface-card border border-surface-dim text-text-muted font-price-sm text-[11px] font-semibold self-start sm:self-center shrink-0">HOLIDAY</span>
+</div>
+</div>
+</div>
+</section>
+<!-- RIGHT COLUMN (~38% -> 5 cols) -->
+<aside class="lg:col-span-5 space-y-5">
+<!-- Card 1: Ajukan Jadwal Khusus (F-10 Flow) -->
+<div class="rounded-2xl bg-surface-card border border-surface-dim p-5 shadow-sm space-y-4" id="ajukan-jadwal-form">
+<div class="flex items-start justify-between pb-3 border-b border-surface-variant">
+<div>
+<div class="flex items-center gap-1.5 text-secondary font-caption text-[11px] font-bold uppercase tracking-wider">
+<span class="material-symbols-outlined text-[16px]">post_add</span>
+<span>Formulir Penyesuaian</span>
+</div>
+<h2 class="font-headline-lg text-[16px] text-primary mt-0.5 font-bold">Ajukan Jadwal Khusus (F-10 Flow)</h2>
+<p class="font-caption text-[11px] text-text-muted mt-0.5">Pengajuan jadwal insidental atau event yang membutuhkan verifikasi Owner sebelum disiarkan.</p>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-badge-highlight-bg text-secondary border border-secondary/20 font-caption text-[10px] font-bold shrink-0">F-10 Flow</span>
+</div>
+<form class="space-y-3.5" id="special-schedule-form" onsubmit="handleFormSubmission(event)">
+<!-- Tipe Perubahan Jadwal -->
+<div>
+<label class="block font-caption text-[11px] font-bold text-on-surface mb-1">
+                  Tipe Perubahan Jadwal <span class="text-error">*</span>
+</label>
+<select class="w-full h-10 px-3 rounded-xl bg-surface-canvas border border-outline-variant text-[13px] text-on-surface focus:outline-none focus:ring-2 focus:ring-secondary/30 focus:border-secondary">
+<option value="extend">Perpanjangan Jam (+Event Komunitas)</option>
+<option value="early_close">Tutup Lebih Awal (Maintenance / Private)</option>
+<option value="late_open">Buka Lebih Lambat</option>
+<option value="full_close">Tutup Penuh / Libur Khusus</option>
+</select>
+</div>
+<!-- Tanggal Efektif -->
+<div>
+<label class="block font-caption text-[11px] font-bold text-on-surface mb-1">
+                  Tanggal Efektif <span class="text-error">*</span>
+</label>
+<input class="w-full h-10 px-3 rounded-xl bg-surface-canvas border border-outline-variant text-[13px] text-on-surface focus:outline-none focus:ring-2 focus:ring-secondary/30 focus:border-secondary" type="text" value="09 November 2024"/>
+</div>
+<!-- Jam Buka & Jam Tutup Baru -->
+<div class="grid grid-cols-2 gap-3">
+<div>
+<label class="block font-caption text-[11px] font-bold text-on-surface mb-1">Jam Buka</label>
+<input class="w-full h-10 px-3 rounded-xl bg-surface-canvas border border-outline-variant font-price-sm text-[13px] font-semibold text-on-surface focus:outline-none focus:ring-2 focus:ring-secondary/30 focus:border-secondary" type="text" value="10:00 WIB"/>
+</div>
+<div>
+<label class="block font-caption text-[11px] font-bold text-on-surface mb-1">Jam Tutup Baru</label>
+<input class="w-full h-10 px-3 rounded-xl bg-surface-canvas border border-outline-variant font-price-sm text-[13px] font-bold text-secondary focus:outline-none focus:ring-2 focus:ring-secondary/30 focus:border-secondary" type="text" value="00:00 WIB"/>
+</div>
+</div>
+<!-- Alasan Operasional -->
+<div>
+<label class="block font-caption text-[11px] font-bold text-on-surface mb-1">
+                  Alasan Operasional <span class="text-error">*</span>
+</label>
+<textarea class="w-full p-3 rounded-xl bg-surface-canvas border border-outline-variant text-[12px] text-on-surface focus:outline-none focus:ring-2 focus:ring-secondary/30 focus:border-secondary resize-none" rows="3">Sesi temu komunitas seduh manual dan open bar akustik Danurejan.</textarea>
+</div>
+<!-- Target Siaran Checkboxes -->
+<div class="p-3 rounded-xl bg-surface-canvas border border-surface-dim space-y-2">
+<span class="block font-caption text-[11px] font-bold text-on-surface">Target Siaran (Setelah Disetujui):</span>
+<label class="flex items-center gap-2 text-[12px] text-on-surface cursor-pointer">
+<input checked="" class="w-4 h-4 rounded accent-secondary cursor-pointer" type="checkbox"/>
+<span>Public Hub C-01</span>
+</label>
+<label class="flex items-center gap-2 text-[12px] text-on-surface cursor-pointer">
+<input checked="" class="w-4 h-4 rounded accent-secondary cursor-pointer" type="checkbox"/>
+<span>Chatbot KAMA AI</span>
+</label>
+<label class="flex items-center gap-2 text-[12px] text-on-surface cursor-pointer">
+<input checked="" class="w-4 h-4 rounded accent-secondary cursor-pointer" type="checkbox"/>
+<span>Draft Caption IG</span>
+</label>
+</div>
+<!-- F-10 Validation Notice -->
+<div class="p-3 rounded-xl bg-status-pending-bg/60 border border-status-special-border flex items-start gap-2 text-status-pending-text font-caption text-[11px]">
+<span class="material-symbols-outlined text-[16px] shrink-0 mt-0.5">verified_user</span>
+<span>
+<strong>Aturan Validasi F-10:</strong> Pengajuan ini masuk antrean <em>Persetujuan Owner</em>. Publik dan KAMA AI tidak akan mengumumkan perubahan ini sampai Mas Hendra menandatangani persetujuan.
+                </span>
+</div>
+<!-- Form Buttons -->
+<div class="flex items-center gap-2 pt-1">
+<button class="flex-1 py-2.5 px-4 rounded-xl bg-secondary text-on-secondary hover:bg-accent-terracotta-hover transition-colors font-body-sm-semibold text-[12px] shadow-sm cursor-pointer" type="submit">
+                  Kirim ke Owner
+                </button>
+<button class="py-2.5 px-4 rounded-xl border border-outline-variant bg-surface-card text-text-muted hover:text-on-surface hover:bg-surface-subtle transition-colors font-body-sm-semibold text-[12px] cursor-pointer" type="reset">
+                  Batalkan
+                </button>
+</div>
+</form>
+</div>
+<!-- Card 2: Audit Log Operasional (FR-04.7) -->
+<div class="rounded-2xl border border-surface-dim bg-surface-card p-5 shadow-sm space-y-3.5">
+<div class="flex items-center justify-between pb-2.5 border-b border-surface-variant">
+<span class="font-caption text-[11px] font-bold text-text-muted uppercase tracking-wider flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">history_edu</span>
+                Audit Log Operasional (FR-04.7)
+              </span>
+<span class="font-price-sm text-[10px] text-primary font-semibold">FR-04.7</span>
+</div>
+<div class="space-y-3 border-l-2 border-outline-variant pl-3.5 ml-1 font-caption text-[11px]">
+<!-- Log 1 -->
+<div class="space-y-0.5 relative">
+<span class="absolute -left-[19px] top-1 w-2 h-2 rounded-full bg-status-open-text ring-4 ring-white"></span>
+<div class="flex items-center gap-1.5 text-on-surface font-semibold">
+<span class="font-price-sm text-[11px] text-text-muted font-bold">08:00 WIB</span>
+<span>• Barista Raka</span>
+</div>
+<p class="text-text-muted leading-relaxed">Sistem Buka Otomatis (<span class="font-price-sm font-semibold text-primary">10:00 WIB</span>) tervalidasi.</p>
+</div>
+<!-- Log 2 -->
+<div class="space-y-0.5 relative">
+<span class="absolute -left-[19px] top-1 w-2 h-2 rounded-full bg-secondary ring-4 ring-white"></span>
+<div class="flex items-center gap-1.5 text-on-surface font-semibold">
+<span class="font-price-sm text-[11px] text-text-muted font-bold">Kemarin 21:40</span>
+<span>• Mas Hendra (Owner)</span>
+</div>
+<p class="text-text-muted leading-relaxed">Menyetujui jadwal khusus <span class="font-semibold text-primary">01 Nov</span> (Maintenance Mesin).</p>
+</div>
+<!-- Log 3 -->
+<div class="space-y-0.5 relative">
+<span class="absolute -left-[19px] top-1 w-2 h-2 rounded-full bg-status-pending-accent ring-4 ring-white"></span>
+<div class="flex items-center gap-1.5 text-on-surface font-semibold">
+<span class="font-price-sm text-[11px] text-text-muted font-bold">22 Okt 14:10</span>
+<span>• Barista Raka</span>
+</div>
+<p class="text-text-muted leading-relaxed">Mengajukan jadwal khusus event <span class="font-semibold text-primary">09 Nov</span> (Menunggu Owner).</p>
+</div>
+<!-- Log 4 -->
+<div class="space-y-0.5 relative">
+<span class="absolute -left-[19px] top-1 w-2 h-2 rounded-full bg-primary-light ring-4 ring-white"></span>
+<div class="flex items-center gap-1.5 text-on-surface font-semibold">
+<span class="font-price-sm text-[11px] text-text-muted font-bold">15 Okt 10:00</span>
+<span>• Owner &amp; Lead Barista</span>
+</div>
+<p class="text-text-muted leading-relaxed">Update Base Jam Buka Reguler Tegalpanggung.</p>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</main>
+</div>
+<!-- Instant Override / Action Modal -->
+<div class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-primary-dark/60 backdrop-blur-sm hidden" id="action-modal">
+<div class="bg-surface-card rounded-2xl border border-surface-dim p-6 max-w-md w-full shadow-2xl space-y-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-status-closed-bg text-status-closed-text flex items-center justify-center shrink-0" id="modal-icon-bg">
+<span class="material-symbols-outlined text-[22px]">warning</span>
+</div>
+<div>
+<h3 class="font-headline-lg text-[16px] text-primary font-bold" id="modal-title">Tutup Sementara</h3>
+<span class="font-caption text-[11px] text-text-muted">Override Instan Hari Ini</span>
+</div>
+</div>
+<p class="font-body-sm text-[13px] text-text-muted leading-relaxed" id="modal-desc">
+        Deskripsi aksi konfirmasi operasional.
+      </p>
+<div class="p-3 bg-surface-canvas border border-surface-dim rounded-xl text-caption font-caption text-[11px] text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-status-open-text text-[18px]">verified</span>
+<span>Perubahan berlaku langsung di Public Hub &amp; KAMA AI bot.</span>
+</div>
+<div class="flex items-center justify-end gap-2 pt-2">
+<button class="px-4 py-2 rounded-xl border border-outline-variant bg-surface-card text-text-muted hover:text-on-surface font-body-sm-semibold text-[12px] transition-colors cursor-pointer" onclick="closeActionModal()">
+          Batalkan
+        </button>
+<button class="px-4 py-2 rounded-xl bg-secondary text-on-secondary hover:bg-accent-terracotta-hover font-body-sm-semibold text-[12px] shadow transition-colors cursor-pointer" onclick="confirmActionModal()">
+          Terapkan Sekarang
+        </button>
+</div>
+</div>
+</div>
+<!-- Toast Notification -->
+<div class="fixed bottom-6 right-6 z-50 hidden flex items-center gap-2 px-4 py-3 rounded-xl bg-primary text-surface shadow-xl text-[12px] font-body-sm-semibold" id="global-toast">
+<span class="material-symbols-outlined text-tertiary-fixed text-[18px]">check_circle</span>
+<span id="toast-message">Operasional diperbarui &amp; disinkronkan ke Public Hub!</span>
+</div>
+<script>
+    function openInstantActionModal(title, desc, type) {
+      const modal = document.getElementById("action-modal");
+      const modalTitle = document.getElementById("modal-title");
+      const modalDesc = document.getElementById("modal-desc");
+      const modalIconBg = document.getElementById("modal-icon-bg");
+
+      modalTitle.innerText = title;
+      modalDesc.innerText = desc;
+
+      if (type === "warning") {
+        modalIconBg.className = "w-10 h-10 rounded-xl bg-status-closed-bg text-status-closed-text flex items-center justify-center shrink-0";
+      } else if (type === "info") {
+        modalIconBg.className = "w-10 h-10 rounded-xl bg-status-special-bg text-status-pending-text flex items-center justify-center shrink-0";
+      } else {
+        modalIconBg.className = "w-10 h-10 rounded-xl bg-surface-subtle text-primary flex items-center justify-center shrink-0";
+      }
+
+      modal.classList.remove("hidden");
+    }
+
+    function closeActionModal() {
+      document.getElementById("action-modal").classList.add("hidden");
+    }
+
+    function confirmActionModal() {
+      closeActionModal();
+      showToast("Perubahan operasional hari ini berhasil disiarkan ke Public Hub C-01!");
+    }
+
+    function handleFormSubmission(event) {
+      event.preventDefault();
+      showToast("Pengajuan jadwal khusus berhasil dikirimkan ke menu Persetujuan Owner!");
+      document.getElementById("special-schedule-form").reset();
+    }
+
+    function editDayPrompt(dayName) {
+      openInstantActionModal(
+        `Penyesuaian Khusus: Hari ${dayName}`,
+        `Terapkan jam buka dan tutup spesifik untuk hari ${dayName} ini tanpa merusak konfigurasi reguler pekan mendatang.`,
+        "neutral"
+      );
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById("global-toast");
+      const toastText = document.getElementById("toast-message");
+      toastText.innerText = msg;
+      toast.classList.remove("hidden");
+      setTimeout(() => {
+        toast.classList.add("hidden");
+      }, 3500);
+    }
+  </script>
+</body></html>
