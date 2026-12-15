@@ -1,0 +1,21 @@
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Blokir akses langsung ke file sensitif (.env, .git, dll.)
+    RewriteRule ^(\.env.*|\.git(/.*)?)$ - [F,L,NC]
+
+    # Blokir akses langsung HTTP ke folder internal aplikasi
+    RewriteRule ^(config|includes|database|backend|docs|stitch_product_design_brief)/ - [F,L,NC]
+</IfModule>
+
+<FilesMatch "^(\.env.*|README\.md|PRD_.*\.md|.*\.sql|.*\.pdf|.*\.zip|.*\.log)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>

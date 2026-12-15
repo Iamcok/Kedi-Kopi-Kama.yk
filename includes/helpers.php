@@ -19,7 +19,19 @@ function e(?string $value): string
  */
 function app_url(string $path = ''): string
 {
-    $basePath = parse_url(APP_BASE_URL, PHP_URL_PATH) ?: '/website_kampus';
+    $configuredHost = parse_url(APP_BASE_URL, PHP_URL_HOST);
+    $requestHost = $_SERVER['HTTP_HOST'] ?? '';
+    $requestHostOnly = strtolower(explode(':', $requestHost)[0]);
+
+    if ($requestHostOnly !== '' && $configuredHost !== null && $requestHostOnly !== strtolower($configuredHost)) {
+        $scriptDir = str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'] ?? '/index.php'));
+        $basePath = preg_match('#^/(website_kampus)(?:/|$)#', $scriptDir, $m) ? '/' . $m[1] : '';
+    } elseif ($configuredHost !== null) {
+        $basePath = (string) (parse_url(APP_BASE_URL, PHP_URL_PATH) ?? '');
+    } else {
+        $basePath = '/website_kampus';
+    }
+
     $basePath = rtrim($basePath, '/');
     $cleanPath = ltrim($path, '/');
     return $cleanPath === '' ? ($basePath . '/') : ($basePath . '/' . $cleanPath);
