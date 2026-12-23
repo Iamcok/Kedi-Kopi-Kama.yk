@@ -350,7 +350,7 @@ include __DIR__ . '/../../includes/header.php';
             <div class="w-full bg-surface-subtle rounded-t h-[30%]"></div>
           </div>
           <div class="flex justify-between text-[10px] text-text-muted mt-1 font-mono">
-            <span>10:00</span><span>18:30 (Peak)</span><span>23:00</span>
+            <span>16:30</span><span>21:00 (Peak)</span><span>01:00</span>
           </div>
         </div>
       </div>

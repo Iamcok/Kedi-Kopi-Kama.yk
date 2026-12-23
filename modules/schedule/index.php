@@ -15,8 +15,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $type = $_POST['schedule_type'] ?? 'extend';
         $title = trim((string)($_POST['title'] ?? ''));
         $date = trim((string)($_POST['effective_date'] ?? ''));
-        $open = trim((string)($_POST['opening_time'] ?? '10:00'));
-        $close = trim((string)($_POST['closing_time'] ?? '23:00'));
+        $open = trim((string)($_POST['opening_time'] ?? '16:30'));
+        $close = trim((string)($_POST['closing_time'] ?? '01:00'));
         $reason = trim((string)($_POST['reason'] ?? ''));
 
         if ($title === '' || $date === '' || $reason === '') {
@@ -58,7 +58,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 ':eid'  => $specId,
                 ':tt'   => 'Jadwal Khusus: ' . $title,
                 ':sm'   => format_tanggal_id($date) . " • {$jamTxt}",
-                ':oldj' => json_encode(['hours' => '10:00 - 23:00 WIB (Reguler)'], JSON_UNESCAPED_UNICODE),
+                ':oldj' => json_encode(['hours' => '16:30 - 01:00 WIB (Reguler)'], JSON_UNESCAPED_UNICODE),
                 ':newj' => json_encode(['hours' => $jamTxt, 'date' => $date, 'type' => $type], JSON_UNESCAPED_UNICODE),
                 ':rs'   => $reason,
                 ':rb'   => $authUser['id'],
@@ -74,8 +74,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     if ($action === 'update_regular') {
         $dayId = (int)($_POST['day_id'] ?? 0);
-        $open = trim((string)($_POST['opening_time'] ?? '10:00')) . ':00';
-        $close = trim((string)($_POST['closing_time'] ?? '23:00')) . ':00';
+        $open = trim((string)($_POST['opening_time'] ?? '16:30')) . ':00';
+        $close = trim((string)($_POST['closing_time'] ?? '01:00')) . ':00';
         $isClosed = isset($_POST['is_closed']) ? 1 : 0;
         $note = trim((string)($_POST['traffic_note'] ?? ''));
 
@@ -292,7 +292,7 @@ include __DIR__ . '/../../includes/header.php';
           <input type="date" name="effective_date" required value="<?= e(date('Y-m-d', strtotime('+1 day'))) ?>" class="w-full h-10 px-3 rounded-xl bg-surface-canvas border border-surface-dim">
         </div>
         <div class="grid grid-cols-2 gap-2">
-          <div><label class="block font-bold mb-1">Jam Buka</label><input type="time" name="opening_time" value="10:00" class="w-full h-10 px-3 rounded-xl bg-surface-canvas border border-surface-dim font-mono"></div>
+          <div><label class="block font-bold mb-1">Jam Buka</label><input type="time" name="opening_time" value="16:30" class="w-full h-10 px-3 rounded-xl bg-surface-canvas border border-surface-dim font-mono"></div>
           <div><label class="block font-bold mb-1">Jam Tutup</label><input type="time" name="closing_time" value="23:59" class="w-full h-10 px-3 rounded-xl bg-surface-canvas border border-surface-dim font-mono"></div>
         </div>
         <div>
@@ -354,8 +354,8 @@ include __DIR__ . '/../../includes/header.php';
 function openEditDayModal(day) {
   document.getElementById('edit-day-id').value = day.id;
   document.getElementById('edit-day-name').textContent = day.day_name;
-  document.getElementById('edit-day-open').value = (day.opening_time || '10:00:00').slice(0, 5);
-  document.getElementById('edit-day-close').value = (day.closing_time || '23:00:00').slice(0, 5);
+  document.getElementById('edit-day-open').value = (day.opening_time || '16:30:00').slice(0, 5);
+  document.getElementById('edit-day-close').value = (day.closing_time || '01:00:00').slice(0, 5);
   document.getElementById('edit-day-closed').checked = Number(day.is_closed) === 1;
   document.getElementById('edit-day-note').value = day.traffic_note || '';
   document.getElementById('edit-day-modal').classList.remove('hidden');

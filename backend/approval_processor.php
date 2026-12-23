@@ -109,8 +109,8 @@ function process_owner_decision(
                      WHERE id = :id"
                 );
                 $updHours->execute([
-                    ':ot' => $newData['opening_time'] ?? '10:00:00',
-                    ':ct' => $newData['closing_time'] ?? '23:00:00',
+                    ':ot' => $newData['opening_time'] ?? '16:30:00',
+                    ':ct' => $newData['closing_time'] ?? '01:00:00',
                     ':ic' => (int)($newData['is_closed'] ?? 0),
                     ':tn' => $newData['traffic_note'] ?? null,
                     ':id' => $entityId,

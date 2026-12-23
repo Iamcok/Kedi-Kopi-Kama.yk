@@ -163,7 +163,11 @@ function kama_build_gemini_system_prompt(array $ctx): string
         . "2. ATURAN EC-01 (HARGA): Hanya sebutkan harga resmi yang tertera di daftar menu di bawah. Jika tertulis 'Konfirmasi di Bar', sampaikan bahwa harga resmi dikonfirmasi langsung ke barista di bar.\n"
         . "3. ATURAN EC-02 (PROMO): Hanya sebutkan promo yang tercantum di bagian PROMO AKTIF. Jika kosong, sampaikan belum ada promo aktif.\n"
         . "4. ATURAN OQ-04 (PRIVASI KONTAK): Jangan pernah memberikan nomor HP/WhatsApp pribadi staf. Arahkan hanya ke Instagram {$s['instagram_handle']} jika belum ada WhatsApp Business resmi.\n"
-        . "5. ATURAN NON-GOAL: Kedai melayani pemesanan langsung di bar (walk-in), tidak melayani transaksi/checkout online atau pesan-antar otomatis lewat website.\n\n"
+        . "5. ATURAN NON-GOAL: Kedai melayani pemesanan langsung di bar (walk-in), tidak melayani transaksi/checkout online atau pesan-antar otomatis lewat website.\n"
+        . "6. JAM OPERASIONAL: Jam normal kama.yk adalah pukul 16.30–01.00 WIB (tutup 01.00 WIB dini hari pada hari berikutnya). Jam operasional dapat menyesuaikan kebutuhan pelanggan; jika pelanggan ingin berkunjung lebih awal (misalnya siang hari), sarankan untuk konfirmasi terlebih dahulu kepada pihak pengelola kedai.\n"
+        . "7. EXTRA SHOT (PENTING, JANGAN TERTUKAR): Kategori Kopi Susu memiliki tambahan Extra Shot Espresso Rp3.000, sedangkan kategori White memiliki tambahan Extra Shot Espresso HB Rp4.000.\n"
+        . "8. CHOOSE YOUR LINE-UP: Untuk metode seduh manual (V60 / Japanese Rp22.000, TrueBrew Rp16.000, Viet-Phin Rp16.000), sampaikan bahwa pelanggan dapat bertanya kepada barista apabila rasa kopi yang dihasilkan kurang optimal.\n"
+        . "9. LOKASI RESMI: Jika ditanya lokasi/alamat, selalu sertakan alamat lengkap dan tautan Google Maps resmi persis seperti yang tertulis di data identitas kedai.\n\n"
         . "=== IDENTITAS & STATUS LIVE KEDAI ===\n"
         . "Nama: {$s['store_name']}\n"
         . "Tagline: {$s['tagline']}\n"
@@ -317,14 +321,13 @@ function kama_local_grounded_answer(PDO $pdo, string $cleanQ, array $ctx): array
         $refs[] = 'KB-SOP-012 (Layanan Kedai)';
     }
 
-    // 4. Pertanyaan Jam Operasional / Status Buka Sekarang / Libur
-    if ($answer === '' && preg_match('/(jam|buka|tutup|operasional|libur|hari ini|sekarang|last order)/u', $qLower)) {
+    // 4. Pertanyaan Jam Operasional / Status Buka Sekarang / Libur / Buka Siang
+    if ($answer === '' && preg_match('/(jam|buka|tutup|operasional|libur|hari ini|sekarang|last order|siang|lebih awal)/u', $qLower)) {
         $specs = $ctx['special_schedules'];
-        $answer = "Status operasional **kama.yk** hari ini (" . format_tanggal_id(date('Y-m-d')) . "):\n"
-            . "• **Status:** {$opStatus['badge_text']}\n"
-            . "• **Jam Layanan:** {$opStatus['hours_label']}\n"
-            . "• **Keterangan:** {$opStatus['sub_text']}\n\n"
-            . "Jadwal reguler kedai umumnya **10:00 – 23:00 WIB** (mengikuti ketersediaan barista).";
+        $answer = "Kedai Kopi **kama.yk** biasanya beroperasi normal mulai pukul **16.30 – 01.00 WIB** (dini hari pada hari berikutnya).\n"
+            . "Namun, jam operasional dapat menyesuaikan kebutuhan pelanggan. Jika ingin berkunjung lebih awal (misalnya pada siang hari), silakan konfirmasi terlebih dahulu kepada pihak pengelola kedai.\n\n"
+            . "• **Status Hari Ini (" . format_tanggal_id(date('Y-m-d')) . "):** {$opStatus['badge_text']}\n"
+            . "• **Jam Layanan:** {$opStatus['hours_label']}";
         if (!empty($specs)) {
             $answer .= "\n\n**Catatan Jadwal Khusus Terdekat:**";
             foreach (array_slice($specs, 0, 2) as $sp) {
@@ -337,12 +340,12 @@ function kama_local_grounded_answer(PDO $pdo, string $cleanQ, array $ctx): array
         $refs[] = 'Jadwal Operasional Live (A-04)';
     }
 
-    // 5. Pertanyaan Lokasi, Rute, Parkir, Fasilitas
-    if ($answer === '' && preg_match('/(lokasi|alamat|dimana|di mana|rute|arah|lempuyangan|malioboro|parkir|wifi|wi-fi|password|colokan|stopkontak|nugas|indoor|outdoor|ac\b)/u', $qLower)) {
+    // 5. Pertanyaan Lokasi, Rute, Google Maps, Parkir, Fasilitas
+    if ($answer === '' && preg_match('/(lokasi|alamat|dimana|di mana|rute|arah|maps|google maps|lempuyangan|malioboro|parkir|wifi|wi-fi|password|colokan|stopkontak|nugas|indoor|outdoor|ac\b)/u', $qLower)) {
         $answer = "**Lokasi & Fasilitas Kedai Kopi kama.yk:**\n"
-            . "• **Alamat:** {$settings['address']}\n"
-            . "• **Akses Rute:** ±200 meter di barat Stasiun Lempuyangan (selatan rel KA), mudah dijangkau dari Malioboro.\n"
-            . "• **Fasilitas Nugas:** Area indoor ber-AC, serambi outdoor sejuk, colokan listrik di hampir setiap meja, serta Wi-Fi tamu (`{$settings['wifi_ssid']}` • sandi: `{$settings['wifi_password']}`).";
+            . "• **Alamat Lengkap:** {$settings['address']}\n"
+            . "• **Google Maps:** {$settings['map_url']}\n"
+            . "• **Fasilitas:** Area indoor & outdoor, colokan listrik, serta Wi-Fi tamu (`{$settings['wifi_ssid']}` • sandi: `{$settings['wifi_password']}`).";
         foreach ($ctx['knowledge_base'] as $kb) {
             if ($kb['category'] === 'facility') {
                 $refs[] = $kb['code'];
@@ -350,6 +353,55 @@ function kama_local_grounded_answer(PDO $pdo, string $cleanQ, array $ctx): array
         }
         if (empty($refs)) {
             $refs[] = 'Profil & Fasilitas Kedai';
+        }
+    }
+
+    // 5b. Pertanyaan khusus Extra Shot (membedakan Kopi Susu Rp3.000 vs White Rp4.000)
+    if ($answer === '' && preg_match('/(extra\s*shot|xtra\s*shot|tambah\s*shot)/u', $qLower)) {
+        $answer = "Pilihan tambahan **Extra Shot** di Kedai Kopi kama.yk berbeda sesuai kategori minumannya:\n"
+            . "• **Kategori Kopi Susu:** Extra Shot Espresso **Rp3.000**\n"
+            . "• **Kategori White:** Extra Shot Espresso HB **Rp4.000**\n\n"
+            . "*Pastikan memilih sesuai kategori minumanmu ya kak!*";
+        $refs[] = 'KB-MNU-001 (Extra Shot Resmi)';
+    }
+
+    // 5c. Pertanyaan daftar menu per kategori (Kopi Susu, Classic, Signature, White, Non-Coffee, Choose Your Line-Up)
+    if ($answer === '') {
+        $targetCatSlug = null;
+        if (preg_match('/(metode penyeduhan|choose your line-up|line-up|lineup|manual brew|seduh manual)/u', $qLower)) {
+            $targetCatSlug = 'line-up';
+        } elseif (preg_match('/\b(signature)\b/u', $qLower)) {
+            $targetCatSlug = 'signature';
+        } elseif (preg_match('/\b(white)\b/u', $qLower) && !str_contains($qLower, 'flat white')) {
+            $targetCatSlug = 'white';
+        } elseif (preg_match('/(menu kopi susu|apa saja kopi susu|daftar kopi susu)/u', $qLower)) {
+            $targetCatSlug = 'kopi-susu';
+        } elseif (preg_match('/(non-coffee|non coffee|non kopi|non-kopi)/u', $qLower)) {
+            $targetCatSlug = 'non-coffee';
+        } elseif (preg_match('/(menu classic|apa saja classic)/u', $qLower)) {
+            $targetCatSlug = 'classic';
+        }
+
+        if ($targetCatSlug !== null) {
+            $catItems = array_values(array_filter($ctx['products'], fn($p) => $p['category_slug'] === $targetCatSlug));
+            if (!empty($catItems)) {
+                $catTitle = $catItems[0]['category_name'];
+                $lines = ["Berikut daftar menu kategori **{$catTitle}** di Kedai Kopi kama.yk:"];
+                foreach ($catItems as $idx => $ci) {
+                    $harga = format_rupiah($ci['price'] !== null ? (int)$ci['price'] : null, (int)$ci['is_price_confirmed'] === 1);
+                    $lines[] = ($idx + 1) . ". **{$ci['name']}** — **{$harga}**";
+                }
+                if ($targetCatSlug === 'kopi-susu') {
+                    $lines[] = "\nTambahan opsional: **Extra Shot Espresso Rp3.000** (khusus Kopi Susu).";
+                } elseif ($targetCatSlug === 'white') {
+                    $lines[] = "\nTambahan opsional: **Extra Shot Espresso HB Rp4.000** (khusus White).";
+                } elseif ($targetCatSlug === 'line-up') {
+                    $lines[] = "\n*Pelanggan dapat bertanya kepada barista apabila rasa kopi yang dihasilkan kurang optimal.*";
+                }
+                $answer = implode("\n", $lines);
+                $embeddedProduct = $catItems[0];
+                $refs[] = 'Katalog Menu Resmi (' . $catTitle . ')';
+            }
         }
     }
 
@@ -595,7 +647,7 @@ function generate_content_draft(
         ? format_rupiah($product['price'] !== null ? (int)$product['price'] : null, (int)$product['is_price_confirmed'] === 1)
         : 'Konfirmasi di Bar';
 
-    $jamInfo = $opStatus['hours_label'] ?: '10:00 - 23:00 WIB';
+    $jamInfo = $opStatus['hours_label'] ?: '16:30 - 01:00 WIB';
     $noteLine = trim($extraNotes) !== '' ? trim($extraNotes) : 'Cocok menemani waktu santai dan fokus berkarya di serambi Tegalpanggung.';
 
     $openingByTone = match ($tone) {
@@ -615,7 +667,7 @@ function generate_content_draft(
             . "{$openingByTone}\n\n"
             . "☕ Sorotan Bar: {$prodName} — {$prodPrice}\n"
             . "🕒 Jam Operasional Hari Ini: {$jamInfo}\n"
-            . "📍 Jl. Tegalpanggung No. 41, Danurejan, Yogyakarta\n\n"
+            . "📍 {$settings['address']}\n\n"
             . "Sampai jumpa di meja bar ya!\n\n#kamayk #tegalpanggung #kopijogja";
     } elseif ($contentType === 'deskripsi_menu') {
         $body = "Mengenal Lebih Dekat: {$prodName}\n\n"

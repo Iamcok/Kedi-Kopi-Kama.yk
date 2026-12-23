@@ -100,7 +100,7 @@ include __DIR__ . '/includes/header.php';
             'Ada colokan & Wi-Fi kencang?',
             'Menu best seller apa?',
             'Ada promo hari ini?',
-            'Harga Soklat Danurejan berapa?',
+            'Harga Soklat berapa?',
             'Jam operasional hari ini?',
             'Rute dari Stasiun Lempuyangan',
         ];

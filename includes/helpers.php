@@ -146,9 +146,9 @@ function get_store_settings(PDO $pdo): array
         'tagline' => 'Merajut Asa, Menemukan Rasa di Sudut Tegalpanggung.',
         'established_year' => '2023',
         'description' => 'Ruang temu hangat nan bersahaja di pusat Yogyakarta.',
-        'address' => 'Jl. Tegalpanggung No. 41, Kemantren Danurejan, Kota Yogyakarta, D.I. Yogyakarta 55212',
-        'map_url' => 'https://maps.google.com/?q=Tegalpanggung+Danurejan+Yogyakarta',
-        'coordinates' => '-7.7942, 110.3734',
+        'address' => 'Jl. Mas Suharto No.31, Tegal Panggung, Kec. Danurejan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55212',
+        'map_url' => 'https://www.google.com/maps/place/Kedai+Kopi+Kama.yk/@-7.7934093,110.3711483,17z/data=!4m15!1m8!3m7!1s0x2e7a5989c8a4e74f:0x6cd523537d4cd7fb!2sKedai+Kopi+Kama.yk!8m2!3d-7.7934093!4d110.3711483!10e9!16s%2Fg%2F11zkbzyjsn!3m5!1s0x2e7a5989c8a4e74f:0x6cd523537d4cd7fb!8m2!3d-7.7934093!4d110.3711483!16s%2Fg%2F11zkbzyjsn?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D',
+        'coordinates' => '-7.7934093, 110.3711483',
         'instagram_handle' => '@KedaiKopiKama.yk',
         'instagram_url' => 'https://instagram.com/KedaiKopiKama.yk',
         'whatsapp_official' => null,
@@ -217,7 +217,11 @@ function get_today_operational_status(PDO $pdo, ?array $settings = null): array
         }
         $openStr = substr((string)$special['opening_time'], 0, 5);
         $closeStr = substr((string)$special['closing_time'], 0, 5);
-        $isOpenNow = ($nowTime >= $special['opening_time'] && ($special['closing_time'] === '00:00:00' || $nowTime <= $special['closing_time']));
+        $openTime = (string)$special['opening_time'];
+        $closeTime = (string)$special['closing_time'];
+        $isOpenNow = ($closeTime <= $openTime)
+            ? ($nowTime >= $openTime || $nowTime <= $closeTime)
+            : ($nowTime >= $openTime && $nowTime <= $closeTime);
         return [
             'state'       => 'special',
             'badge_text'  => 'JAM KHUSUS HARI INI • ' . $openStr . ' - ' . $closeStr . ' WIB',
@@ -247,7 +251,11 @@ function get_today_operational_status(PDO $pdo, ?array $settings = null): array
 
     $openStr = substr((string)$reg['opening_time'], 0, 5);
     $closeStr = substr((string)$reg['closing_time'], 0, 5);
-    $isWithinHours = ($nowTime >= $reg['opening_time'] && $nowTime <= $reg['closing_time']);
+    $openTime = (string)$reg['opening_time'];
+    $closeTime = (string)$reg['closing_time'];
+    $isWithinHours = ($closeTime <= $openTime)
+        ? ($nowTime >= $openTime || $nowTime <= $closeTime)
+        : ($nowTime >= $openTime && $nowTime <= $closeTime);
 
     return [
         'state'       => $isWithinHours ? 'open' : 'closed',
@@ -255,7 +263,7 @@ function get_today_operational_status(PDO $pdo, ?array $settings = null): array
             ? 'SEDANG BUKA SAMPAI ' . $closeStr . ' WIB'
             : 'DI LUAR JAM BUKA (' . $openStr . ' - ' . $closeStr . ' WIB)',
         'hours_label' => $openStr . ' - ' . $closeStr . ' WIB',
-        'sub_text'    => 'Barista hari ini: ' . ($settings['barista_on_duty'] ?? 'On-duty') . ' • Ruang indoor AC & outdoor garden ready',
+        'sub_text'    => 'Barista hari ini: ' . ($settings['barista_on_duty'] ?? 'On-duty') . ' • Buka lebih awal (mis. siang) by request dengan konfirmasi pengelola',
         'is_open_now' => $isWithinHours,
         'source'      => 'regular',
         'regular'     => $reg,
