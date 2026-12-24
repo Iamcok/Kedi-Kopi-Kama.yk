@@ -176,6 +176,7 @@ function kama_build_gemini_system_prompt(array $ctx): string
         . "Instagram Resmi: {$s['instagram_handle']}\n"
         . "{$waLine}\n"
         . "Wi-Fi Tamu: SSID '{$s['wifi_ssid']}', Password '{$s['wifi_password']}'\n"
+        . "Tim Barista Resmi: {$s['barista_on_duty']}\n"
         . "Sorotan Slow-Bar: {$s['manual_brew_highlight']}\n"
         . "Status Operasional Hari Ini (" . date('Y-m-d') . "): {$op['badge_text']} | Jam: {$op['hours_label']} | Keterangan: {$op['sub_text']}\n\n"
         . "=== JADWAL REGULER ===\n" . implode("\n", $hourLines) . "\n\n"
@@ -356,7 +357,20 @@ function kama_local_grounded_answer(PDO $pdo, string $cleanQ, array $ctx): array
         }
     }
 
-    // 5b. Pertanyaan khusus Extra Shot (membedakan Kopi Susu Rp3.000 vs White Rp4.000)
+    // 5b. Pertanyaan Tim / Nama Barista kama.yk
+    if ($answer === '' && preg_match('/(barista|nama barista|siapa saja|tim kedai|peracik|yang nyeduh|staf|staff)/u', $qLower)) {
+        $baristaList = array_filter(array_map('trim', explode(',', (string)($settings['barista_on_duty'] ?? ''))));
+        if (!empty($baristaList)) {
+            $lines = ["Berikut nama lengkap tim barista resmi di **Kedai Kopi kama.yk**:"];
+            foreach (array_values($baristaList) as $idx => $bName) {
+                $lines[] = ($idx + 1) . ". **{$bName}**";
+            }
+            $answer = implode("\n", $lines);
+            $refs[] = 'KB-TIM-001 (Tim Barista Resmi)';
+        }
+    }
+
+    // 5c. Pertanyaan khusus Extra Shot (membedakan Kopi Susu Rp3.000 vs White Rp4.000)
     if ($answer === '' && preg_match('/(extra\s*shot|xtra\s*shot|tambah\s*shot)/u', $qLower)) {
         $answer = "Pilihan tambahan **Extra Shot** di Kedai Kopi kama.yk berbeda sesuai kategori minumannya:\n"
             . "• **Kategori Kopi Susu:** Extra Shot Espresso **Rp3.000**\n"

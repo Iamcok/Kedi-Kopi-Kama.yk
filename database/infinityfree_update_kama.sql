@@ -10,7 +10,8 @@ UPDATE `store_settings`
 SET
   `address` = 'Jl. Mas Suharto No.31, Tegal Panggung, Kec. Danurejan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55212',
   `map_url` = 'https://www.google.com/maps/place/Kedai+Kopi+Kama.yk/@-7.7934093,110.3711483,17z/data=!4m15!1m8!3m7!1s0x2e7a5989c8a4e74f:0x6cd523537d4cd7fb!2sKedai+Kopi+Kama.yk!8m2!3d-7.7934093!4d110.3711483!10e9!16s%2Fg%2F11zkbzyjsn!3m5!1s0x2e7a5989c8a4e74f:0x6cd523537d4cd7fb!8m2!3d-7.7934093!4d110.3711483!16s%2Fg%2F11zkbzyjsn?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D',
-  `coordinates` = '-7.7934093, 110.3711483'
+  `coordinates` = '-7.7934093, 110.3711483',
+  `barista_on_duty` = 'Athooyaa Mughnii Ananta, Azizan Fuad Fathoni, R. Radite Evandra Putra, Isnaini Juli Arianti'
 WHERE `id` = 1;
 
 -- 2. Perbarui Jam Operasional Normal (16.30 - 01.00 WIB dini hari)
@@ -118,5 +119,17 @@ UPDATE `knowledge_base` SET
   `updated_by` = 1,
   `version` = `version` + 1
 WHERE `id` = 6;
+
+INSERT INTO `knowledge_base`
+(`code`, `title`, `category`, `content`, `keywords`, `source`, `validation_status`, `effective_date`, `review_date`, `version`, `updated_by`)
+VALUES
+('KB-TIM-001', 'Tim Barista Resmi Kedai Kopi kama.yk', 'operational', 'Tim barista resmi Kedai Kopi kama.yk terdiri dari:\n1. Athooyaa Mughnii Ananta\n2. Azizan Fuad Fathoni\n3. R. Radite Evandra Putra\n4. Isnaini Juli Arianti', 'barista, nama barista, tim barista, peracik kopi, staf, athooyaa, azizan, radite, isnaini', 'Data Resmi Tim kama.yk', 'approved', CURDATE(), DATE_ADD(CURDATE(), INTERVAL 90 DAY), 1, 1)
+ON DUPLICATE KEY UPDATE
+  `title` = VALUES(`title`),
+  `category` = VALUES(`category`),
+  `content` = VALUES(`content`),
+  `keywords` = VALUES(`keywords`),
+  `validation_status` = 'approved',
+  `version` = `version` + 1;
 
 COMMIT;

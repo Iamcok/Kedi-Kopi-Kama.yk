@@ -156,7 +156,7 @@ function get_store_settings(PDO $pdo): array
         'wifi_ssid' => 'kama_yk_guest',
         'wifi_password' => 'serambidanurejan',
         'manual_brew_highlight' => 'Gayo Wine & Flores Bajawa ready on slow-bar',
-        'barista_on_duty' => 'Raka Dananjaya & Bayu Pratama',
+        'barista_on_duty' => 'Athooyaa Mughnii Ananta, Azizan Fuad Fathoni, R. Radite Evandra Putra, Isnaini Juli Arianti',
         'emergency_closed' => 0,
         'emergency_reason' => null,
         'emergency_until' => null,
